@@ -406,11 +406,13 @@ The marginal contributions describe a fixed forecasting rule. The gene bootstrap
 
 For the shared-gene analysis we retained genes represented in both brain-only and brain-liver strata, kept the leave-gene-out coefficients fitted to ENCODE unchanged, and evaluated absolute errors in independent RNA. We averaged across features, intervals, tissue pairs and exons within each gene before averaging genes. For uncertainty we sampled 46 genes with replacement 20,000 times, carrying both stratum scores for each gene together. Percentile intervals condition on the trained weights and observed specimens. The two strata share genes but can contain different exons and developmental intervals. We also estimated incremental error separately for all six tissue pairs. For each frozen model we averaged absolute errors over features within intervals, intervals within exons, and exons within genes, then compared the models within each gene and pair. We resampled all 97 genes jointly 20,000 times, retaining each gene's tissue coverage. To obtain simultaneous 95\% intervals, we took the 95th percentile of the maximum absolute, standardised deviation across the six bootstrap estimates and multiplied it by each pair's bootstrap standard error. These intervals condition on the fitted weights and sampled developmental series. Hindbrain versus liver had the largest estimated improvement (-0.051 points, interval -0.294 to +0.192, 28 genes). Forebrain versus hindbrain had the largest estimated increase in error (+0.103 points, interval -0.075 to +0.280, 46 genes). Pair-specific counts and errors accompany Supplementary Data S27.
 
-\section{Data availability}
+\section{Data and code availability}
+
+The fitted coefficients, gene-level errors, analysis code, figure source data and supplementary materials are available at \url{https://github.com/Kohze/developmental-cpg-exon-prediction}.
 
 Supplementary Data S27 includes the developmental stage and specimen tables, forecasts, local and distant CpG definitions, Elmo2 fragment counts, public accession manifests and analysis scripts for \hyperref[fig:1]{Figure 1} through \hyperref[fig:14]{Figure 5} and \hyperref[fig:7]{Extended Data Figure 5} through \hyperref[fig:12]{Extended Data Figure 9}.
 
-The \href{run:supplementary_data.html}{supplementary data index} lists the files for each numbered item, including the source data for the figures.
+The \href{https://github.com/Kohze/developmental-cpg-exon-prediction/blob/main/output/manuscripts/CpG/supplementary_data.html}{supplementary data index} lists the files for each numbered item, including the source data for the figures.
 
 The biosample manifest, full gene-level tests, cassette crosswalk, per-feature external predictions, models and plotting code accompany this study. Public sources include ENCODE, GEO, the mouse developmental splicing atlas and recount3. A matched, independent, cell-type-resolved E12.5–E13.5 methylation and splice-junction cohort was unavailable among the sources evaluated here (Supplementary Data S25).
 
@@ -418,7 +420,7 @@ The biosample manifest, full gene-level tests, cassette crosswalk, per-feature e
 \par
 
 
-The six main figures use source figure files 1, 6, 10, 13, 14 and 15, respectively. Extended Data Figures 1 through 9 use source figure files 2, 3, 4, 5, 7, 8, 9, 11 and 12, respectively. Source file numbers refer to the full research edition and its accompanying data index. The \href{run:article_figure_sources.html}{Article figure source index} lists the input tables and plotting code for each main figure.
+The six main figures use source figure files 1, 6, 10, 13, 14 and 15, respectively. Extended Data Figures 1 through 9 use source figure files 2, 3, 4, 5, 7, 8, 9, 11 and 12, respectively. Source file numbers refer to the full research edition and its accompanying data index. The \href{https://github.com/Kohze/developmental-cpg-exon-prediction/blob/main/output/manuscripts/CpG/article_figure_sources.html}{Article figure source index} lists the input tables and plotting code for each main figure.
 
 \section{Supplementary analyses}
 

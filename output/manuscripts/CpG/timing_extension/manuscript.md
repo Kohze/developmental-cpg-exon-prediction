@@ -63,13 +63,12 @@ The original screen covered gene bodies and 50 kb on either side. Each feature h
 
 Bulk bisulfite signal combines measurements from different cell populations and does not separate 5mC from 5hmC. The prediction errors quantify transfer across the observed tissues and stages. Their biological interpretation is limited by uncertain embryo-level linkage between assays.
 
-## Data and reproducibility
+## Data and code availability
 
-The accompanying data identify each gene, exon, tissue pair, interval and fitted coefficient. Per-gene errors, paired differences and omission results are deposited alongside the expanded methods.
+The fitted coefficients, gene-level errors, analysis code and expanded methods are available at  
+[https://github.com/Kohze/developmental-cpg-exon-prediction](https://github.com/Kohze/developmental-cpg-exon-prediction). The source tables identify each gene, exon, tissue pair and developmental interval.
 
 Data resources include the [independent developmental RNA series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100685) and the [ENCODE fetal methylome study](https://www.nature.com/articles/s41586-020-2119-x).
-
-The [study repository](https://github.com/Kohze/developmental-cpg-exon-prediction) contains the fitted coefficients, gene-level errors, analysis code and expanded methods.
 
 ## References
 
