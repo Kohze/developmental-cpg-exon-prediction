@@ -68,12 +68,26 @@ def table(node):
 def render(folder,source,stem,figures,header=HEADER):
     doc=BeautifulSoup(markdown.markdown(source,extensions=['tables','sane_lists']),'html.parser')
     byline=doc.select_one('.authors')
+    front=[]
     if byline:
         names=[author.get_text(strip=True) for author in byline.select('.name')]
         keywords=doc.select_one('.keywords').get_text(strip=True)
         metadata=r'\hypersetup{pdftitle={'+doc.h1.get_text(strip=True)+'},pdfauthor={'+' and '.join(names)+'},pdfkeywords={'+keywords+'}}'
-        header=header.replace(r'\begin{document}',metadata+'\n'+r'\begin{document}')
-    out=[header];section=None;consumed=set();bookmark=0
+        byline_paragraph=byline.find_parent('p')
+        authors, affiliations, contact, date=[v.strip() for v in inline(byline_paragraph).split(r'\newline{}')]
+        affiliations=affiliations.split(' · ')
+        author_block=authors+r'\\[3pt]'+'\n'+('\\\\'+'\n').join(r'{\small '+line+'}' for line in [*affiliations,contact])
+        header=re.sub(r'\\usepackage\[[^\]]+\]\{geometry\}',lambda _:r'\usepackage[margin=26mm]{geometry}',header)
+        header=header.replace(r'\setmainfont{Cambria}',r'\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}')
+        header=header.replace(r'\setsansfont{Calibri}','').replace(r'colorlinks=true,urlcolor=ink,linkcolor=ink','hidelinks')
+        definitions=[r'\title{'+inline(doc.h1)+'}',r'\author{'+author_block+'}',r'\date{'+date+'}',metadata]
+        header=header.replace(r'\begin{document}','\n'.join([*definitions,r'\begin{document}']))
+        abstract_title=doc.find('h2',string='Abstract')
+        abstract=abstract_title.find_next_sibling('p')
+        front=[r'\maketitle',r'\begin{abstract}\bfseries',inline(abstract),r'\end{abstract}',r'\noindent\textbf{Keywords}\quad '+escape(keywords)+'.']
+        for el in [doc.h1,byline_paragraph,abstract_title,abstract,doc.select_one('.keywords').find_parent('p')]:
+            el.decompose()
+    out=[header,*front];section=None;consumed=set();bookmark=0
     def emit():
         for r in figures:
             if r.section!=section:continue
