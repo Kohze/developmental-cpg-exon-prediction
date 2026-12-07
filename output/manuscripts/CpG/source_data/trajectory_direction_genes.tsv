@@ -1,0 +1,994 @@
+gene	direction	local	distant	rna	subset	peer	local_shrunk	control_shrunk
+Abi1	-1	0.0	1.0	0.5	all			
+Abi1	1	0.5	0.6666666666666666	0.6666666666666666	all			
+Abi2	-1	0.5	0.375	1.0	all			
+Abi2	1	0.7111111111111111	0.5888888888888889	0.8777777777777778	all			
+Ablim1	-1	0.4444444444444444	0.5555555555555555	0.7222222222222222	all			
+Ablim1	1	0.0	0.0	0.0	all			
+Acer3	-1	0.5555555555555555	0.38888888888888884	0.611111111111111	all			
+Acer3	1	0.5	0.3333333333333333	0.6666666666666666	all			
+Adal	-1	0.5	0.38888888888888884	0.8888888888888888	all			
+Adal	1	0.5	0.3333333333333333	0.8333333333333334	all			
+Add1	-1	0.3333333333333333	0.6666666666666666	0.3333333333333333	all			
+Add1	1	0.41111111111111115	0.4777777777777778	0.7555555555555555	all			
+Adgrl2	-1	0.475	0.325	0.375	all			
+Adgrl2	1	0.64	0.6288888888888889	0.8097222222222222	all			
+Agap1	-1	0.3333333333333333	0.3333333333333333	0.6666666666666666	all			
+Agap1	1	0.3333333333333333	0.0	0.3333333333333333	all			
+Agfg1	-1	0.7037037037037036	0.5185185185185185	0.5	all			
+Agfg1	1	0.24074074074074073	0.4351851851851851	0.19444444444444442	all			
+Agrn	-1	0.3333333333333333	0.0	0.0	all			
+Agrn	1	0.8333333333333333	0.8333333333333333	1.0	all			
+Ank2	-1	0.41666666666666663	0.41666666666666663	0.75	all			
+Ank2	1	0.625	0.4583333333333333	0.875	all			
+Ankrd12	-1	0.0	0.5	1.0	all			
+Ankrd12	1	0.5	0.5	0.9166666666666667	all			
+Ap1ar	-1	0.8333333333333334	0.6833333333333332	0.9333333333333332	all			
+Ap1ar	1	0.375	0.125	0.5	all			
+Ap2a1	-1	0.3333333333333333	0.3333333333333333	0.0	all			
+Ap2a1	1	0.7222222222222222	0.6944444444444445	0.5	all			
+Aplp2	-1	0.41666666666666663	0.16666666666666666	0.16666666666666666	all			
+Aplp2	1	0.6166666666666667	0.4125	0.5958333333333333	all			
+App	-1	0.3611111111111111	0.6388888888888888	0.75	all			
+App	1	0.611111111111111	0.3333333333333333	0.6666666666666666	all			
+Arvcf	-1	0.5	0.5	0.0	all			
+Arvcf	1	0.5916666666666667	0.5916666666666667	0.9166666666666667	all			
+Asph	-1	0.25	0.35	0.25	all			
+Asph	1	0.6452380952380953	0.6428571428571429	0.7023809523809524	all			
+Atg13	-1	1.0	0.0	1.0	all			
+Atg13	1	0.7738095238095237	0.6904761904761904	0.7857142857142857	all			
+Atg16l1	-1	0.4166666666666667	0.16666666666666666	0.3333333333333333	all			
+Atg16l1	1	0.5555555555555555	0.5	0.6111111111111112	all			
+Atxn7l1	-1	0.0	0.0	1.0	all			
+Atxn7l1	1	0.3333333333333333	0.6666666666666666	0.5	all			
+Baz2b	-1	0.625	0.3125	0.25	all			
+Baz2b	1	0.692857142857143	0.7428571428571429	0.6761904761904761	all			
+Bin1	-1	0.47222222222222215	0.5555555555555555	0.4444444444444444	all			
+Bin1	1	0.7083333333333334	0.5	0.5	all			
+Camk2d	-1	0.25	0.25	0.5	all			
+Camk2d	1	0.6666666666666666	0.5	0.0	all			
+Camk2g	-1	0.5	0.0	0.0	all			
+Camk2g	1	0.5833333333333334	0.7708333333333333	0.875	all			
+Chd2	-1	0.875	0.375	0.125	all			
+Chd2	1	0.3333333333333333	0.8333333333333333	0.8333333333333333	all			
+Clasp1	-1	0.375	0.875	0.25	all			
+Clasp1	1	0.5583333333333333	0.7416666666666667	0.7749999999999999	all			
+Clta	-1	0.25	0.16666666666666666	0.5	all			
+Clta	1	0.6851851851851851	0.6888888888888888	0.6666666666666666	all			
+Col2a1	-1	0.75	0.75	1.0	all			
+Col2a1	1	0.8333333333333334	0.6666666666666666	0.5	all			
+Csnk1d	-1	0.7708333333333333	0.625	0.6875	all			
+Csnk1d	1	0.7083333333333333	0.5	0.47916666666666663	all			
+Ctnna2	-1	0.39999999999999997	0.39999999999999997	0.5666666666666667	all			
+Ctnna2	1	0.5833333333333333	0.41666666666666663	0.5	all			
+Dctn1	-1	0.5	0.8333333333333334	0.6666666666666666	all			
+Dctn1	1	0.5333333333333333	0.5333333333333333	0.6277777777777778	all			
+Dlgap4	-1	0.4375	0.5625	0.875	all			
+Dlgap4	1	0.75	0.5	0.0	all			
+Dpf2	-1	0.375	0.125	0.0	all			
+Dpf2	1	0.6130952380952381	0.48214285714285715	0.6190476190476191	all			
+Dync1i2	-1	0.6666666666666666	0.4166666666666667	0.16666666666666666	all			
+Dync1i2	1	0.7611111111111111	0.5111111111111111	0.6666666666666666	all			
+Elmo2	-1	0.3	0.2888888888888889	0.8333333333333334	all			
+Elmo2	1	0.5	0.6666666666666666	0.8333333333333334	all			
+Eml4	-1	0.5972222222222222	0.27777777777777773	0.611111111111111	all			
+Eml4	1	0.5416666666666666	0.7083333333333334	0.9333333333333332	all			
+Emsy	-1	0.41666666666666663	0.875	0.3333333333333333	all			
+Epb41l3	-1	0.19999999999999998	0.16666666666666666	0.3333333333333333	all			
+Epb41l3	1	0.5875	0.5458333333333334	0.9166666666666667	all			
+Erc2	-1	0.25	0.75	0.0	all			
+Erc2	1	0.7083333333333333	0.8333333333333333	0.375	all			
+Evi5l	-1	0.0	0.5	1.0	all			
+Evi5l	1	0.875	0.625	1.0	all			
+Exoc7	-1	0.5	0.5	0.5	all			
+Exoc7	1	0.46746031746031746	0.5273809523809524	0.719047619047619	all			
+Fchsd2	-1	0.5	0.0	1.0	all			
+Fchsd2	1	0.5	0.6	0.9	all			
+Fez2	-1	0.6666666666666666	0.5	0.6666666666666666	all			
+Fez2	1	0.7380952380952381	0.6825396825396824	0.5714285714285715	all			
+Fn1	-1	0.5	0.6666666666666666	0.8333333333333334	all			
+Fn1	1	0.25	0.5	0.5	all			
+Frmd4a	-1	0.1111111111111111	0.4444444444444444	0.6666666666666666	all			
+Frmd4a	1	0.5555555555555556	0.5555555555555556	0.9166666666666667	all			
+G3bp2	-1	0.5	0.3333333333333333	0.16666666666666666	all			
+G3bp2	1	0.38888888888888884	0.38888888888888884	0.7222222222222222	all			
+Gnas	-1	0.5	0.5	0.0	all			
+Gnas	1	0.3333333333333333	0.5	0.7222222222222222	all			
+Gnb1	-1	0.5	0.25	0.16666666666666666	all			
+Gnb1	1	0.625	0.5833333333333334	0.6666666666666666	all			
+Golgb1	-1	0.0	1.0	0.0	all			
+Golgb1	1	1.0	1.0	1.0	all			
+Gphn	-1	0.3666666666666667	0.3666666666666667	0.6333333333333333	all			
+Gphn	1	0.25	0.5	0.0	all			
+Gpsm1	-1	0.6388888888888888	0.47222222222222215	0.7222222222222222	all			
+Gpsm1	1	0.5555555555555555	0.5555555555555555	0.6388888888888888	all			
+Gripap1	-1	0.3333333333333333	0.6666666666666666	1.0	all			
+Gripap1	1	0.4047619047619048	0.6063492063492063	0.719047619047619	all			
+Herc4	-1	1.0	0.0	1.0	all			
+Herc4	1	0.38888888888888884	0.7222222222222222	0.8888888888888888	all			
+Hp1bp3	-1	0.7000000000000001	0.7666666666666666	0.7666666666666666	all			
+Hp1bp3	1	0.16666666666666666	0.1111111111111111	0.38888888888888884	all			
+Ints10	-1	0.0	0.5	0.25	all			
+Ints10	1	0.5714285714285715	0.2619047619047619	0.7023809523809524	all			
+Kif1b	-1	0.25	0.5	0.75	all			
+Kif1b	1	0.6000000000000001	0.6000000000000001	0.9	all			
+Ktn1	-1	0.3333333333333333	0.6666666666666666	0.3333333333333333	all			
+Ktn1	1	0.41111111111111115	0.8222222222222223	0.5888888888888889	all			
+Lef1	-1	0.16666666666666666	0.8333333333333333	0.0	all			
+Lef1	1	0.375	0.75	0.375	all			
+Lman2l	-1	0.5	0.5	0.25	all			
+Lman2l	1	0.45	0.3666666666666667	0.8333333333333333	all			
+Lysmd4	-1	0.25	0.5	0.75	all			
+Lysmd4	1	0.5	0.625	0.625	all			
+Map3k7	-1	0.3333333333333333	0.5	0.8666666666666667	all			
+Map3k7	1	0.625	0.375	0.75	all			
+Map7d1	-1	0.5	0.4583333333333333	0.47222222222222215	all			
+Map7d1	1	0.4444444444444444	0.5	0.8055555555555555	all			
+Mast2	-1	0.0	1.0	1.0	all			
+Mast2	1	0.5	0.5555555555555555	0.7222222222222222	all			
+Mcf2l	-1	0.0	1.0	0.0	all			
+Mcf2l	1	0.3666666666666667	0.5333333333333333	0.7333333333333334	all			
+Mef2c	-1	1.0	0.0	0.0	all			
+Mef2c	1	0.5	0.5	0.5	all			
+Meis2	-1	0.6666666666666666	0.3333333333333333	1.0	all			
+Meis2	1	0.7555555555555555	0.6333333333333333	0.9166666666666667	all			
+Mff	-1	0.5277777777777778	0.3611111111111111	0.16666666666666666	all			
+Mff	1	0.6444444444444444	0.49629629629629624	0.8222222222222223	all			
+Mms19	-1	0.5	0.5	0.3333333333333333	all			
+Mms19	1	0.375	0.6875	0.5	all			
+Mrpl30	-1	0.1875	0.1875	0.75	all			
+Mrpl30	1	0.3333333333333333	0.6666666666666666	0.6666666666666666	all			
+Myo18a	-1	0.41666666666666663	0.8333333333333333	0.5833333333333333	all			
+Myo18a	1	0.5	0.5	0.5	all			
+Ncor2	-1	0.3333333333333333	0.6666666666666666	0.0	all			
+Ncor2	1	0.6666666666666666	0.6666666666666666	0.0	all			
+Ndrg4	-1	0.5555555555555555	0.6666666666666666	0.2222222222222222	all			
+Ndrg4	1	0.5	0.5833333333333334	0.7083333333333334	all			
+Neo1	-1	0.5	0.5	1.0	all			
+Neo1	1	0.5714285714285714	0.6071428571428572	1.0	all			
+Nfasc	-1	1.0	0.0	1.0	all			
+Nfasc	1	0.0	1.0	1.0	all			
+Nuak2	1	0.6666666666666666	0.5	0.8333333333333333	all			
+Pbrm1	-1	0.5833333333333334	0.5833333333333334	0.3333333333333333	all			
+Pbrm1	1	0.45555555555555555	0.6222222222222222	0.9333333333333332	all			
+Phactr1	-1	0.5	0.4583333333333333	0.7083333333333333	all			
+Phactr1	1	0.0	0.5	0.0	all			
+Pitpnb	-1	0.6101190476190476	0.5049603174603174	0.7579365079365079	all			
+Pitpnb	1	0.625	0.375	0.0	all			
+Pja2	-1	0.4777777777777778	0.5666666666666667	0.7388888888888889	all			
+Pja2	1	0.3333333333333333	0.3333333333333333	0.0	all			
+Ppip5k2	-1	0.25	0.41666666666666663	0.25	all			
+Ppip5k2	1	0.5444444444444444	0.637037037037037	0.9444444444444445	all			
+Prrc2b	-1	0.3333333333333333	0.5	0.16666666666666666	all			
+Prrc2b	1	0.625	0.5	0.9166666666666667	all			
+Psmg4	-1	0.5416666666666666	0.7083333333333334	0.7083333333333334	all			
+Psmg4	1	0.75	0.7083333333333334	0.5833333333333334	all			
+Pstk	-1	0.6666666666666666	0.0	0.3333333333333333	all			
+Pstk	1	0.5833333333333334	0.08333333333333333	0.25	all			
+Rab11fip3	-1	0.0	0.6666666666666666	0.0	all			
+Rab11fip3	1	1.0	0.8333333333333333	0.5	all			
+Rai14	-1	1.0	0.8333333333333334	1.0	all			
+Rai14	1	1.0	1.0	1.0	all			
+Rbm4	-1	0.5277777777777778	0.7777777777777778	0.611111111111111	all			
+Rbm4	1	0.5555555555555555	0.7777777777777777	0.2222222222222222	all			
+Rbms1	-1	0.7037037037037036	0.6296296296296297	0.6666666666666666	all			
+Rbms1	1	0.4166666666666667	0.27777777777777773	0.16666666666666666	all			
+Rnf14	-1	0.125	0.75	0.125	all			
+Rnf14	1	0.5958333333333333	0.35833333333333334	0.825	all			
+Rpn2	-1	0.5	0.41666666666666663	0.5	all			
+Rpn2	1	0.8095238095238094	0.4920634920634921	0.7023809523809524	all			
+Rubcn	-1	0.5833333333333333	0.25	0.25	all			
+Scarb1	-1	0.75	0.29166666666666663	0.3333333333333333	all			
+Scarb1	1	0.55	0.425	0.35	all			
+Scrib	-1	0.5	0.375	1.0	all			
+Scrib	1	0.47916666666666663	0.6145833333333333	0.75	all			
+Sec22a	-1	0.5833333333333334	0.6666666666666666	0.4166666666666667	all			
+Sec22a	1	0.5666666666666667	0.5166666666666667	0.5666666666666667	all			
+Sipa1l2	-1	0.0	0.5	0.0	all			
+Sipa1l2	1	0.6458333333333333	0.35416666666666663	0.7083333333333333	all			
+Slc38a10	-1	0.3333333333333333	0.3333333333333333	0.5	all			
+Slc38a10	1	0.7222222222222222	0.4444444444444444	0.6666666666666666	all			
+Slc39a13	1	0.0	0.6666666666666666	1.0	all			
+Smarce1	-1	0.25	0.6666666666666666	0.9166666666666667	all			
+Smarce1	1	0.5	1.0	0.0	all			
+Smc5	-1	0.5	0.0	0.0	all			
+Smc5	1	0.5555555555555555	0.7777777777777778	0.6666666666666666	all			
+Sorbs1	-1	0.6333333333333333	0.5222222222222223	0.5555555555555555	all			
+Sorbs1	1	0.3333333333333333	0.6666666666666666	0.5	all			
+Sorbs2	-1	0.5625	0.6458333333333333	0.9166666666666666	all			
+Sorbs2	1	0.8333333333333334	0.7833333333333333	0.6666666666666666	all			
+Sox5	-1	0.0	0.5	0.5	all			
+Sox5	1	1.0	1.0	0.0	all			
+Src	-1	0.5	0.375	1.0	all			
+Src	1	0.4583333333333333	0.5833333333333333	0.3333333333333333	all			
+Srcap	-1	0.25	0.0	0.5	all			
+Srcap	1	0.5333333333333333	0.6333333333333333	0.6	all			
+St7	-1	0.4444444444444444	0.1111111111111111	0.2222222222222222	all			
+St7	1	0.6666666666666666	0.9166666666666666	0.6666666666666666	all			
+Tcf12	-1	0.5	0.3333333333333333	0.8333333333333334	all			
+Tcf12	1	0.8333333333333333	0.5	1.0	all			
+Tecr	-1	0.5555555555555555	0.6888888888888888	0.9333333333333332	all			
+Tecr	1	0.5	0.4166666666666667	0.5	all			
+Tmem184b	-1	1.0	0.5	0.5	all			
+Tmem184b	1	0.6571428571428571	0.6857142857142857	0.9285714285714286	all			
+Tpd52l2	-1	0.625	0.5	0.0	all			
+Tpd52l2	1	0.5327380952380952	0.5119047619047619	0.9523809523809524	all			
+Trim46	-1	0.5	0.0	0.5	all			
+Trim46	1	0.5	0.25	0.625	all			
+Usp48	-1	0.5	0.75	0.75	all			
+Usp48	1	0.6666666666666666	0.3333333333333333	1.0	all			
+Vps39	-1	0.6444444444444444	0.7111111111111111	0.8666666666666667	all			
+Vps39	1	0.5	0.3333333333333333	0.75	all			
+Wdr35	1	0.6499999999999999	0.45	0.8	all			
+Wdr7	1	0.6	0.4	0.8	all			
+Abi2	1	0.75	0.6944444444444445	1.0	ENCODE strong			
+Add1	1	0.16666666666666666	0.5	1.0	ENCODE strong			
+Adgrl2	-1	0.0	0.0	0.0	ENCODE strong			
+Adgrl2	1	0.6499999999999999	0.6333333333333333	1.0	ENCODE strong			
+Ank2	1	0.8333333333333333	0.8333333333333333	1.0	ENCODE strong			
+Ankrd12	1	0.5	1.0	1.0	ENCODE strong			
+Ap1ar	-1	1.0	1.0	1.0	ENCODE strong			
+Ap1ar	1	0.5	0.0	0.0	ENCODE strong			
+Ap2a1	-1	1.0	1.0	0.0	ENCODE strong			
+Ap2a1	1	0.5	0.75	1.0	ENCODE strong			
+Aplp2	-1	0.0	0.0	0.0	ENCODE strong			
+Aplp2	1	0.8333333333333334	0.6666666666666666	1.0	ENCODE strong			
+Asph	-1	0.0	0.2	0.0	ENCODE strong			
+Asph	1	0.9333333333333333	0.8666666666666667	1.0	ENCODE strong			
+Atg13	1	1.0	0.0	1.0	ENCODE strong			
+Atg16l1	1	0.5	0.5	1.0	ENCODE strong			
+Baz2b	1	0.8125	0.5625	0.75	ENCODE strong			
+Bin1	1	0.5	0.625	1.0	ENCODE strong			
+Camk2g	-1	0.5	0.0	0.0	ENCODE strong			
+Camk2g	1	0.3333333333333333	0.6666666666666666	1.0	ENCODE strong			
+Clasp1	1	0.5	0.875	1.0	ENCODE strong			
+Clta	1	0.6527777777777777	0.6805555555555555	1.0	ENCODE strong			
+Ctnna2	-1	0.0	0.3333333333333333	0.0	ENCODE strong			
+Dctn1	1	1.0	0.0	1.0	ENCODE strong			
+Dpf2	1	0.875	0.625	1.0	ENCODE strong			
+Dync1i2	1	0.625	0.75	1.0	ENCODE strong			
+Elmo2	-1	0.6	0.2	1.0	ENCODE strong			
+Elmo2	1	0.6000000000000001	0.6	1.0	ENCODE strong			
+Epb41l3	1	0.675	0.6375	1.0	ENCODE strong			
+Evi5l	1	1.0	1.0	1.0	ENCODE strong			
+Exoc7	1	0.375	0.5208333333333333	1.0	ENCODE strong			
+Fchsd2	1	0.0	0.0	1.0	ENCODE strong			
+Fez2	1	0.375	1.0	1.0	ENCODE strong			
+Fn1	-1	0.0	0.75	1.0	ENCODE strong			
+Frmd4a	1	0.5833333333333333	0.6666666666666666	1.0	ENCODE strong			
+G3bp2	-1	1.0	1.0	0.0	ENCODE strong			
+G3bp2	1	0.0	1.0	1.0	ENCODE strong			
+Gnas	-1	0.0	1.0	0.0	ENCODE strong			
+Gnas	1	0.5	0.5	1.0	ENCODE strong			
+Gnb1	1	1.0	0.5	1.0	ENCODE strong			
+Gphn	-1	0.5	0.5	1.0	ENCODE strong			
+Gpsm1	-1	1.0	1.0	1.0	ENCODE strong			
+Gripap1	1	0.6666666666666666	0.3333333333333333	1.0	ENCODE strong			
+Herc4	-1	1.0	0.0	1.0	ENCODE strong			
+Herc4	1	0.5	1.0	1.0	ENCODE strong			
+Hp1bp3	-1	1.0	0.0	1.0	ENCODE strong			
+Ints10	1	0.25	0.75	1.0	ENCODE strong			
+Kif1b	1	0.6666666666666666	0.3333333333333333	1.0	ENCODE strong			
+Ktn1	1	0.5	1.0	1.0	ENCODE strong			
+Lman2l	1	0.3333333333333333	0.16666666666666666	1.0	ENCODE strong			
+Lysmd4	1	0.5	0.0	1.0	ENCODE strong			
+Map3k7	-1	0.25	0.125	1.0	ENCODE strong			
+Map7d1	-1	0.0	0.0	0.0	ENCODE strong			
+Map7d1	1	0.0	0.5	1.0	ENCODE strong			
+Mast2	1	0.25	0.75	1.0	ENCODE strong			
+Mcf2l	1	1.0	0.5	1.0	ENCODE strong			
+Meis2	1	1.0	0.3333333333333333	1.0	ENCODE strong			
+Mff	1	0.41666666666666663	0.5	1.0	ENCODE strong			
+Neo1	1	0.875	0.75	1.0	ENCODE strong			
+Pbrm1	1	0.75	0.75	1.0	ENCODE strong			
+Phactr1	-1	0.5	0.0	1.0	ENCODE strong			
+Pitpnb	-1	0.75	0.625	1.0	ENCODE strong			
+Ppip5k2	1	0.5	0.6666666666666666	1.0	ENCODE strong			
+Prrc2b	1	0.5	0.5	1.0	ENCODE strong			
+Psmg4	-1	0.0	1.0	1.0	ENCODE strong			
+Psmg4	1	1.0	0.0	0.0	ENCODE strong			
+Pstk	1	1.0	0.0	1.0	ENCODE strong			
+Rab11fip3	1	1.0	0.6666666666666666	1.0	ENCODE strong			
+Rai14	-1	1.0	1.0	1.0	ENCODE strong			
+Rnf14	1	0.6666666666666666	1.0	1.0	ENCODE strong			
+Rpn2	1	0.9166666666666666	0.5833333333333333	1.0	ENCODE strong			
+Scrib	1	0.25	0.5	1.0	ENCODE strong			
+Sipa1l2	-1	0.0	0.5	0.0	ENCODE strong			
+Sipa1l2	1	1.0	0.0	1.0	ENCODE strong			
+Slc38a10	-1	1.0	1.0	0.0	ENCODE strong			
+Slc38a10	1	1.0	1.0	1.0	ENCODE strong			
+Sorbs1	-1	1.0	1.0	1.0	ENCODE strong			
+Sorbs2	-1	0.6666666666666666	0.6666666666666666	0.6666666666666666	ENCODE strong			
+Sorbs2	1	1.0	0.6666666666666666	1.0	ENCODE strong			
+Src	1	0.5	0.5	1.0	ENCODE strong			
+Srcap	1	0.5	0.5	1.0	ENCODE strong			
+St7	-1	0.5	0.0	0.5	ENCODE strong			
+St7	1	0.0	1.0	1.0	ENCODE strong			
+Tcf12	-1	1.0	0.5	1.0	ENCODE strong			
+Tcf12	1	1.0	1.0	1.0	ENCODE strong			
+Tecr	-1	0.375	0.5	1.0	ENCODE strong			
+Tmem184b	1	0.75	1.0	1.0	ENCODE strong			
+Tpd52l2	1	0.625	0.5	1.0	ENCODE strong			
+Wdr35	1	0.75	0.625	1.0	ENCODE strong			
+Wdr7	1	0.6666666666666666	0.3333333333333333	1.0	ENCODE strong			
+Abi2	1	0.75	0.6944444444444445	1.0	strong prenatal			
+Add1	1	0.16666666666666666	0.5	1.0	strong prenatal			
+Adgrl2	1	0.6749999999999999	0.625	1.0	strong prenatal			
+Ank2	1	0.8333333333333333	0.8333333333333333	1.0	strong prenatal			
+Ankrd12	1	0.5	1.0	1.0	strong prenatal			
+Ap1ar	-1	1.0	1.0	1.0	strong prenatal			
+Ap1ar	1	0.5	0.0	0.0	strong prenatal			
+Ap2a1	-1	1.0	1.0	0.0	strong prenatal			
+Ap2a1	1	0.5	0.75	1.0	strong prenatal			
+Aplp2	-1	0.0	0.0	0.0	strong prenatal			
+Aplp2	1	0.8333333333333334	0.6666666666666666	1.0	strong prenatal			
+Asph	-1	0.0	0.2	0.0	strong prenatal			
+Asph	1	0.9333333333333333	0.8666666666666667	1.0	strong prenatal			
+Atg13	1	1.0	0.0	1.0	strong prenatal			
+Atg16l1	1	0.25	0.5	1.0	strong prenatal			
+Baz2b	1	0.75	0.375	1.0	strong prenatal			
+Bin1	1	0.5	0.625	1.0	strong prenatal			
+Camk2g	1	0.3333333333333333	0.6666666666666666	1.0	strong prenatal			
+Clasp1	1	0.5	0.875	1.0	strong prenatal			
+Clta	1	0.6527777777777777	0.6805555555555555	1.0	strong prenatal			
+Ctnna2	-1	0.0	0.3333333333333333	0.0	strong prenatal			
+Dctn1	1	1.0	0.0	1.0	strong prenatal			
+Dpf2	1	0.875	0.625	1.0	strong prenatal			
+Dync1i2	1	0.625	0.75	1.0	strong prenatal			
+Elmo2	-1	0.6	0.2	1.0	strong prenatal			
+Elmo2	1	0.6000000000000001	0.6	1.0	strong prenatal			
+Epb41l3	1	0.675	0.6375	1.0	strong prenatal			
+Evi5l	1	1.0	1.0	1.0	strong prenatal			
+Exoc7	1	0.375	0.5208333333333333	1.0	strong prenatal			
+Fchsd2	1	0.0	0.0	1.0	strong prenatal			
+Fez2	1	0.375	1.0	1.0	strong prenatal			
+Frmd4a	1	0.5833333333333333	0.6666666666666666	1.0	strong prenatal			
+G3bp2	-1	1.0	1.0	0.0	strong prenatal			
+G3bp2	1	0.0	1.0	1.0	strong prenatal			
+Gnas	-1	0.0	1.0	0.0	strong prenatal			
+Gnas	1	0.5	0.5	1.0	strong prenatal			
+Gnb1	1	1.0	0.5	1.0	strong prenatal			
+Gphn	-1	0.5	0.5	1.0	strong prenatal			
+Gripap1	1	0.6666666666666666	0.3333333333333333	1.0	strong prenatal			
+Herc4	1	0.5	1.0	1.0	strong prenatal			
+Ints10	1	0.25	0.75	1.0	strong prenatal			
+Kif1b	1	0.6666666666666666	0.3333333333333333	1.0	strong prenatal			
+Ktn1	1	1.0	1.0	1.0	strong prenatal			
+Lman2l	1	0.3333333333333333	0.16666666666666666	1.0	strong prenatal			
+Lysmd4	1	0.0	0.0	1.0	strong prenatal			
+Map3k7	-1	0.25	0.125	1.0	strong prenatal			
+Map7d1	-1	0.0	0.0	0.0	strong prenatal			
+Map7d1	1	0.0	0.5	1.0	strong prenatal			
+Mast2	1	0.25	0.75	1.0	strong prenatal			
+Mcf2l	1	1.0	0.5	1.0	strong prenatal			
+Meis2	1	1.0	0.3333333333333333	1.0	strong prenatal			
+Mff	1	0.5	0.3333333333333333	1.0	strong prenatal			
+Neo1	1	0.875	0.75	1.0	strong prenatal			
+Pbrm1	1	0.75	0.75	1.0	strong prenatal			
+Phactr1	-1	0.5	0.0	1.0	strong prenatal			
+Pitpnb	-1	0.75	0.625	1.0	strong prenatal			
+Ppip5k2	1	0.5	0.6666666666666666	1.0	strong prenatal			
+Prrc2b	1	0.5	0.5	1.0	strong prenatal			
+Rab11fip3	1	1.0	0.6666666666666666	1.0	strong prenatal			
+Rai14	-1	1.0	1.0	1.0	strong prenatal			
+Rnf14	1	0.6666666666666666	1.0	1.0	strong prenatal			
+Rpn2	1	0.9166666666666666	0.5833333333333333	1.0	strong prenatal			
+Scrib	1	0.25	0.5	1.0	strong prenatal			
+Sipa1l2	-1	0.0	0.5	0.0	strong prenatal			
+Sipa1l2	1	1.0	0.0	1.0	strong prenatal			
+Slc38a10	-1	1.0	1.0	0.0	strong prenatal			
+Slc38a10	1	1.0	1.0	1.0	strong prenatal			
+Sorbs1	-1	1.0	1.0	1.0	strong prenatal			
+Sorbs2	-1	0.6666666666666666	0.6666666666666666	0.5	strong prenatal			
+Sorbs2	1	1.0	0.6666666666666666	1.0	strong prenatal			
+Src	1	0.5	0.5	1.0	strong prenatal			
+Srcap	1	0.0	1.0	1.0	strong prenatal			
+St7	-1	0.0	0.0	0.0	strong prenatal			
+St7	1	0.0	1.0	1.0	strong prenatal			
+Tcf12	1	1.0	1.0	1.0	strong prenatal			
+Tecr	-1	0.375	0.5	1.0	strong prenatal			
+Tmem184b	1	0.75	1.0	1.0	strong prenatal			
+Tpd52l2	1	0.625	0.5	1.0	strong prenatal			
+Wdr35	1	0.625	0.625	1.0	strong prenatal			
+Wdr7	1	1.0	0.5	1.0	strong prenatal			
+Abi2	1	0.75	0.6944444444444445	1.0	strong unflagged			
+Add1	1	0.25	0.25	1.0	strong unflagged			
+Adgrl2	-1	0.0	0.0	0.0	strong unflagged			
+Adgrl2	1	0.6499999999999999	0.6333333333333333	1.0	strong unflagged			
+Ank2	1	0.8333333333333333	0.8333333333333333	1.0	strong unflagged			
+Ankrd12	1	0.5	1.0	1.0	strong unflagged			
+Ap1ar	-1	1.0	1.0	1.0	strong unflagged			
+Ap1ar	1	0.5	0.0	0.0	strong unflagged			
+Ap2a1	-1	1.0	1.0	0.0	strong unflagged			
+Ap2a1	1	0.5	0.75	1.0	strong unflagged			
+Aplp2	-1	0.0	0.0	0.0	strong unflagged			
+Aplp2	1	0.8333333333333334	0.6666666666666666	1.0	strong unflagged			
+Asph	-1	0.0	0.2	0.0	strong unflagged			
+Asph	1	0.9	0.9	1.0	strong unflagged			
+Atg13	1	1.0	0.0	1.0	strong unflagged			
+Atg16l1	1	0.5	0.5	1.0	strong unflagged			
+Baz2b	1	0.8125	0.5625	0.75	strong unflagged			
+Bin1	1	0.5	0.625	1.0	strong unflagged			
+Camk2g	-1	0.5	0.0	0.0	strong unflagged			
+Camk2g	1	0.3333333333333333	0.6666666666666666	1.0	strong unflagged			
+Clasp1	1	0.5	0.875	1.0	strong unflagged			
+Clta	1	0.6527777777777777	0.6805555555555555	1.0	strong unflagged			
+Ctnna2	-1	0.0	0.3333333333333333	0.0	strong unflagged			
+Dctn1	1	1.0	0.0	1.0	strong unflagged			
+Dpf2	1	0.875	0.625	1.0	strong unflagged			
+Dync1i2	1	0.625	0.75	1.0	strong unflagged			
+Elmo2	1	0.6000000000000001	0.6	1.0	strong unflagged			
+Epb41l3	1	0.675	0.6375	1.0	strong unflagged			
+Evi5l	1	1.0	1.0	1.0	strong unflagged			
+Exoc7	1	0.375	0.5208333333333333	1.0	strong unflagged			
+Fchsd2	1	0.0	0.0	1.0	strong unflagged			
+Fez2	1	0.375	1.0	1.0	strong unflagged			
+Frmd4a	1	0.5833333333333333	0.6666666666666666	1.0	strong unflagged			
+G3bp2	-1	1.0	1.0	0.0	strong unflagged			
+G3bp2	1	0.0	1.0	1.0	strong unflagged			
+Gnas	-1	0.0	1.0	0.0	strong unflagged			
+Gnas	1	0.5	0.5	1.0	strong unflagged			
+Gnb1	1	1.0	0.5	1.0	strong unflagged			
+Gphn	-1	0.5	0.5	1.0	strong unflagged			
+Gripap1	1	0.6666666666666666	0.3333333333333333	1.0	strong unflagged			
+Herc4	1	0.5	1.0	1.0	strong unflagged			
+Hp1bp3	-1	1.0	0.0	1.0	strong unflagged			
+Ints10	1	0.25	0.75	1.0	strong unflagged			
+Kif1b	1	0.6666666666666666	0.3333333333333333	1.0	strong unflagged			
+Ktn1	1	0.5	1.0	1.0	strong unflagged			
+Lman2l	1	0.3333333333333333	0.16666666666666666	1.0	strong unflagged			
+Lysmd4	1	1.0	0.0	1.0	strong unflagged			
+Mast2	1	0.25	0.75	1.0	strong unflagged			
+Mcf2l	1	1.0	0.5	1.0	strong unflagged			
+Meis2	1	1.0	0.3333333333333333	1.0	strong unflagged			
+Mff	1	0.41666666666666663	0.5	1.0	strong unflagged			
+Neo1	1	0.875	0.75	1.0	strong unflagged			
+Pbrm1	1	0.75	0.75	1.0	strong unflagged			
+Phactr1	-1	0.5	0.0	1.0	strong unflagged			
+Pitpnb	-1	0.75	0.625	1.0	strong unflagged			
+Ppip5k2	1	0.5	0.6666666666666666	1.0	strong unflagged			
+Prrc2b	1	0.5	0.5	1.0	strong unflagged			
+Psmg4	1	1.0	0.0	0.0	strong unflagged			
+Pstk	1	1.0	0.0	1.0	strong unflagged			
+Rab11fip3	1	1.0	0.6666666666666666	1.0	strong unflagged			
+Rai14	-1	1.0	1.0	1.0	strong unflagged			
+Rnf14	1	0.6666666666666666	1.0	1.0	strong unflagged			
+Rpn2	1	0.9166666666666666	0.5833333333333333	1.0	strong unflagged			
+Scrib	1	0.25	0.5	1.0	strong unflagged			
+Sipa1l2	1	1.0	0.0	1.0	strong unflagged			
+Slc38a10	-1	1.0	1.0	0.0	strong unflagged			
+Slc38a10	1	1.0	1.0	1.0	strong unflagged			
+Sorbs1	-1	1.0	1.0	1.0	strong unflagged			
+Sorbs2	-1	0.6666666666666666	0.6666666666666666	0.6666666666666666	strong unflagged			
+Sorbs2	1	1.0	0.6666666666666666	1.0	strong unflagged			
+Src	1	0.5	0.5	1.0	strong unflagged			
+Srcap	1	0.5	0.5	1.0	strong unflagged			
+St7	-1	0.5	0.0	0.5	strong unflagged			
+St7	1	0.0	1.0	1.0	strong unflagged			
+Tcf12	-1	1.0	0.5	1.0	strong unflagged			
+Tcf12	1	1.0	1.0	1.0	strong unflagged			
+Tecr	-1	0.375	0.5	1.0	strong unflagged			
+Tmem184b	1	0.75	1.0	1.0	strong unflagged			
+Tpd52l2	1	0.625	0.5	1.0	strong unflagged			
+Wdr35	1	0.75	0.625	1.0	strong unflagged			
+Wdr7	1	0.6666666666666666	0.3333333333333333	1.0	strong unflagged			
+Abi1	1	1.0	0.25	1.0	external magnitude >=5			
+Abi2	-1	0.5	0.25	1.0	external magnitude >=5			
+Abi2	1	0.5972222222222222	0.6944444444444445	1.0	external magnitude >=5			
+Ablim1	-1	0.0	0.3333333333333333	0.6666666666666666	external magnitude >=5			
+Acer3	-1	1.0	1.0	0.0	external magnitude >=5			
+Acer3	1	1.0	1.0	0.0	external magnitude >=5			
+Adal	-1	0.5	0.5	1.0	external magnitude >=5			
+Adal	1	0.0	0.25	0.75	external magnitude >=5			
+Add1	-1	1.0	0.0	1.0	external magnitude >=5			
+Add1	1	0.3333333333333333	0.5	0.9166666666666666	external magnitude >=5			
+Adgrl2	1	0.7833333333333333	0.736111111111111	0.9444444444444445	external magnitude >=5			
+Agap1	-1	0.5	0.0	1.0	external magnitude >=5			
+Agap1	1	0.0	0.0	1.0	external magnitude >=5			
+Agfg1	-1	0.6666666666666666	0.611111111111111	0.6666666666666666	external magnitude >=5			
+Agfg1	1	0.3333333333333333	0.3333333333333333	0.5	external magnitude >=5			
+Agrn	-1	0.3333333333333333	0.0	0.0	external magnitude >=5			
+Agrn	1	0.8333333333333333	0.8333333333333333	1.0	external magnitude >=5			
+Ank2	1	0.75	0.5833333333333333	1.0	external magnitude >=5			
+Ankrd12	-1	0.0	0.5	1.0	external magnitude >=5			
+Ankrd12	1	0.25	0.5833333333333333	0.8333333333333333	external magnitude >=5			
+Ap1ar	-1	0.7708333333333333	0.6041666666666667	1.0	external magnitude >=5			
+Ap2a1	-1	0.25	0.0	0.0	external magnitude >=5			
+Ap2a1	1	0.7666666666666666	0.6333333333333333	0.7333333333333334	external magnitude >=5			
+Aplp2	-1	0.0	0.0	0.0	external magnitude >=5			
+Aplp2	1	0.9166666666666666	0.611111111111111	0.6944444444444443	external magnitude >=5			
+Arvcf	1	0.4375	0.5625	0.875	external magnitude >=5			
+Asph	1	0.7933333333333333	0.7466666666666667	1.0	external magnitude >=5			
+Atg13	1	0.8	0.8	0.9	external magnitude >=5			
+Atg16l1	-1	0.0	0.0	0.0	external magnitude >=5			
+Atg16l1	1	0.47222222222222215	0.5	0.6666666666666666	external magnitude >=5			
+Baz2b	-1	0.75	0.0	0.0	external magnitude >=5			
+Baz2b	1	0.8194444444444445	0.7083333333333334	0.611111111111111	external magnitude >=5			
+Bin1	-1	0.75	0.5	0.5	external magnitude >=5			
+Bin1	1	0.6875	0.5208333333333333	0.75	external magnitude >=5			
+Camk2d	-1	0.0	0.0	1.0	external magnitude >=5			
+Camk2d	1	0.5	1.0	0.0	external magnitude >=5			
+Camk2g	1	0.5	0.8125	0.875	external magnitude >=5			
+Chd2	-1	0.75	0.25	0.25	external magnitude >=5			
+Chd2	1	0.0	1.0	1.0	external magnitude >=5			
+Clasp1	1	0.7916666666666666	0.7083333333333333	0.9166666666666666	external magnitude >=5			
+Clta	1	0.6666666666666667	0.675	1.0	external magnitude >=5			
+Col2a1	-1	0.0	0.0	1.0	external magnitude >=5			
+Col2a1	1	1.0	1.0	1.0	external magnitude >=5			
+Csnk1d	-1	0.75	0.75	0.75	external magnitude >=5			
+Csnk1d	1	0.6666666666666666	0.6666666666666666	0.41666666666666663	external magnitude >=5			
+Ctnna2	-1	0.3333333333333333	0.3333333333333333	0.5	external magnitude >=5			
+Ctnna2	1	0.5833333333333333	0.6666666666666666	0.75	external magnitude >=5			
+Dctn1	1	1.0	0.25	1.0	external magnitude >=5			
+Dpf2	1	0.75	0.625	0.875	external magnitude >=5			
+Dync1i2	1	0.6833333333333333	0.7666666666666666	1.0	external magnitude >=5			
+Elmo2	-1	0.4	0.30000000000000004	1.0	external magnitude >=5			
+Elmo2	1	0.625	0.6499999999999999	1.0	external magnitude >=5			
+Eml4	-1	0.38888888888888884	0.1111111111111111	0.4444444444444444	external magnitude >=5			
+Eml4	1	0.5416666666666666	0.7083333333333334	1.0	external magnitude >=5			
+Emsy	-1	0.25	1.0	0.0	external magnitude >=5			
+Epb41l3	1	0.5979166666666667	0.5666666666666667	0.8958333333333334	external magnitude >=5			
+Erc2	-1	0.0	1.0	0.0	external magnitude >=5			
+Erc2	1	1.0	0.75	0.5	external magnitude >=5			
+Evi5l	1	0.8333333333333333	0.5833333333333333	1.0	external magnitude >=5			
+Exoc7	1	0.525	0.4625	0.7541666666666667	external magnitude >=5			
+Fchsd2	1	0.375	0.625	0.875	external magnitude >=5			
+Fez2	1	0.5	0.8125	1.0	external magnitude >=5			
+Fn1	-1	0.5555555555555555	0.5	0.7777777777777777	external magnitude >=5			
+Frmd4a	-1	0.3333333333333333	0.3333333333333333	0.0	external magnitude >=5			
+Frmd4a	1	0.611111111111111	0.5555555555555556	1.0	external magnitude >=5			
+G3bp2	-1	0.5	0.0	0.0	external magnitude >=5			
+G3bp2	1	0.3333333333333333	0.3333333333333333	0.8333333333333333	external magnitude >=5			
+Gnas	1	0.5625	0.625	0.875	external magnitude >=5			
+Gnb1	1	0.5	0.4166666666666667	1.0	external magnitude >=5			
+Golgb1	-1	0.0	1.0	0.0	external magnitude >=5			
+Golgb1	1	1.0	1.0	1.0	external magnitude >=5			
+Gphn	-1	0.16666666666666666	0.41666666666666663	0.5833333333333333	external magnitude >=5			
+Gphn	1	0.0	0.0	0.0	external magnitude >=5			
+Gpsm1	-1	1.0	1.0	0.0	external magnitude >=5			
+Gripap1	1	0.5277777777777778	0.5722222222222222	0.8166666666666667	external magnitude >=5			
+Herc4	-1	1.0	0.0	1.0	external magnitude >=5			
+Herc4	1	0.4444444444444444	0.8333333333333334	0.8333333333333334	external magnitude >=5			
+Hp1bp3	-1	0.3333333333333333	0.6666666666666666	0.8333333333333334	external magnitude >=5			
+Hp1bp3	1	0.0	0.0	0.5	external magnitude >=5			
+Ints10	1	0.5833333333333333	0.41666666666666663	0.875	external magnitude >=5			
+Kif1b	-1	0.0	0.0	0.0	external magnitude >=5			
+Kif1b	1	0.625	0.375	0.8333333333333333	external magnitude >=5			
+Ktn1	-1	0.0	0.8333333333333334	0.16666666666666666	external magnitude >=5			
+Ktn1	1	0.3333333333333333	0.7777777777777777	0.7777777777777777	external magnitude >=5			
+Lef1	-1	0.0	1.0	0.0	external magnitude >=5			
+Lef1	1	0.0	0.0	1.0	external magnitude >=5			
+Lman2l	-1	0.0	0.0	0.0	external magnitude >=5			
+Lman2l	1	0.4	0.30000000000000004	0.9	external magnitude >=5			
+Lysmd4	1	0.5	0.5	0.5	external magnitude >=5			
+Map3k7	-1	0.2916666666666667	0.5416666666666666	0.75	external magnitude >=5			
+Map7d1	-1	0.3333333333333333	0.3333333333333333	0.3333333333333333	external magnitude >=5			
+Map7d1	1	0.5	0.6666666666666666	0.8333333333333334	external magnitude >=5			
+Mast2	1	0.16666666666666666	0.6666666666666666	0.75	external magnitude >=5			
+Mcf2l	-1	0.0	1.0	0.0	external magnitude >=5			
+Mcf2l	1	0.5	0.75	0.5	external magnitude >=5			
+Mef2c	-1	1.0	0.0	0.0	external magnitude >=5			
+Mef2c	1	1.0	0.5	0.5	external magnitude >=5			
+Meis2	1	0.8333333333333333	0.75	1.0	external magnitude >=5			
+Mff	-1	0.6666666666666666	0.3333333333333333	0.0	external magnitude >=5			
+Mff	1	0.6666666666666666	0.5	0.8333333333333334	external magnitude >=5			
+Mrpl30	-1	0.20833333333333331	0.20833333333333331	0.9166666666666666	external magnitude >=5			
+Mrpl30	1	0.3333333333333333	0.6666666666666666	0.5416666666666666	external magnitude >=5			
+Myo18a	-1	1.0	1.0	1.0	external magnitude >=5			
+Myo18a	1	0.5	0.5	0.5	external magnitude >=5			
+Ncor2	-1	0.3333333333333333	0.6666666666666666	0.0	external magnitude >=5			
+Ndrg4	-1	1.0	0.0	0.0	external magnitude >=5			
+Neo1	1	0.6	0.6	1.0	external magnitude >=5			
+Nfasc	1	0.0	1.0	1.0	external magnitude >=5			
+Nuak2	1	0.0	1.0	1.0	external magnitude >=5			
+Pbrm1	-1	0.0	1.0	0.0	external magnitude >=5			
+Pbrm1	1	0.5	0.7083333333333334	1.0	external magnitude >=5			
+Phactr1	-1	0.5	0.5	1.0	external magnitude >=5			
+Pitpnb	-1	0.7916666666666666	0.625	0.6666666666666666	external magnitude >=5			
+Pja2	-1	0.8333333333333334	0.3333333333333333	1.0	external magnitude >=5			
+Ppip5k2	-1	0.0	0.3333333333333333	1.0	external magnitude >=5			
+Ppip5k2	1	0.5833333333333334	0.6388888888888888	1.0	external magnitude >=5			
+Prrc2b	-1	0.5	0.5	0.0	external magnitude >=5			
+Prrc2b	1	0.625	0.5	1.0	external magnitude >=5			
+Psmg4	-1	0.5	0.9166666666666666	0.8333333333333334	external magnitude >=5			
+Psmg4	1	1.0	1.0	1.0	external magnitude >=5			
+Pstk	-1	0.6666666666666666	0.0	0.3333333333333333	external magnitude >=5			
+Pstk	1	0.5833333333333334	0.08333333333333333	0.25	external magnitude >=5			
+Rab11fip3	-1	0.0	1.0	0.0	external magnitude >=5			
+Rab11fip3	1	1.0	0.8333333333333333	0.5	external magnitude >=5			
+Rai14	-1	1.0	1.0	1.0	external magnitude >=5			
+Rai14	1	1.0	1.0	1.0	external magnitude >=5			
+Rbm4	-1	0.6666666666666666	0.8333333333333334	0.5833333333333334	external magnitude >=5			
+Rbm4	1	1.0	0.0	1.0	external magnitude >=5			
+Rbms1	-1	0.5833333333333333	0.5	1.0	external magnitude >=5			
+Rbms1	1	0.3333333333333333	0.0	1.0	external magnitude >=5			
+Rnf14	-1	0.0	1.0	0.0	external magnitude >=5			
+Rnf14	1	0.6875	0.35416666666666663	0.9375	external magnitude >=5			
+Rpn2	1	0.9027777777777777	0.5138888888888888	0.7083333333333333	external magnitude >=5			
+Rubcn	-1	0.6666666666666666	0.3333333333333333	1.0	external magnitude >=5			
+Scarb1	-1	0.875	0.25	0.25	external magnitude >=5			
+Scarb1	1	0.3333333333333333	0.3333333333333333	0.5	external magnitude >=5			
+Scrib	-1	0.25	0.25	1.0	external magnitude >=5			
+Scrib	1	0.47916666666666663	0.6145833333333333	0.75	external magnitude >=5			
+Sec22a	-1	0.5	1.0	0.0	external magnitude >=5			
+Sec22a	1	1.0	1.0	1.0	external magnitude >=5			
+Sipa1l2	-1	0.0	0.5	0.0	external magnitude >=5			
+Sipa1l2	1	0.75	0.3333333333333333	0.8333333333333333	external magnitude >=5			
+Slc38a10	-1	0.16666666666666666	0.16666666666666666	0.5	external magnitude >=5			
+Slc38a10	1	0.7222222222222222	0.47222222222222215	0.6666666666666666	external magnitude >=5			
+Slc39a13	1	0.0	0.6666666666666666	1.0	external magnitude >=5			
+Smarce1	-1	0.25	0.5	1.0	external magnitude >=5			
+Smc5	1	1.0	1.0	1.0	external magnitude >=5			
+Sorbs1	-1	0.3333333333333333	0.7777777777777777	0.6666666666666666	external magnitude >=5			
+Sorbs1	1	0.0	1.0	0.25	external magnitude >=5			
+Sorbs2	-1	0.6458333333333333	0.6458333333333333	1.0	external magnitude >=5			
+Sorbs2	1	0.75	0.7083333333333333	1.0	external magnitude >=5			
+Sox5	-1	0.0	0.5	0.5	external magnitude >=5			
+Src	-1	1.0	0.0	1.0	external magnitude >=5			
+Src	1	0.75	0.75	1.0	external magnitude >=5			
+Srcap	-1	0.0	0.0	0.5	external magnitude >=5			
+Srcap	1	0.5555555555555555	0.4444444444444444	0.5555555555555555	external magnitude >=5			
+St7	-1	0.75	0.25	0.5	external magnitude >=5			
+St7	1	0.41666666666666663	0.8333333333333333	1.0	external magnitude >=5			
+Tcf12	-1	0.6666666666666666	0.8333333333333334	1.0	external magnitude >=5			
+Tcf12	1	0.75	0.5	1.0	external magnitude >=5			
+Tecr	-1	0.5833333333333333	0.5333333333333333	0.9	external magnitude >=5			
+Tecr	1	0.75	0.4166666666666667	0.8333333333333334	external magnitude >=5			
+Tmem184b	1	0.8333333333333333	0.7083333333333333	1.0	external magnitude >=5			
+Tpd52l2	1	0.5	0.5625	1.0	external magnitude >=5			
+Trim46	1	1.0	0.0	1.0	external magnitude >=5			
+Usp48	-1	0.5	0.0	1.0	external magnitude >=5			
+Usp48	1	0.5	0.25	1.0	external magnitude >=5			
+Wdr35	1	0.6666666666666667	0.5208333333333333	0.875	external magnitude >=5			
+Wdr7	1	0.6666666666666666	0.6666666666666666	1.0	external magnitude >=5			
+Abi2	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Add1	1	0.0	0.6666666666666666	1.0	strong, opposite RNA and local			
+Adgrl2	1	0.0	0.375	1.0	strong, opposite RNA and local			
+Ank2	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Ankrd12	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Ap1ar	1	1.0	0.0	0.0	strong, opposite RNA and local			
+Ap2a1	-1	1.0	1.0	0.0	strong, opposite RNA and local			
+Ap2a1	1	0.0	0.75	1.0	strong, opposite RNA and local			
+Aplp2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Asph	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Atg16l1	1	0.0	0.25	1.0	strong, opposite RNA and local			
+Baz2b	1	0.5	0.3333333333333333	0.5	strong, opposite RNA and local			
+Bin1	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Camk2g	-1	1.0	0.0	0.0	strong, opposite RNA and local			
+Camk2g	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Clasp1	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Clta	1	0.0	0.875	1.0	strong, opposite RNA and local			
+Dpf2	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Dync1i2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Elmo2	-1	0.0	0.5	1.0	strong, opposite RNA and local			
+Elmo2	1	0.0	0.16666666666666666	1.0	strong, opposite RNA and local			
+Epb41l3	1	0.0	0.4583333333333333	1.0	strong, opposite RNA and local			
+Exoc7	1	0.0	0.25	1.0	strong, opposite RNA and local			
+Fchsd2	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Fez2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Fn1	-1	0.0	0.75	1.0	strong, opposite RNA and local			
+Frmd4a	1	0.0	1.0	1.0	strong, opposite RNA and local			
+G3bp2	-1	1.0	1.0	0.0	strong, opposite RNA and local			
+G3bp2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Gnas	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Gphn	-1	0.0	0.0	1.0	strong, opposite RNA and local			
+Gripap1	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Herc4	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Ints10	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Kif1b	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Ktn1	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Lman2l	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Lysmd4	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Map3k7	-1	0.0	0.25	1.0	strong, opposite RNA and local			
+Map7d1	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Mast2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Mff	1	0.0	0.5	1.0	strong, opposite RNA and local			
+Neo1	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Pbrm1	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Phactr1	-1	0.0	0.0	1.0	strong, opposite RNA and local			
+Pitpnb	-1	0.0	0.0	1.0	strong, opposite RNA and local			
+Ppip5k2	1	0.0	0.75	1.0	strong, opposite RNA and local			
+Prrc2b	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Psmg4	-1	0.0	1.0	1.0	strong, opposite RNA and local			
+Psmg4	1	1.0	0.0	0.0	strong, opposite RNA and local			
+Rnf14	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Rpn2	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Scrib	1	0.0	0.375	1.0	strong, opposite RNA and local			
+Slc38a10	-1	1.0	1.0	0.0	strong, opposite RNA and local			
+Sorbs2	-1	0.5	1.0	0.5	strong, opposite RNA and local			
+Src	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Srcap	1	0.0	1.0	1.0	strong, opposite RNA and local			
+St7	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Tecr	-1	0.0	0.25	1.0	strong, opposite RNA and local			
+Tmem184b	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Tpd52l2	1	0.0	0.08333333333333333	1.0	strong, opposite RNA and local			
+Wdr35	1	0.0	1.0	1.0	strong, opposite RNA and local			
+Wdr7	1	0.0	0.0	1.0	strong, opposite RNA and local			
+Abi1	-1			0.5	peer all	0.5	0.5	0.5
+Abi1	1			0.6666666666666666	peer all	1.0	1.0	1.0
+Abi2	-1			1.0	peer all	0.0	0.0	0.125
+Abi2	1			0.8777777777777778	peer all	0.8111111111111112	0.8111111111111112	0.8388888888888889
+Ablim1	-1			0.6666666666666666	peer all	0.8888888888888888	0.7222222222222222	0.8888888888888888
+Ablim1	1			0.0	peer all	1.0	1.0	1.0
+Acer3	-1			0.611111111111111	peer all	0.4444444444444444	0.4444444444444444	0.4444444444444444
+Acer3	1			0.6666666666666666	peer all	0.5	0.5	0.5
+Adal	-1			0.8888888888888888	peer all	0.38888888888888884	0.38888888888888884	0.38888888888888884
+Adal	1			0.8333333333333334	peer all	0.75	0.75	0.9166666666666666
+Add1	-1			0.3333333333333333	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Add1	1			0.7555555555555555	peer all	0.7833333333333333	0.7833333333333333	0.7833333333333333
+Adgrl2	-1			0.5	peer all	0.3333333333333333	0.3333333333333333	0.3
+Adgrl2	1			0.8555555555555555	peer all	0.9020833333333333	0.9070833333333334	0.9120833333333334
+Agfg1	-1			0.5	peer all	0.5	0.46296296296296297	0.5
+Agfg1	1			0.19444444444444442	peer all	0.4444444444444444	0.1111111111111111	0.4444444444444444
+Agrn	1			1.0	peer all	1.0	1.0	1.0
+Ankrd12	-1			1.0	peer all	0.0	0.0	0.0
+Ankrd12	1			0.9166666666666667	peer all	0.5	0.5	0.5
+Ap1ar	-1			0.9333333333333332	peer all	0.6666666666666666	0.6666666666666666	0.6666666666666666
+Ap1ar	1			0.5	peer all	0.0	0.0	0.0
+Ap2a1	-1			0.0	peer all	0.16666666666666666	0.16666666666666666	0.0
+Ap2a1	1			0.5	peer all	0.75	0.8611111111111112	0.8055555555555555
+Aplp2	-1			0.16666666666666666	peer all	0.375	0.20833333333333331	0.20833333333333331
+Aplp2	1			0.5958333333333333	peer all	0.8041666666666667	0.8041666666666667	0.8041666666666667
+App	-1			0.75	peer all	1.0	1.0	1.0
+App	1			0.6666666666666666	peer all	0.0	0.0	0.0
+Arvcf	-1			0.0	peer all	0.0	0.0	0.0
+Arvcf	1			0.9166666666666667	peer all	0.9166666666666667	0.9166666666666667	0.9166666666666667
+Asph	-1			0.25	peer all	0.25	0.2	0.2
+Asph	1			0.7023809523809524	peer all	0.8690476190476191	0.9023809523809524	0.9023809523809524
+Atg13	-1			1.0	peer all	0.0	0.0	0.0
+Atg13	1			0.7857142857142857	peer all	0.8690476190476191	0.8690476190476191	0.8690476190476191
+Atg16l1	-1			0.3333333333333333	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Atg16l1	1			0.6111111111111112	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Baz2b	-1			0.25	peer all	0.25	0.25	0.25
+Baz2b	1			0.6761904761904761	peer all	0.9047619047619048	0.9404761904761904	0.9166666666666666
+Bin1	-1			0.4444444444444444	peer all	0.611111111111111	0.611111111111111	0.611111111111111
+Bin1	1			0.5	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Camk2d	-1			0.5	peer all	0.0	0.0	0.0
+Camk2d	1			0.0	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Camk2g	-1			0.0	peer all	0.25	0.5	0.0
+Camk2g	1			0.875	peer all	1.0	0.9166666666666667	0.9166666666666667
+Chd2	-1			0.125	peer all	0.5	0.5	0.5
+Chd2	1			0.8333333333333333	peer all	1.0	1.0	1.0
+Clasp1	-1			0.0	peer all	0.75	0.75	0.75
+Clasp1	1			0.7749999999999999	peer all	0.75	0.5666666666666667	0.7833333333333333
+Clta	-1			0.5	peer all	0.5	0.5	0.5
+Clta	1			0.6666666666666666	peer all	0.9333333333333332	0.9148148148148149	0.8592592592592593
+Col2a1	-1			1.0	peer all	0.75	0.75	0.75
+Col2a1	1			0.5	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Csnk1d	-1			0.6875	peer all	0.625	0.625	0.625
+Csnk1d	1			0.47916666666666663	peer all	0.5833333333333333	0.5833333333333333	0.5833333333333333
+Ctnna2	-1			0.5833333333333333	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Ctnna2	1			0.75	peer all	0.75	0.75	0.75
+Dctn1	-1			0.6666666666666666	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Dctn1	1			0.6277777777777778	peer all	0.8777777777777778	0.8777777777777778	0.8777777777777778
+Dpf2	-1			0.0	peer all	0.0	0.125	0.0
+Dpf2	1			0.6190476190476191	peer all	0.8214285714285715	0.8214285714285715	0.8214285714285715
+Dync1i2	-1			0.16666666666666666	peer all	0.6666666666666666	0.6666666666666666	0.6666666666666666
+Dync1i2	1			0.6666666666666666	peer all	0.6	0.7722222222222221	0.6333333333333333
+Elmo2	-1			0.8333333333333334	peer all	0.7222222222222222	0.7222222222222222	0.7222222222222222
+Elmo2	1			0.8333333333333334	peer all	0.9166666666666666	0.9166666666666666	0.9166666666666666
+Eml4	-1			0.611111111111111	peer all	0.5555555555555555	0.5555555555555555	0.5555555555555555
+Eml4	1			0.9333333333333332	peer all	0.9333333333333332	0.9333333333333332	0.9333333333333332
+Emsy	-1			1.0	peer all	1.0	1.0	1.0
+Epb41l3	-1			0.3333333333333333	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Epb41l3	1			0.9166666666666667	peer all	0.6708333333333334	0.6708333333333334	0.6708333333333334
+Erc2	-1			0.0	peer all	0.5	0.5	0.5
+Erc2	1			0.5	peer all	1.0	1.0	1.0
+Evi5l	1			1.0	peer all	1.0	1.0	1.0
+Exoc7	-1			0.5	peer all	0.25	0.5	0.25
+Exoc7	1			0.719047619047619	peer all	0.7357142857142858	0.711904761904762	0.7357142857142858
+Fchsd2	-1			1.0	peer all	0.5	0.5	0.5
+Fchsd2	1			0.9	peer all	0.7	0.7	0.7
+Fez2	-1			0.6666666666666666	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Fez2	1			0.5714285714285715	peer all	0.7936507936507936	0.8174603174603176	0.8412698412698413
+Fn1	-1			0.8333333333333334	peer all	1.0	1.0	1.0
+Fn1	1			0.5	peer all	0.0	0.0	0.0
+Frmd4a	-1			0.5	peer all	0.5	0.16666666666666666	0.16666666666666666
+Frmd4a	1			0.9	peer all	0.8	0.8333333333333334	0.8
+G3bp2	-1			0.16666666666666666	peer all	0.3333333333333333	0.3333333333333333	0.25
+G3bp2	1			0.7222222222222222	peer all	0.7777777777777777	0.7777777777777777	0.7777777777777777
+Gnas	-1			0.0	peer all	0.0	0.0	0.0
+Gnas	1			0.7222222222222222	peer all	0.7222222222222222	0.7222222222222222	0.7222222222222222
+Gnb1	-1			0.16666666666666666	peer all	0.0	0.0	0.0
+Gnb1	1			0.6666666666666666	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Golgb1	-1			0.0	peer all	1.0	1.0	1.0
+Golgb1	1			1.0	peer all	0.0	0.0	0.0
+Gphn	-1			0.5833333333333333	peer all	0.5833333333333333	0.5833333333333333	0.5833333333333333
+Gphn	1			0.0	peer all	0.5	0.0	0.5
+Gpsm1	-1			0.7222222222222222	peer all	0.6666666666666666	0.6666666666666666	0.6666666666666666
+Gpsm1	1			0.6388888888888888	peer all	0.75	0.75	0.6666666666666666
+Gripap1	-1			1.0	peer all	0.0	0.0	0.0
+Gripap1	1			0.719047619047619	peer all	0.9523809523809524	0.9523809523809524	0.9523809523809524
+Herc4	-1			1.0	peer all	1.0	1.0	1.0
+Herc4	1			0.8888888888888888	peer all	1.0	1.0	1.0
+Hp1bp3	-1			0.7666666666666666	peer all	0.7666666666666666	0.7666666666666666	0.7666666666666666
+Hp1bp3	1			0.38888888888888884	peer all	0.4444444444444444	0.4444444444444444	0.4444444444444444
+Ints10	-1			0.25	peer all	0.0	0.0	0.0
+Ints10	1			0.7023809523809524	peer all	0.8214285714285715	0.9047619047619048	0.8214285714285715
+Kif1b	-1			0.75	peer all	0.75	0.75	0.75
+Kif1b	1			0.9	peer all	0.9	0.9	0.9
+Ktn1	-1			0.3333333333333333	peer all	0.0	0.0	0.16666666666666666
+Ktn1	1			0.5888888888888889	peer all	0.41111111111111115	0.41111111111111115	0.41111111111111115
+Lef1	-1			0.0	peer all	0.0	0.0	0.0
+Lef1	1			0.3333333333333333	peer all	1.0	1.0	1.0
+Lman2l	-1			0.25	peer all	0.5	0.5	0.5
+Lman2l	1			0.8333333333333333	peer all	0.9	0.8166666666666667	0.8166666666666667
+Lysmd4	1			0.5	peer all	0.75	0.75	0.5
+Map3k7	-1			0.8666666666666667	peer all	0.7333333333333334	0.7333333333333334	0.7333333333333334
+Map3k7	1			0.75	peer all	1.0	1.0	1.0
+Map7d1	-1			0.47222222222222215	peer all	0.5555555555555555	0.5555555555555555	0.5555555555555555
+Map7d1	1			0.8055555555555555	peer all	0.6944444444444443	0.6944444444444443	0.6944444444444443
+Mast2	-1			1.0	peer all	0.0	0.0	0.0
+Mast2	1			0.7222222222222222	peer all	0.8888888888888888	0.8888888888888888	0.8888888888888888
+Mcf2l	1			0.6666666666666666	peer all	0.6666666666666666	0.6666666666666666	0.8333333333333333
+Mef2c	-1			0.0	peer all	0.0	1.0	0.0
+Mef2c	1			0.5	peer all	0.5	0.5	0.25
+Meis2	-1			1.0	peer all	1.0	1.0	1.0
+Meis2	1			0.9166666666666667	peer all	0.7166666666666667	0.6888888888888889	0.6611111111111111
+Mff	-1			0.16666666666666666	peer all	0.5	0.5833333333333334	0.5833333333333334
+Mff	1			0.8222222222222223	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Mms19	-1			0.3333333333333333	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Mms19	1			0.5	peer all	0.25	0.25	0.25
+Mrpl30	-1			0.75	peer all	0.75	0.75	0.75
+Mrpl30	1			0.6666666666666666	peer all	0.8333333333333333	0.8333333333333333	0.8333333333333333
+Myo18a	-1			0.5833333333333333	peer all	1.0	1.0	1.0
+Myo18a	1			0.5	peer all	0.5	0.5	1.0
+Ndrg4	-1			0.2222222222222222	peer all	0.1111111111111111	0.1111111111111111	0.1111111111111111
+Ndrg4	1			0.7083333333333334	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Neo1	-1			1.0	peer all	0.0	0.0	0.0
+Neo1	1			1.0	peer all	0.6607142857142857	0.6607142857142857	0.6607142857142857
+Nfasc	-1			1.0	peer all	1.0	1.0	1.0
+Nfasc	1			1.0	peer all	1.0	1.0	1.0
+Nuak2	1			1.0	peer all	1.0	1.0	1.0
+Pbrm1	-1			0.3333333333333333	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Pbrm1	1			0.9333333333333332	peer all	0.8888888888888888	0.8888888888888888	0.8888888888888888
+Phactr1	-1			0.5	peer all	0.75	0.75	0.75
+Phactr1	1			0.0	peer all	1.0	1.0	0.5
+Pitpnb	-1			0.7579365079365079	peer all	1.0	1.0	1.0
+Pitpnb	1			0.0	peer all	0.0	0.25	0.125
+Pja2	-1			0.7388888888888889	peer all	0.8222222222222223	0.7555555555555555	0.8222222222222223
+Pja2	1			0.0	peer all	0.0	0.0	0.0
+Ppip5k2	-1			0.25	peer all	0.25	0.25	0.25
+Ppip5k2	1			0.9444444444444445	peer all	0.8222222222222223	0.8037037037037037	0.8222222222222223
+Prrc2b	-1			0.16666666666666666	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Prrc2b	1			0.9166666666666667	peer all	0.9166666666666667	0.9166666666666667	0.9166666666666667
+Psmg4	-1			0.7083333333333334	peer all	0.7916666666666666	0.7916666666666666	0.7916666666666666
+Psmg4	1			0.5833333333333334	peer all	0.375	0.375	0.375
+Pstk	-1			0.3333333333333333	peer all	0.0	0.0	0.0
+Pstk	1			0.25	peer all	0.6666666666666666	0.75	0.6666666666666666
+Rab11fip3	-1			0.0	peer all	0.5	0.0	0.0
+Rai14	-1			1.0	peer all	1.0	1.0	1.0
+Rbm4	-1			0.611111111111111	peer all	0.6388888888888888	0.6388888888888888	0.7222222222222222
+Rbm4	1			0.2222222222222222	peer all	0.7777777777777777	0.7777777777777777	0.7777777777777777
+Rbms1	-1			0.6666666666666666	peer all	0.6666666666666666	0.7037037037037037	0.6666666666666666
+Rbms1	1			0.16666666666666666	peer all	0.25	0.25	0.25
+Rnf14	-1			0.125	peer all	0.5	0.5	0.75
+Rnf14	1			0.825	peer all	0.9583333333333334	0.9583333333333334	0.9583333333333334
+Rpn2	-1			0.5	peer all	0.0	0.0	0.0
+Rpn2	1			0.7023809523809524	peer all	0.8690476190476191	0.8690476190476191	0.8690476190476191
+Rubcn	-1			0.5	peer all	1.0	0.6666666666666666	0.8333333333333333
+Scarb1	-1			0.3333333333333333	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Scarb1	1			0.35	peer all	0.775	0.775	0.775
+Scrib	-1			1.0	peer all	0.0	0.0	0.0
+Scrib	1			0.8333333333333333	peer all	0.875	0.875	0.875
+Sec22a	-1			0.4166666666666667	peer all	0.611111111111111	0.611111111111111	0.611111111111111
+Sec22a	1			0.5666666666666667	peer all	0.6333333333333333	0.6666666666666666	0.6666666666666666
+Sipa1l2	-1			0.0	peer all	1.0	1.0	1.0
+Sipa1l2	1			0.7083333333333333	peer all	0.875	0.875	0.875
+Slc38a10	-1			0.5	peer all	0.5	0.3333333333333333	0.5
+Slc38a10	1			0.6666666666666666	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Slc39a13	1			1.0	peer all	0.3333333333333333	0.3333333333333333	0.3333333333333333
+Smarce1	-1			1.0	peer all	1.0	1.0	1.0
+Smarce1	1			0.0	peer all	0.0	0.0	0.0
+Smc5	-1			0.0	peer all	0.5	0.5	0.5
+Smc5	1			0.6666666666666666	peer all	0.8888888888888888	1.0	1.0
+Sorbs1	-1			0.5555555555555555	peer all	1.0	1.0	1.0
+Sorbs1	1			0.5	peer all	0.16666666666666666	0.16666666666666666	0.16666666666666666
+Sorbs2	-1			0.9166666666666666	peer all	0.8333333333333333	0.8055555555555556	0.7708333333333333
+Sorbs2	1			0.6666666666666666	peer all	0.6583333333333333	0.6583333333333333	0.6583333333333333
+Sox5	-1			1.0	peer all	1.0	1.0	1.0
+Sox5	1			0.0	peer all	0.0	0.0	0.0
+Srcap	-1			0.5	peer all	0.5	0.5	0.5
+Srcap	1			0.6	peer all	0.9333333333333332	0.9333333333333332	0.9333333333333332
+St7	-1			0.2222222222222222	peer all	0.1111111111111111	0.1111111111111111	0.1111111111111111
+St7	1			0.6666666666666666	peer all	0.5833333333333334	0.5833333333333334	0.6666666666666666
+Tcf12	-1			0.8333333333333334	peer all	0.8333333333333334	0.8333333333333334	0.8333333333333334
+Tcf12	1			1.0	peer all	0.6666666666666666	0.6666666666666666	0.6666666666666666
+Tecr	-1			0.9333333333333332	peer all	0.5888888888888889	0.5888888888888889	0.5888888888888889
+Tecr	1			0.5	peer all	1.0	1.0	1.0
+Tmem184b	-1			0.5	peer all	0.0	0.0	0.0
+Tmem184b	1			0.9285714285714286	peer all	0.6571428571428571	0.6571428571428571	0.6571428571428571
+Tpd52l2	-1			0.0	peer all	0.0	0.0	0.0
+Tpd52l2	1			0.9523809523809524	peer all	0.9523809523809524	0.9523809523809524	0.9077380952380952
+Trim46	-1			0.0	peer all	0.0	0.0	0.0
+Trim46	1			1.0	peer all	1.0	1.0	1.0
+Usp48	-1			1.0	peer all	0.0	0.0	0.0
+Usp48	1			1.0	peer all	0.6666666666666666	0.6666666666666666	0.6666666666666666
+Vps39	-1			0.9166666666666666	peer all	0.38888888888888884	0.38888888888888884	0.38888888888888884
+Vps39	1			0.7222222222222222	peer all	0.8888888888888888	0.8888888888888888	0.8888888888888888
+Wdr35	1			0.8	peer all	0.7	0.7	0.7
+Abi2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Add1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Adgrl2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ankrd12	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ap1ar	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ap1ar	1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Ap2a1	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Ap2a1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Aplp2	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Aplp2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Asph	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Asph	1			1.0	peer ENCODE strong	0.8333333333333333	0.9666666666666666	0.8999999999999999
+Atg13	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Atg16l1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Baz2b	1			0.75	peer ENCODE strong	0.75	0.75	0.75
+Bin1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Camk2g	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Camk2g	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Clasp1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Clta	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ctnna2	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Dctn1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Dpf2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Dync1i2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Elmo2	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Elmo2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Epb41l3	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Evi5l	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Exoc7	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Fchsd2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Fez2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Fn1	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Frmd4a	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+G3bp2	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+G3bp2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Gnas	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Gnas	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Gnb1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Gphn	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Gpsm1	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Gripap1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Herc4	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Herc4	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Hp1bp3	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ints10	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Kif1b	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ktn1	1			1.0	peer ENCODE strong	0.5	0.5	0.5
+Lman2l	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Lysmd4	1			1.0	peer ENCODE strong	0.5	0.5	0.0
+Map3k7	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Map7d1	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Map7d1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Mast2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Mcf2l	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Meis2	1			1.0	peer ENCODE strong	0.0	0.0	0.0
+Mff	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Neo1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Pbrm1	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Phactr1	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Pitpnb	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Ppip5k2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Prrc2b	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Psmg4	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Psmg4	1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Pstk	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Rai14	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Rnf14	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Rpn2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Scrib	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Sipa1l2	-1			0.0	peer ENCODE strong	1.0	1.0	1.0
+Sipa1l2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Slc38a10	-1			0.0	peer ENCODE strong	0.0	0.0	0.0
+Slc38a10	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Sorbs1	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Sorbs2	-1			0.6666666666666666	peer ENCODE strong	0.3333333333333333	0.2222222222222222	0.3333333333333333
+Sorbs2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Srcap	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+St7	-1			0.5	peer ENCODE strong	0.0	0.0	0.0
+St7	1			1.0	peer ENCODE strong	0.0	0.0	0.0
+Tcf12	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Tcf12	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Tecr	-1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Tmem184b	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Tpd52l2	1			1.0	peer ENCODE strong	1.0	1.0	1.0
+Wdr35	1			1.0	peer ENCODE strong	0.75	0.75	0.75

@@ -1,0 +1,5 @@
+figure	panel	unit	source_tables	width	editable_formats
+measurement_figure	a	One fit per held-out gene and model	trajectory_prior_rna_weights.tsv	183 mm	PDF and SVG
+measurement_figure	b	One point per held-out gene	timing_attribution_by_gene.tsv	183 mm	PDF and SVG
+measurement_figure	c	Ranked errors across 97 genes	timing_attribution_by_gene.tsv;gene_errors.tsv	183 mm	PDF and SVG
+measurement_figure	d	10,000 paired gene resamples	timing_attribution.tsv;trajectory_prior_rna_rows.tsv.gz	183 mm	PDF and SVG

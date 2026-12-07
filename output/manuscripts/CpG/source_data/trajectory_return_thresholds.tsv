@@ -1,0 +1,13 @@
+threshold	tolerance	model	eligible_profiles	eligible_events	supported	genes
+5.0	5	local	2	2	0	
+5.0	5	distant	2	2	0	
+5.0	10	local	7	6	2	Ktn1,Tcf12
+5.0	10	distant	7	6	0	
+7.5	5	local	0	0	0	
+7.5	5	distant	0	0	0	
+7.5	10	local	2	1	0	
+7.5	10	distant	2	1	0	
+10.0	5	local	0	0	0	
+10.0	5	distant	0	0	0	
+10.0	10	local	2	1	0	
+10.0	10	distant	2	1	0	

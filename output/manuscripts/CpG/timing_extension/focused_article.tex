@@ -1,0 +1,143 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Cambria}
+\setsansfont{Calibri}
+\usepackage{graphicx,booktabs,longtable,array,ragged2e,float,xcolor,hyperref,placeins,needspace}
+\definecolor{ink}{HTML}{213E50}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\hypersetup{pdftitle={Does local CpG methylation improve developmental exon-inclusion predictions beyond earlier RNA?},pdfauthor={Robin Gounder and Samuel Schmidt},pdfkeywords={DNA methylation, CpG, alternative splicing, exon inclusion, mouse development, RNA sequencing, prediction error}}
+\begin{document}
+
+{\sffamily\bfseries\color{ink}\fontsize{22}{25}\selectfont Does local CpG methylation improve developmental exon-inclusion predictions beyond earlier RNA?\par}\vspace{6pt}
+Robin Gounder\textsuperscript{1}, Samuel Schmidt\textsuperscript{1,2}\newline{}
+\textsuperscript{1}Vaionex Corporation · \textsuperscript{2}Cornell University\newline{}
+Correspondence: \href{mailto:robin@vaionex.com}{robin\allowbreak{}@vaio\allowbreak{}nex.c\allowbreak{}om}\newline{}
+7 December 2026
+
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Abstract}{section1}
+\Needspace{4\baselineskip}\section*{Abstract}
+We tested whether a local CpG measurement improves prediction of how exon inclusion changes between developing mouse tissues. We compared the same exon, tissue pair and interval using earlier RNA alone and earlier RNA plus local methylation. Model weights were learned in ENCODE with the test gene held out. Across 654 comparisons in 97 genes, mean absolute error against an independent RNA series was 7.260 percentage points for earlier RNA and 7.322 after adding local methylation. The paired change was +0.062 points (95\% gene-bootstrap interval −0.003 to +0.136). Four genes improved by at least half a percentage point and four worsened by that amount. At \emph{Tmem184b}, the same tissue ordering recurred in two RNA series, yet a 25.5-\allowbreak{}point gain in protection at the nominated site in limb coincided with exon inclusion below 7\%. Bulk local CpG measurements added little predictive information on average under this forecasting rule.
+
+\textbf{Keywords} DNA methylation, CpG, alternative splicing, exon inclusion, mouse development, RNA sequencing, prediction error.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Developmental prediction}{section2}
+\Needspace{4\baselineskip}\section*{Developmental prediction}
+Local methylation can be relevant to exon recognition, yet an association in one tissue supplies little information about how accurately that association transfers to another. The distinction matters in developing organs, where cell populations, prior gene activity and methylation change together. Single-cell measurements established associations between methylation and cassette inclusion within differentiation systems. Fetal mouse maps supply a complementary test in which the target is the difference between two tissues’ changes over the same developmental interval. \href{https://doi.org/10.1186/s13059-019-1644-0}{Single-cell methylation and exon usage} · \href{https://doi.org/10.1038/s41586-020-2119-x}{Mouse fetal methylome}
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Predicting a tissue difference}{section3}
+\Needspace{4\baselineskip}\section*{Predicting a tissue difference}
+For each cassette and pair of tissues, the target was the difference between their changes in exon inclusion during one developmental interval. A positive target means that inclusion increased more, or fell less, in the second listed tissue. The RNA baseline used the same tissue contrast from the preceding ENCODE interval. The local model also used the change in bisulfite protection at the nominated CpG during the target interval, scaled using its discovery calibration. This tests transfer to an independent RNA measurement when contemporaneous DNA is available. Operational prediction using only information available before the interval would require a separate evaluation. We evaluated both models against the same target in the independent developmental RNA series. Across the wider set of 1,036 comparisons in 106 genes, local methylation predicted which tissue showed the greater RNA change in 47.9\% of gene-balanced comparisons. The two RNA series agreed in 65.9\%. Requiring measurements from the preceding interval yielded the 654 comparisons used for the principal test.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Error relative to a preceding RNA measurement}{section4}
+\Needspace{4\baselineskip}\section*{Error relative to a preceding RNA measurement}
+The same frozen, leave-gene-out coefficients were scored against the independent RNA outcome for each comparison. Lower error indicates a closer prediction (\hyperref[fig:frozen_errors]{Figure 1}). Adding the CpG term improved mean error for 43 of 97 genes, left two unchanged and increased error for 52. The median gene-level difference was +0.014 percentage points. At a descriptive half-point threshold, four genes improved and four worsened. At one percentage point, none improved and one worsened. Removing any one gene retained the sign of the aggregate change. Removing any one of the six evaluable forecast intervals from scoring gave differences of +0.052 to +0.070 points. Both omission analyses keep the learned coefficients fixed. Their ranges describe influence on the reported mean.
+
+\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{\dimexpr 0.23436\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.08959\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.19169\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.20898\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.27538\linewidth-4pt\relax}}
+\toprule
+\textbf{Tissue comparison} & \textbf{Genes} & \textbf{Distinct contrasts} & \textbf{Prior RNA error (pp)} & \textbf{Prior RNA and CpG error (pp)}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Tissue comparison} & \textbf{Genes} & \textbf{Distinct contrasts} & \textbf{Prior RNA error (pp)} & \textbf{Prior RNA and CpG error (pp)}\\\midrule
+\endhead
+\bottomrule\endfoot
+Forebrain and hindbrain & 46 & 160 & 6.376 & 6.479\\
+Forebrain and midbrain & 55 & 192 & 5.498 & 5.562\\
+Hindbrain and midbrain & 37 & 163 & 4.809 & 4.784\\
+Forebrain and liver & 39 & 41 & 9.732 & 9.740\\
+Hindbrain and liver & 28 & 48 & 11.335 & 11.284\\
+Liver and midbrain & 30 & 50 & 11.131 & 11.135\\
+\end{longtable}
+\endgroup
+Baseline error varied twofold across individual tissue comparisons. Scoring all brain-only comparisons together gave a +0.07\allowbreak{}2-poi\allowbreak{}nt change (515 contrasts, 96 genes, 95\% bootstrap interval +0.008 to +0.149). Brain–liver comparisons gave −0.013 points (139 contrasts, 47 genes, interval −0.120 to +0.093). Individual tissue pairs use different sets of genes, and an event may occur in multiple strata. Restricting to the same 46 genes in both strata gave a between-stratum difference in added error of +0.027 points (95\% paired gene-bootstrap interval −0.109 to +0.163). The baseline varied by tissue comparison, while the shared genes provided little evidence for a difference in the incremental value of the local predictor.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{frozen_errors.pdf}
+\caption{External prediction error. Left, RNA-only mean absolute error for each tissue pair. Right, changes after adding the local CpG term, with 95\% paired gene-bootstrap intervals. Positive values indicate higher error. Tissue-specific strata can share genes.}\label{fig:frozen_errors}
+\end{figure}
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Attribution of external prediction error}{section5}
+\Needspace{4\baselineskip}\section*{Attribution of external prediction error}
+Adding the local predictor can also change the weight fitted to preceding RNA. We separated these two changes using four fixed forecasts for each feature row. The first uses the RNA-only weight, the second changes only the RNA weight to the value in the local model, the third adds the fitted local term to the RNA-only forecast, and the fourth makes both changes. For each component we averaged its marginal change in absolute error in the two possible orders of addition. Their sum recovers the original local-minus-RNA error for every row and for each of the 97 genes after the same step, tissue-pair and exon averaging.
+
+Changing the RNA weight contributed +0.0116 points to mean external error (95\% paired gene-bootstrap interval −0.0204 to +0.0424). Adding the methylation predictor contributed +0.0504 points (−0.0117 to +0.1225). Their sum was +0.0620 points (\hyperref[fig:measurement_figure]{Figure 2}). In 94 of 97 held-gene fits the selected local coefficient was 0.05; two fitted zero and one fitted 0.10. The separately trained distant model selected zero methylation weight for every gene and reproduced the RNA-only errors. The distant fit therefore anchors the behavior of this fitting rule but supplies no estimate of the effect of imposing a nonzero distant coefficient.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{measurement_figure.pdf}
+\caption{Components of external forecast error. a, weights assigned to the CpG term by the frozen leave-gene-out fits. b, per-gene contribution of changing the RNA weight and adding the local predictor, averaged over both orders of addition. c, paired external error changes for the 97 genes, ordered from improvement to worsening. d, mean components and total with 95\% paired gene-bootstrap intervals (10,000 resamples); the distant comparison uses its separately trained coefficients. Positive changes indicate higher absolute error.}\label{fig:measurement_figure}
+\end{figure}
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Does finer coefficient fitting uncover a useful signal?}{section6}
+\Needspace{4\baselineskip}\section*{Does finer coefficient fitting uncover a useful signal?}
+The nominal step of 0.05 placed most local coefficients at the first positive value and all distant coefficients at zero. We therefore repeated the entire leave-gene-out fit on a 0.01 grid over the same signed range. The outcome in the independent study remained reserved for scoring. The refitted RNA-only baseline was 7.264 points. All 97 local coefficients were positive (0.01 to 0.08) and 75 distant coefficients were nonzero (range −0.02 to +0.03 across all folds).
+
+\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{\dimexpr 0.19634\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.16560\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.36428\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.27378\linewidth-4pt\relax}}
+\toprule
+\textbf{Weight increment} & \textbf{Added feature} & \textbf{Change in mean external error (pp)} & \textbf{Paired 95\% interval (pp)}\\\midrule
+\endfirsthead
+\toprule
+\textbf{Weight increment} & \textbf{Added feature} & \textbf{Change in mean external error (pp)} & \textbf{Paired 95\% interval (pp)}\\\midrule
+\endhead
+\bottomrule\endfoot
+0.05 & Local & +0.062 & −0.003 to +0.136\\
+0.05 & Distant & 0.000 & 0.000 to 0.000\\
+0.01 & Local & +0.084 & +0.021 to +0.153\\
+0.01 & Distant & +0.024 & +0.006 to +0.045\\
+\end{longtable}
+\endgroup
+Each change uses the RNA-only baseline fitted at the same increment. Finer fitting increased external error for both features. The distant zero in the primary model depended on grid resolution. The pointwise intervals condition on the fitted rules and the same 97 genes, tissues and stages. Both grids support the conclusion that these local features did not improve average prediction in the external series.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{An exon-level interpretation}{section7}
+\Needspace{4\baselineskip}\section*{An exon-level interpretation}
+At E13.5 the hindb\allowbreak{}rain–\allowbreak{}foreb\allowbreak{}rain difference at \emph{Tmem184b} was 26.9 points in ENCODE and 16.8 in the second RNA series. The observed mean threshold crossing occurred one sampled age later in forebrain. Read-count uncertainty allows an E13.5 forebrain crossing in both series. Holding the CpG and RNA criteria fixed in limb gave a 25.5-\allowbreak{}point increase in protection at 6.65\% exon inclusion. This combination limits how precisely a tissue-level CpG threshold can date an exon transition. A second site distinguished sorted progenitors from neurons in two cortical cohorts, providing a concrete route by which tissue composition could contribute.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Statistical analysis and interpretation}{section8}
+\Needspace{4\baselineskip}\section*{Statistical analysis and interpretation}
+The original screen covered gene bodies and 50 kb on either side. Each feature had its own discovery DNA-to-RNA scaling, using the target exon’s discovery RNA change. Distant controls were on another chromosome and matched the discovery context. The leave-gene-out step addresses the weights used to combine predictors for a previously characterized exon. It does not evaluate de novo prediction for an uncharacterized gene. Training of the combination weights used the ENCODE outcome for the other 96 genes. Coefficients were searched independently over −1 to +1 in 0.05 increments to minimize gene-balanced absolute error. Equal-error fits preferred smaller squared coefficients and then a smaller absolute CpG weight. The independent RNA outcome was used only for scoring in this comparison. For each candidate feature, the RNA-only prediction used its training-derived weight on the preceding RNA measurement. The combined prediction also used the training-derived weight on the local methylation forecast. Errors were absolute differences from the corresponding external RNA contrast, expressed in percentage points. Feature rows were first averaged within gene, event, tissue pair and interval. The successive averages over intervals, tissue pairs and events gave one value per gene. The two models were compared on the same eligible rows. A paired bootstrap sampled gene differences 10,000 times. Its interval conditions on the fitted weights, available tissues and developmental stages. The tissue pairs, adjoining intervals and features are dependent.
+
+Bulk bisulfite signal combines measurements from different cell populations and does not separate 5mC from 5hmC. The prediction errors quantify transfer across the observed tissues and stages. Their biological interpretation is limited by uncertain embryo-level linkage between assays.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{Data and reproducibility}{section9}
+\Needspace{4\baselineskip}\section*{Data and reproducibility}
+The accompanying data identify each gene, exon, tissue pair, interval and fitted coefficient. Per-gene errors, paired differences and omission results are deposited alongside the expanded methods.
+
+Data resources include the \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100685}{independent developmental RNA series} and the \href{https://www.nature.com/articles/s41586-020-2119-x}{ENCODE fetal methylome study}.
+
+The \href{https://github.com/Kohze/developmental-cpg-exon-prediction}{study repository} contains the fitted coefficients, gene-level errors, analysis code and expanded methods.
+
+\FloatBarrier
+\Needspace{7\baselineskip}
+\pdfbookmark[1]{References}{section10}
+\Needspace{4\baselineskip}\section*{References}
+\begin{enumerate}
+\item 
+Linker SM, Urban L, Clark SJ et al. Combined single-cell profiling of expression and DNA methylation reveals splicing regulation and heterogeneity. \emph{Genome Biology} \textbf{20}, 30 (2019). \href{https://doi.org/10.1186/s13059-019-1644-0}{Publication}
+
+\item 
+He Y, Hariharan M, Gorkin DU et al. Spatiotemporal DNA methylome dynamics of the developing mouse fetus. \emph{Nature} \textbf{583}, 752–759 (2020). \href{https://doi.org/10.1038/s41586-020-2119-x}{Publication} · \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100685}{Additional developmental RNA-seq libraries, GSE100685}
+
+\end{enumerate}
+\FloatBarrier
+\end{document}

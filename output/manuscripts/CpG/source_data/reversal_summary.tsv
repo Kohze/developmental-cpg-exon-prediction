@@ -1,0 +1,3 @@
+subset	genes	observations	local_pct	distant_pct	diff	lo	hi
+all	43	110	7.655038759689922	7.1317829457364335	0.5232558139534871	-7.790697674418604	8.761627906976715
+both_boundaries_supported	3	5	0.0	0.0	0.0	0.0	0.0

@@ -1,0 +1,111 @@
+event	biosample	left_inclusion	right_inclusion	skipping	depth	psi	left_depth	left_psi	right_depth	right_psi	tissue	stage	assay
+Dhodh published exon 5	ENCBS004ZLN	37	41	0	39	100	37	100	41	100	heart	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS022IBY	30	34	0	32	100	30	100	34	100	hindbrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS038AAA	86	73	0	79.5	100	86	100	73	100	forebrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS039AAA	64	63	0	63.5	100	64	100	63	100	midbrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS040AAA	85	63	0	74	100	85	100	63	100	hindbrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS041AAA	67	147	58	165	64.848485	125	53.6	205	71.707317	heart	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS046IMM	38	36	0	37	100	38	100	36	100	heart	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS047UII	43	48	0	45.5	100	43	100	48	100	embryonic facial prominence	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS052EWC	31	33	0	32	100	31	100	33	100	hindbrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS066IEL	76	90	0	83	100	76	100	90	100	limb	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS072GMU	85	55	0	70	100	85	100	55	100	intestine	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS141GPQ	36	51	0	43.5	100	36	100	51	100	embryonic facial prominence	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS146FGW	64	62	0	63	100	64	100	62	100	liver	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS152ONW	98	111	0	104.5	100	98	100	111	100	forebrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS156DHU	39	36	0	37.5	100	39	100	36	100	forebrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS176PGP	50	50	0	50	100	50	100	50	100	limb	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS183YVD	40	49	0	44.5	100	40	100	49	100	neural tube	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS185VNZ	30	39	0	34.5	100	30	100	39	100	midbrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS190ETJ	55	46	0	50.5	100	55	100	46	100	midbrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS199NDR	51	77	0	64	100	51	100	77	100	hindbrain	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS199YOQ	70	102	0	86	100	70	100	102	100	embryonic facial prominence	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS206NRE	54	41	0	47.5	100	54	100	41	100	neural tube	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS217WPC	70	65	0	67.5	100	70	100	65	100	lung	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS217XWR	72	93	1	83.5	98.802395	73	98.630137	94	98.93617	heart	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS225RIF	42	57	0	49.5	100	42	100	57	100	heart	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS228OBS	61	64	0	62.5	100	61	100	64	100	midbrain	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS236CDJ	46	43	0	44.5	100	46	100	43	100	liver	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS236ISK	62	90	2	78	97.435897	64	96.875	92	97.826087	liver	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS243DCE	64	70	0	67	100	64	100	70	100	stomach	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS254TSW	41	37	1	40	97.5	42	97.619048	38	97.368421	neural tube	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS273RVL	60	44	0	52	100	60	100	44	100	forebrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS279BWR	57	40	0	48.5	100	57	100	40	100	liver	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS280TPA	43	47	0	45	100	43	100	47	100	midbrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS281ZLI	70	39	0	54.5	100	70	100	39	100	hindbrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS296PIR	45	35	0	40	100	45	100	35	100	hindbrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS309WCU	33	42	0	37.5	100	33	100	42	100	midbrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS313XRY	48	54	0	51	100	48	100	54	100	limb	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS355TAQ	78	67	0	72.5	100	78	100	67	100	stomach	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS366XOW	115	120	0	117.5	100	115	100	120	100	heart	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS373XWZ	67	53	1	61	98.360656	68	98.529412	54	98.148148	liver	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS377RBN	72	56	0	64	100	72	100	56	100	lung	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS381PEJ	47	38	0	42.5	100	47	100	38	100	midbrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS399GYO	68	81	0	74.5	100	68	100	81	100	embryonic facial prominence	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS401LLS	69	62	0	65.5	100	69	100	62	100	intestine	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS402TUS	41	46	0	43.5	100	41	100	46	100	neural tube	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS405OOH	32	34	0	33	100	32	100	34	100	neural tube	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS406RIE	41	32	0	36.5	100	41	100	32	100	hindbrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS436LSH	48	29	0	38.5	100	48	100	29	100	hindbrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS452TDN	55	54	0	54.5	100	55	100	54	100	heart	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS463JSE	42	35	0	38.5	100	42	100	35	100	midbrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS467HSM	88	81	0	84.5	100	88	100	81	100	lung	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS468NAL	56	56	0	56	100	56	100	56	100	embryonic facial prominence	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS479VPX	78	72	3	78	96.153846	81	96.296296	75	96	liver	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS490ZWZ	58	47	0	52.5	100	58	100	47	100	heart	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS491CAX	101	103	0	102	100	101	100	103	100	midbrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS510GHM	63	95	0	79	100	63	100	95	100	heart	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS512LKA	32	23	0	27.5	100	32	100	23	100	forebrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS519MUD	61	61	0	61	100	61	100	61	100	kidney	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS522YOW	102	91	0	96.5	100	102	100	91	100	liver	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS529OHA	86	75	0	80.5	100	86	100	75	100	kidney	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS543BPM	50	49	1	50.5	98.019802	51	98.039216	50	98	embryonic facial prominence	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS549OYR	25	17	0	21	100	25	100	17	100	neural tube	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS554AAA	89	91	0	90	100	89	100	91	100	forebrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS555AAA	63	36	0	49.5	100	63	100	36	100	midbrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS556AAA	55	164	0	109.5	100	55	100	164	100	hindbrain	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS557AAA	62	123	40	132.5	69.811321	102	60.784314	163	75.460123	heart	postnatal 0 days	total RNA-seq
+Dhodh published exon 5	ENCBS595EMK	64	65	0	64.5	100	64	100	65	100	heart	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS613YYL	99	95	0	97	100	99	100	95	100	midbrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS617DPG	41	46	1	44.5	97.752809	42	97.619048	47	97.87234	forebrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS626UIA	81	72	0	76.5	100	81	100	72	100	hindbrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS681XPR	57	59	0	58	100	57	100	59	100	limb	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS684MLE	33	22	0	27.5	100	33	100	22	100	midbrain	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS696JKV	57	64	0	60.5	100	57	100	64	100	limb	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS720JOH	45	52	0	48.5	100	45	100	52	100	forebrain	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS723QMZ	87	79	0	83	100	87	100	79	100	hindbrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS725LVX	40	51	0	45.5	100	40	100	51	100	midbrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS731DGJ	64	53	1	59.5	98.319328	65	98.461538	54	98.148148	limb	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS734ENZ	60	46	0	53	100	60	100	46	100	liver	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS735QNY	73	42	1	58.5	98.290598	74	98.648649	43	97.674419	limb	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS745VOM	40	41	0	40.5	100	40	100	41	100	forebrain	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS746POP	76	86	0	81	100	76	100	86	100	liver	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS764ZZN	37	42	0	39.5	100	37	100	42	100	embryonic facial prominence	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS790BBA	97	91	0	94	100	97	100	91	100	forebrain	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS793TEW	47	36	0	41.5	100	47	100	36	100	stomach	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS793ZRY	54	48	0	51	100	54	100	48	100	forebrain	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS802FTI	75	61	1	69	98.550725	76	98.684211	62	98.387097	midbrain	embryonic 11.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS811RMD	47	44	0	45.5	100	47	100	44	100	forebrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS814PLT	64	39	0	51.5	100	64	100	39	100	heart	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS833ZFI	33	40	0	36.5	100	33	100	40	100	lung	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS836WEU	89	74	0	81.5	100	89	100	74	100	intestine	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS841GER	35	47	0	41	100	35	100	47	100	forebrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS844FSC	92	102	0	97	100	92	100	102	100	limb	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS847MIW	29	48	1	39.5	97.468354	30	96.666667	49	97.959184	embryonic facial prominence	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS856EWN	94	75	0	84.5	100	94	100	75	100	intestine	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS892NXC	98	109	0	103.5	100	98	100	109	100	limb	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS896ZED	86	71	0	78.5	100	86	100	71	100	limb	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS899UOK	47	60	0	53.5	100	47	100	60	100	kidney	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS900XQR	47	45	0	46	100	47	100	45	100	embryonic facial prominence	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS909LOF	65	66	0	65.5	100	65	100	66	100	heart	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS915SZN	85	90	0	87.5	100	85	100	90	100	stomach	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS924ZKF	70	67	2	70.5	97.163121	72	97.222222	69	97.101449	kidney	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS938XWJ	92	95	0	93.5	100	92	100	95	100	embryonic facial prominence	embryonic 10.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS944KEZ	49	39	0	44	100	49	100	39	100	neural tube	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS948UKU	50	33	0	41.5	100	50	100	33	100	hindbrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS955JPC	58	80	0	69	100	58	100	80	100	heart	embryonic 16.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS956BQY	39	31	0	35	100	39	100	31	100	neural tube	embryonic 13.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS958AHU	38	41	0	39.5	100	38	100	41	100	hindbrain	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS966PAM	38	43	0	40.5	100	38	100	43	100	liver	embryonic 15.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS974GPH	38	43	0	40.5	100	38	100	43	100	forebrain	embryonic 12.5 days	polyA plus RNA-seq
+Dhodh published exon 5	ENCBS976DPO	49	43	0	46	100	49	100	43	100	hindbrain	embryonic 11.5 days	polyA plus RNA-seq

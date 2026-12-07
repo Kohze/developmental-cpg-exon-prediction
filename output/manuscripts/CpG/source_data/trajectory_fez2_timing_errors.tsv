@@ -1,0 +1,81 @@
+series	tissue	intervals	tissues	model	error
+ENCODE	all	32	11	local_same	10.998905996590072
+ENCODE	all	32	11	local_prior	7.698023438329248
+ENCODE	all	32	11	distant_same	9.063726492436253
+ENCODE	all	32	11	distant_prior	11.981095437684091
+ENCODE	all	32	11	unchanged	6.088293229741777
+ENCODE	embryonic facial prominence	4	1	local_same	15.789665865455154
+ENCODE	embryonic facial prominence	4	1	local_prior	13.654518412643005
+ENCODE	embryonic facial prominence	4	1	distant_same	9.467878759329924
+ENCODE	embryonic facial prominence	4	1	distant_prior	25.81323457379943
+ENCODE	embryonic facial prominence	4	1	unchanged	9.87431810893405
+ENCODE	forebrain	5	1	local_same	12.550475721128423
+ENCODE	forebrain	5	1	local_prior	4.75191227952263
+ENCODE	forebrain	5	1	distant_same	8.36204281280796
+ENCODE	forebrain	5	1	distant_prior	14.684244835988356
+ENCODE	forebrain	5	1	unchanged	10.604094390969072
+ENCODE	heart	5	1	local_same	9.224606804170092
+ENCODE	heart	5	1	local_prior	7.330859256444055
+ENCODE	heart	5	1	distant_same	7.5230869356476004
+ENCODE	heart	5	1	distant_prior	8.563193154796982
+ENCODE	heart	5	1	unchanged	4.032616536113937
+ENCODE	hindbrain	5	1	local_same	13.702414742103329
+ENCODE	hindbrain	5	1	local_prior	11.295735526880994
+ENCODE	hindbrain	5	1	distant_same	15.68228425630869
+ENCODE	hindbrain	5	1	distant_prior	5.029756262942947
+ENCODE	hindbrain	5	1	unchanged	11.165381950099894
+ENCODE	intestine	1	1	local_same	9.20096567352575
+ENCODE	intestine	1	1	local_prior	0.09836257500920809
+ENCODE	intestine	1	1	distant_same	1.2269300891282249
+ENCODE	intestine	1	1	distant_prior	0.3400804868485303
+ENCODE	intestine	1	1	unchanged	2.211480810362324
+ENCODE	kidney	1	1	local_same	9.382500534453936
+ENCODE	kidney	1	1	local_prior	12.282920484846002
+ENCODE	kidney	1	1	distant_same	2.3718165334681185
+ENCODE	kidney	1	1	distant_prior	1.338640893507738
+ENCODE	kidney	1	1	unchanged	0.7367566861842407
+ENCODE	limb	4	1	local_same	3.760535267267042
+ENCODE	limb	4	1	local_prior	6.390259498399943
+ENCODE	limb	4	1	distant_same	1.8241407172126638
+ENCODE	limb	4	1	distant_prior	3.6542420325716147
+ENCODE	limb	4	1	unchanged	2.5071731000662
+ENCODE	liver	2	1	local_same	9.577133423211137
+ENCODE	liver	2	1	local_prior	3.5032387138226735
+ENCODE	liver	2	1	distant_same	14.024984182678214
+ENCODE	liver	2	1	distant_prior	10.010978946206578
+ENCODE	liver	2	1	unchanged	0.8131757554650814
+ENCODE	lung	1	1	local_same	3.66524549112806
+ENCODE	lung	1	1	local_prior	5.688125821533686
+ENCODE	lung	1	1	distant_same	18.25139615182578
+ENCODE	lung	1	1	distant_prior	23.299527480839103
+ENCODE	lung	1	1	unchanged	1.1631772923115564
+ENCODE	neural tube	3	1	local_same	22.082977645221103
+ENCODE	neural tube	3	1	local_prior	13.014318740901686
+ENCODE	neural tube	3	1	distant_same	20.533042987344007
+ENCODE	neural tube	3	1	distant_prior	16.63659907642289
+ENCODE	neural tube	3	1	unchanged	18.563558021073355
+ENCODE	stomach	1	1	local_same	12.051444794826754
+ENCODE	stomach	1	1	local_prior	6.668006511617827
+ENCODE	stomach	1	1	distant_same	0.4333879910475975
+ENCODE	stomach	1	1	distant_prior	22.421552070600825
+ENCODE	stomach	1	1	unchanged	5.2994928755798325
+GSE100685	all	12	3	local_same	11.46309586244861
+GSE100685	all	12	3	local_prior	8.674631350475936
+GSE100685	all	12	3	distant_same	9.456422178538679
+GSE100685	all	12	3	distant_prior	9.618934519749748
+GSE100685	all	12	3	unchanged	5.990645269014838
+GSE100685	forebrain	3	1	local_same	13.260258361642135
+GSE100685	forebrain	3	1	local_prior	6.717348690124552
+GSE100685	forebrain	3	1	distant_same	3.7528932524495993
+GSE100685	forebrain	3	1	distant_prior	11.047653092285506
+GSE100685	forebrain	3	1	unchanged	8.878305258361957
+GSE100685	hindbrain	5	1	local_same	13.12490791326793
+GSE100685	hindbrain	5	1	local_prior	12.8672594822991
+GSE100685	hindbrain	5	1	distant_same	11.443810232637542
+GSE100685	hindbrain	5	1	distant_prior	7.056180018184203
+GSE100685	hindbrain	5	1	unchanged	8.062989267717152
+GSE100685	liver	4	1	local_same	8.004121312435762
+GSE100685	liver	4	1	local_prior	6.439285879004158
+GSE100685	liver	4	1	distant_same	13.172563050528892
+GSE100685	liver	4	1	distant_prior	10.752970448779536
+GSE100685	liver	4	1	unchanged	1.0306412809654053

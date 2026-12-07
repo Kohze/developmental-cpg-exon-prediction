@@ -1,0 +1,9 @@
+tissue	stage	biosample	donor_record	file_accession	assay
+forebrain	embryonic 14.5 days	ENCBS567ABO	ENCDO956IXV	ENCFF515ZKT	rna
+forebrain	embryonic 14.5 days	ENCBS295MUN	ENCDO956IXV	ENCFF739ORC	rna
+limb	embryonic 14.5 days	ENCBS300NIO	ENCDO956IXV	ENCFF057CGC	rna
+limb	embryonic 14.5 days	ENCBS471PIU	ENCDO956IXV	ENCFF167ZYB	rna
+forebrain	embryonic 14.5 days	ENCBS002AAA	ENCDO469XMJ	ENCFF667IZN	wgbs
+forebrain	embryonic 14.5 days	ENCBS014AAA	ENCDO469XMJ	ENCFF948AII	wgbs
+limb	embryonic 14.5 days	ENCBS011AAA	ENCDO469XMJ	ENCFF503UXF	wgbs
+limb	embryonic 14.5 days	ENCBS023AAA	ENCDO469XMJ	ENCFF812VRA	wgbs

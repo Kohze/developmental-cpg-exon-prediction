@@ -1,0 +1,64 @@
+tissue	stage	eligible_rna	eligible_dna	matched
+embryonic facial prominence	E10.5	2	2	2
+embryonic facial prominence	E11.5	2	2	2
+embryonic facial prominence	E12.5	2	2	2
+embryonic facial prominence	E13.5	2	2	2
+embryonic facial prominence	E14.5	2	2	0
+embryonic facial prominence	E15.5	2	2	2
+forebrain	E10.5	2	2	2
+forebrain	E11.5	2	2	2
+forebrain	E12.5	2	2	2
+forebrain	E13.5	2	2	2
+forebrain	E14.5	2	2	0
+forebrain	E15.5	2	2	2
+forebrain	E16.5	2	2	2
+heart	E10.5	2	2	2
+heart	E11.5	2	2	2
+heart	E12.5	2	2	2
+heart	E13.5	2	2	2
+heart	E14.5	2	2	0
+heart	E15.5	2	2	2
+heart	E16.5	2	2	2
+hindbrain	E10.5	2	2	2
+hindbrain	E11.5	2	2	2
+hindbrain	E12.5	2	2	2
+hindbrain	E13.5	2	2	2
+hindbrain	E14.5	2	2	0
+hindbrain	E15.5	2	2	2
+hindbrain	E16.5	2	2	2
+intestine	E14.5	2	2	0
+intestine	E15.5	2	2	2
+intestine	E16.5	2	2	2
+kidney	E14.5	2	2	0
+kidney	E15.5	2	2	2
+kidney	E16.5	2	2	2
+limb	E10.5	2	2	2
+limb	E11.5	2	2	2
+limb	E12.5	2	2	2
+limb	E13.5	2	2	2
+limb	E14.5	2	2	0
+limb	E15.5	2	2	2
+liver	E11.5	2	2	2
+liver	E12.5	2	2	2
+liver	E13.5	2	2	2
+liver	E14.5	3	2	0
+liver	E15.5	2	2	2
+liver	E16.5	2	2	2
+lung	E14.5	2	2	0
+lung	E15.5	2	2	2
+lung	E16.5	2	2	2
+midbrain	E10.5	2	2	2
+midbrain	E11.5	2	2	2
+midbrain	E12.5	2	2	2
+midbrain	E13.5	2	2	2
+midbrain	E14.5	2	2	0
+midbrain	E15.5	2	2	2
+midbrain	E16.5	2	2	2
+neural tube	E11.5	2	2	2
+neural tube	E12.5	2	2	2
+neural tube	E13.5	2	2	2
+neural tube	E14.5	2	2	0
+neural tube	E15.5	2	2	2
+stomach	E14.5	2	2	0
+stomach	E15.5	2	2	2
+stomach	E16.5	2	2	2

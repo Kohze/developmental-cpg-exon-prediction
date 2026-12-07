@@ -1,0 +1,9 @@
+run_accession	experiment_accession	library_layout	sample_title	read_count	base_count
+SRR15924054	SRX12214115	PAIRED	RNA-seq of GFP overexpressing cells rep1	35719458	3610217954
+SRR15924053	SRX12214115	PAIRED	RNA-seq of GFP overexpressing cells rep1	36694885	3708809527
+SRR15924055	SRX12214116	PAIRED	RNA-seq of GFP overexpressing cells rep2	34026667	3438377414
+SRR15924056	SRX12214116	PAIRED	RNA-seq of GFP overexpressing cells rep2	33014950	3336151327
+SRR15924006	SRX12214122	PAIRED	RNA-seq of Nng2 overexpressing cells rep1	44052601	4452337886
+SRR15924005	SRX12214122	PAIRED	RNA-seq of Nng2 overexpressing cells rep1	45266093	4574982011
+SRR15924008	SRX12214123	PAIRED	RNA-seq of Nng2 overexpressing cells rep2	35023374	3539195894
+SRR15924007	SRX12214123	PAIRED	RNA-seq of Nng2 overexpressing cells rep2	36210772	3659176497

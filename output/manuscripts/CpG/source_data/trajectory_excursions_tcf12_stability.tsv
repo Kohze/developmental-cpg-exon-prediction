@@ -1,0 +1,7 @@
+assay	tissue	stage	combinations	same_peak	above_both	above_by_ten	mean_peak
+ENCODE	hindbrain	E13.5	256	144	256	128	E13.5
+ENCODE	midbrain	E14.5	256	128	256	192	E14.5
+External RNA	hindbrain	E13.5	256	256	256	128	E13.5
+External RNA	midbrain	E14.5	256	96	256	128	E12.5
+Local CpG	hindbrain	E13.5	256	0	256	192	E15.5
+Local CpG	midbrain	E14.5	256	256	256	256	E14.5

@@ -1,0 +1,3 @@
+depth	sites	lower_neurons	higher_neurons	loss_margin	as_large_loss
+5	213	23	27	13.636363636363633	4.0
+10	24	1	3		

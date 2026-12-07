@@ -1,0 +1,3 @@
+transcript	transcript_version	template	product_bp	include_junction_primer_hits	skip_junction_primer_hits	exon_bp
+ENST00000219240	9	include	360	1	0	188
+ENST00000219240	9	skip	172	0	1	188

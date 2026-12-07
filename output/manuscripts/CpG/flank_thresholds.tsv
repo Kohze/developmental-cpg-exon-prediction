@@ -1,0 +1,11 @@
+gene	minimum_loss	minimum_gap	other_callable	other_both	nominated_both
+Elmo2	10.0	5.0	759	1	2
+Elmo2	12.5	5.0	759	1	2
+Elmo2	15.0	5.0	759	0	2
+Elmo2	17.5	5.0	759	0	2
+Elmo2	20.0	5.0	759	0	0
+Clta	10.0	5.0	742	1	2
+Clta	12.5	5.0	742	1	2
+Clta	15.0	5.0	742	0	1
+Clta	17.5	5.0	742	0	1
+Clta	20.0	5.0	742	0	1

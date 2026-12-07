@@ -1,0 +1,729 @@
+item	title	description	file
+S1	RNA biosamples and developmental contrast inventory	RNA manifest	source_data/rna_manifest.tsv
+S1	RNA biosamples and developmental contrast inventory	Contrast inventory	source_data/dtu_contrast_inventory.tsv
+S2	Event-level crosswalk	Event-level crosswalk	source_data/dtu_daily_switch_crosswalk.tsv
+S3	Lead-by-lead RNA results	Lead-by-lead RNA results	source_data/dtu_fixed_feature_leads.tsv
+S4	Quality-refit inventory	Quality-refit inventory	source_data/dtu_unflagged_common_tests.tsv
+S5	Whole-locus audit and denominators	Whole-locus audit and denominators	source_data/Research_audit_2026-12-01.md
+S6	Reciprocal timing tests	Reciprocal timing tests	source_data/daily_all_reciprocal_cpg_tests.tsv
+S7	External junction counts	External junction counts	source_data/cpg_external_12_13_junctions.tsv.gz
+S8	Liver specimen-pair estimates	Liver specimen-pair estimates	source_data/liver_methylome_pair_sensitivity.tsv
+S9	CpG prediction under alternative control-matching criteria	Original results	source_data/cpg_external_12_13_summary.tsv
+S9	CpG prediction under alternative control-matching criteria	Closer matching and quality sensitivity	source_data/cpg_external_12_13_summary_depth_matched.tsv
+S9	CpG prediction under alternative control-matching criteria	Identical-row comparison	source_data/cpg_external_control_common_support.tsv
+S10	Held-tissue and held-gene predictions	Held-tissue and held-gene predictions	source_data/cpg_external_joint_holdout_summary.tsv
+S11	All 14 tests, including ages without adequate coverage	All 14 tests, including ages without adequate coverage	source_data/dtu_external_lead_age_tests.tsv
+S12	Individual sites and replicate coverage	Individual sites and replicate coverage	source_data/clta_elmo2_flank_triplet_site_changes.tsv
+S12	Individual sites and replicate coverage	Per-specimen values	source_data/clta_elmo2_flank_triplet_specimens.tsv
+S13	Neighboring-site denominators	Neighboring-site denominators	source_data/clta_elmo2_flank_neighbour_controls.tsv
+S13	Neighboring-site denominators	Threshold sensitivity	source_data/clta_elmo2_flank_threshold_sensitivity.tsv
+S14	All measured daily site changes	All measured daily site changes	source_data/clta_elmo2_flank_triplet_site_changes.tsv
+S14	All measured daily site changes	Daily exon measurements	source_data/daily_all_junction_intervals.tsv.gz
+S15	Frmd4a developmental and sorted-cell comparisons	Specimen data and sorted-population experiments	source_data/Frmd4a_neural_transcript_exchange.md
+S16	Per-specimen inputs	Per-specimen inputs	source_data/frmd4a_prediction_specimens.tsv
+S16	Per-specimen inputs	Individual folds	source_data/frmd4a_prediction_folds.tsv
+S17	All endpoint measurements	All endpoint measurements	source_data/clasp1_paired_endpoints.tsv
+S18	Permutation results	Permutation results	source_data/clasp1_age_sensitivity.tsv
+S19	Per-dyad sensitivity	Per-dyad sensitivity	source_data/clasp1_leave_one_dyad_min5.tsv
+S19	Per-dyad sensitivity	Sorted RNA libraries	source_data/clasp1_sorted_rna.tsv
+S20	Shared-site contrasts	Shared-site contrasts	source_data/clasp1_two_cohort_contrasts.tsv
+S20	Shared-site contrasts	Perturbation family	source_data/clasp1_perturbation_family.tsv
+S21	Analysis script	Analysis script	source_data/replicate_gene_dtu.R
+S21	Analysis script	R session	source_data/dtu_R_session.txt
+S22	Daily RNA and CpG selection	Daily RNA and CpG selection	source_data/daily_cross_tissue_discovery.py
+S23	Matching code	Matching code	source_data/cpg_discovery_matched_controls.py
+S23	Matching code	External benchmark	source_data/frozen_cpg_external_rna_benchmark.py
+S23	Matching code	Blocked calibration	source_data/cpg_held_tissue_gene_benchmark.py
+S24	Blocked model code	Blocked model code	source_data/frmd4a_blocked_prediction.py
+S25	Complete gene-level tests	Complete gene-level tests	source_data/dtu_replicate_gene_contrasts.tsv.gz
+S25	Complete gene-level tests	Per-feature predictions	source_data/cpg_external_12_13_predictions_depth_matched.tsv.gz
+S25	Complete gene-level tests	Figure code	source_data/cpg_manuscript_figure.py
+S26	Figure source data	gene errors	gene_errors.tsv
+S26	Figure source data	subset errors	subset_errors.tsv
+S26	Figure source data	selected dyads	selected_dyads.tsv
+S26	Figure source data	flank thresholds	flank_thresholds.tsv
+S26	Figure source data	figure 4 source	figure_4_source.tsv
+S26	Figure source data	figure 5 source	figure_5_source.tsv
+S27	Testing developmental amplitude and timing through birth	cpg discovery depth matched pairs	source_data/cpg_discovery_depth_matched_pairs.tsv
+S27	Testing developmental amplitude and timing through birth	daily frozen cpg specimens.tsv	source_data/daily_frozen_cpg_specimens.tsv.gz
+S27	Testing developmental amplitude and timing through birth	daily one discovery per event	source_data/daily_one_discovery_per_event.tsv
+S27	Testing developmental amplitude and timing through birth	event index.tsv	source_data/event_index.tsv.gz
+S27	Testing developmental amplitude and timing through birth	gene coordinates.tsv	source_data/gene_coordinates.tsv.gz
+S27	Testing developmental amplitude and timing through birth	transcript rank changes.tsv	source_data/transcript_rank_changes.tsv.gz
+S27	Testing developmental amplitude and timing through birth	candidate stages	source_data/candidate_stages.tsv
+S27	Testing developmental amplitude and timing through birth	daily lags	source_data/daily_lags.tsv
+S27	Testing developmental amplitude and timing through birth	endpoint methylation	source_data/endpoint_methylation.py
+S27	Testing developmental amplitude and timing through birth	external all stage counts.tsv	source_data/external_all_stage_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	external all stages	source_data/external_all_stages.py
+S27	Testing developmental amplitude and timing through birth	external candidate stages	source_data/external_candidate_stages.tsv
+S27	Testing developmental amplitude and timing through birth	external daily lags	source_data/external_daily_lags.tsv
+S27	Testing developmental amplitude and timing through birth	external peer clock predictions.tsv	source_data/external_peer_clock_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	external peer clock summary	source_data/external_peer_clock_summary.tsv
+S27	Testing developmental amplitude and timing through birth	external reversal cases.tsv	source_data/external_reversal_cases.tsv.gz
+S27	Testing developmental amplitude and timing through birth	external reversal summary	source_data/external_reversal_summary.tsv
+S27	Testing developmental amplitude and timing through birth	external stage support	source_data/external_stage_support.tsv
+S27	Testing developmental amplitude and timing through birth	external timing summary	source_data/external_timing_summary.tsv
+S27	Testing developmental amplitude and timing through birth	external trajectory predictions.tsv	source_data/external_trajectory_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	external trajectory summary	source_data/external_trajectory_summary.tsv
+S27	Testing developmental amplitude and timing through birth	external trajectory timing	source_data/external_trajectory_timing.tsv
+S27	Testing developmental amplitude and timing through birth	fetal external tissue contrasts	source_data/fetal_external_tissue_contrasts.py
+S27	Testing developmental amplitude and timing through birth	fetal external tissue contrasts	source_data/fetal_external_tissue_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	fetal external tissue figure	source_data/fetal_external_tissue_figure.pdf
+S27	Testing developmental amplitude and timing through birth	fetal external tissue figure	source_data/fetal_external_tissue_figure.py
+S27	Testing developmental amplitude and timing through birth	fetal external tissue figure	source_data/fetal_external_tissue_figure.svg
+S27	Testing developmental amplitude and timing through birth	fetal fixed cpg external heart	source_data/fetal_fixed_cpg_external_heart.tsv
+S27	Testing developmental amplitude and timing through birth	fetal temporal external counts	source_data/fetal_temporal_external_counts.tsv
+S27	Testing developmental amplitude and timing through birth	fetal temporal external extract	source_data/fetal_temporal_external_extract.py
+S27	Testing developmental amplitude and timing through birth	fetal temporal external intervals	source_data/fetal_temporal_external_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	fetal terminal external bins.tsv	source_data/fetal_terminal_external_bins.tsv.gz
+S27	Testing developmental amplitude and timing through birth	fetal terminal external samples	source_data/fetal_terminal_external_samples.tsv
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external knockout	source_data/fn1_all_cassette_external_knockout.py
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.pdf
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.py
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.svg
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external knockout scores	source_data/fn1_all_cassette_external_knockout_scores.tsv
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external panel.tsv	source_data/fn1_all_cassette_external_panel.tsv.gz
+S27	Testing developmental amplitude and timing through birth	fn1 all cassette external panel extract	source_data/fn1_all_cassette_external_panel_extract.py
+S27	Testing developmental amplitude and timing through birth	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.pdf
+S27	Testing developmental amplitude and timing through birth	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.py
+S27	Testing developmental amplitude and timing through birth	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.svg
+S27	Testing developmental amplitude and timing through birth	later methylation.tsv	source_data/later_methylation.tsv.gz
+S27	Testing developmental amplitude and timing through birth	lead figures	source_data/lead_figures.py
+S27	Testing developmental amplitude and timing through birth	literature comparison sensitivity	source_data/literature_comparison_sensitivity.py
+S27	Testing developmental amplitude and timing through birth	peer clock	source_data/peer_clock.py
+S27	Testing developmental amplitude and timing through birth	peer clock predictions.tsv	source_data/peer_clock_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	peer clock summary	source_data/peer_clock_summary.tsv
+S27	Testing developmental amplitude and timing through birth	render article figure	source_data/render_article_figure.py
+S27	Testing developmental amplitude and timing through birth	reversal	source_data/reversal.py
+S27	Testing developmental amplitude and timing through birth	reversal cases.tsv	source_data/reversal_cases.tsv.gz
+S27	Testing developmental amplitude and timing through birth	reversal summary	source_data/reversal_summary.tsv
+S27	Testing developmental amplitude and timing through birth	revision figures	source_data/revision_figures.py
+S27	Testing developmental amplitude and timing through birth	timing summary	source_data/timing_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference	source_data/trajectory_all_tissue_difference.py
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference coefficients	source_data/trajectory_all_tissue_difference_coefficients.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference crossfit.tsv	source_data/trajectory_all_tissue_difference_crossfit.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference crossfit all	source_data/trajectory_all_tissue_difference_crossfit_all.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference crossfit strong	source_data/trajectory_all_tissue_difference_crossfit_strong.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference figure	source_data/trajectory_all_tissue_difference_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference figure	source_data/trajectory_all_tissue_difference_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference figure	source_data/trajectory_all_tissue_difference_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference genes.tsv	source_data/trajectory_all_tissue_difference_genes.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue difference scores	source_data/trajectory_all_tissue_difference_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory all tissue differences.tsv	source_data/trajectory_all_tissue_differences.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver neural	source_data/trajectory_brain_liver_neural.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver neural comparisons	source_data/trajectory_brain_liver_neural_comparisons.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver neural figure	source_data/trajectory_brain_liver_neural_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver neural figure	source_data/trajectory_brain_liver_neural_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver neural figure	source_data/trajectory_brain_liver_neural_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted counts.tsv	source_data/trajectory_brain_liver_sorted_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna	source_data/trajectory_brain_liver_sorted_dna.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna contrasts	source_data/trajectory_brain_liver_sorted_dna_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna features	source_data/trajectory_brain_liver_sorted_dna_features.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna figure	source_data/trajectory_brain_liver_sorted_dna_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna figure	source_data/trajectory_brain_liver_sorted_dna_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna figure	source_data/trajectory_brain_liver_sorted_dna_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver sorted dna summary	source_data/trajectory_brain_liver_sorted_dna_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3	source_data/trajectory_brain_liver_tet3.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3 counts.tsv	source_data/trajectory_brain_liver_tet3_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3 effects	source_data/trajectory_brain_liver_tet3_effects.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3 figure	source_data/trajectory_brain_liver_tet3_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3 figure	source_data/trajectory_brain_liver_tet3_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory brain liver tet3 figure	source_data/trajectory_brain_liver_tet3_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory clone figures	source_data/trajectory_clone_figures.py
+S27	Testing developmental amplitude and timing through birth	trajectory complete amplitude	source_data/trajectory_complete_amplitude.py
+S27	Testing developmental amplitude and timing through birth	trajectory complete amplitude	source_data/trajectory_complete_amplitude.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory complete amplitude genes.tsv	source_data/trajectory_complete_amplitude_genes.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory complete stage	source_data/trajectory_complete_stage.py
+S27	Testing developmental amplitude and timing through birth	trajectory complete stage contrasts	source_data/trajectory_complete_stage_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory complete stage figure	source_data/trajectory_complete_stage_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory complete stage figure	source_data/trajectory_complete_stage_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory complete stage membership.tsv	source_data/trajectory_complete_stage_membership.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh	source_data/trajectory_dhodh.py
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh figure	source_data/trajectory_dhodh_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh heart methylation	source_data/trajectory_dhodh_heart_methylation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh heart rna	source_data/trajectory_dhodh_heart_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh supplement	source_data/trajectory_dhodh_supplement.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory dhodh supplement	source_data/trajectory_dhodh_supplement.svg
+S27	Testing developmental amplitude and timing through birth	trajectory direction figure	source_data/trajectory_direction_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory direction figure	source_data/trajectory_direction_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory direction figure	source_data/trajectory_direction_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory direction genes	source_data/trajectory_direction_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory direction scores	source_data/trajectory_direction_scores.py
+S27	Testing developmental amplitude and timing through birth	trajectory direction scores	source_data/trajectory_direction_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2	source_data/trajectory_dync1i2.py
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 all feature crossings	source_data/trajectory_dync1i2_all_feature_crossings.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 crossing figure	source_data/trajectory_dync1i2_crossing_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 crossing figure	source_data/trajectory_dync1i2_crossing_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 crossing figure	source_data/trajectory_dync1i2_crossing_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 crossings	source_data/trajectory_dync1i2_crossings.py
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 crossings	source_data/trajectory_dync1i2_crossings.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 figure	source_data/trajectory_dync1i2_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 figure	source_data/trajectory_dync1i2_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 figure	source_data/trajectory_dync1i2_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 intervals	source_data/trajectory_dync1i2_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 junction counts	source_data/trajectory_dync1i2_junction_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 methylation	source_data/trajectory_dync1i2_methylation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 peak sensitivity	source_data/trajectory_dync1i2_peak_sensitivity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 stages	source_data/trajectory_dync1i2_stages.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 timing components	source_data/trajectory_dync1i2_timing_components.py
+S27	Testing developmental amplitude and timing through birth	trajectory dync1i2 timing components	source_data/trajectory_dync1i2_timing_components.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory e145 strain	source_data/trajectory_e145_strain.py
+S27	Testing developmental amplitude and timing through birth	trajectory e145 strain contrasts	source_data/trajectory_e145_strain_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory e145 strain manifest	source_data/trajectory_e145_strain_manifest.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam crossings	source_data/trajectory_elmo2_bam_crossings.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam filter counts	source_data/trajectory_elmo2_bam_filter_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam filter peaks	source_data/trajectory_elmo2_bam_filter_peaks.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam filters	source_data/trajectory_elmo2_bam_filters.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam read uncertainty	source_data/trajectory_elmo2_bam_read_uncertainty.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bam uncertainty	source_data/trajectory_elmo2_bam_uncertainty.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bed audit	source_data/trajectory_elmo2_bed_audit.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bed manifest	source_data/trajectory_elmo2_bed_manifest.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bed sensitivity	source_data/trajectory_elmo2_bed_sensitivity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 bed strands	source_data/trajectory_elmo2_bed_strands.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 benchmark figure	source_data/trajectory_elmo2_benchmark_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 cell figure	source_data/trajectory_elmo2_cell_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 cell types	source_data/trajectory_elmo2_cell_types.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 crossing	source_data/trajectory_elmo2_crossing.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 crossing figure	source_data/trajectory_elmo2_crossing_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 crossing figure	source_data/trajectory_elmo2_crossing_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 crossing figure	source_data/trajectory_elmo2_crossing_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 crossing scores	source_data/trajectory_elmo2_crossing_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 daily deltas	source_data/trajectory_elmo2_daily_deltas.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 dyads	source_data/trajectory_elmo2_dyads.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 flank pairs	source_data/trajectory_elmo2_flank_pairs.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 flank pairs.tsv	source_data/trajectory_elmo2_flank_pairs.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment association	source_data/trajectory_elmo2_fragment_association.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment counts	source_data/trajectory_elmo2_fragment_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment layout	source_data/trajectory_elmo2_fragment_layout.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment manifest	source_data/trajectory_elmo2_fragment_manifest.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment states	source_data/trajectory_elmo2_fragment_states.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragment summary	source_data/trajectory_elmo2_fragment_summary.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 fragments	source_data/trajectory_elmo2_fragments.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 peak stability	source_data/trajectory_elmo2_peak_stability.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 peak stability	source_data/trajectory_elmo2_peak_stability.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 sorted dna	source_data/trajectory_elmo2_sorted_dna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 sorted rna	source_data/trajectory_elmo2_sorted_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 specimens	source_data/trajectory_elmo2_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 panel counts.tsv	source_data/trajectory_elmo2_srrm4_panel_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 panel effects.tsv	source_data/trajectory_elmo2_srrm4_panel_effects.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 predictions	source_data/trajectory_elmo2_srrm4_predictions.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 reference	source_data/trajectory_elmo2_srrm4_reference.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 reference	source_data/trajectory_elmo2_srrm4_reference.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 reference genes	source_data/trajectory_elmo2_srrm4_reference_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 runs	source_data/trajectory_elmo2_srrm4_runs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 srrm4 samples	source_data/trajectory_elmo2_srrm4_samples.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 start annotation	source_data/trajectory_elmo2_start_annotation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 start decomposition	source_data/trajectory_elmo2_start_decomposition.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 start decomposition	source_data/trajectory_elmo2_start_decomposition.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 start specimens	source_data/trajectory_elmo2_start_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 window	source_data/trajectory_elmo2_window.py
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 window scores	source_data/trajectory_elmo2_window_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory elmo2 window specimens	source_data/trajectory_elmo2_window_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange external audit	source_data/trajectory_exchange_external_audit.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange external audit	source_data/trajectory_exchange_external_audit.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange external day sensitivity	source_data/trajectory_exchange_external_day_sensitivity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange external extract	source_data/trajectory_exchange_external_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange external tpm	source_data/trajectory_exchange_external_tpm.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange figure	source_data/trajectory_exchange_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction figure	source_data/trajectory_exchange_junction_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction figure	source_data/trajectory_exchange_junction_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction specimen bounds	source_data/trajectory_exchange_junction_specimen_bounds.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction specimen bounds	source_data/trajectory_exchange_junction_specimen_bounds.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction specimens.tsv	source_data/trajectory_exchange_junction_specimens.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction transfer	source_data/trajectory_exchange_junction_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction transfer	source_data/trajectory_exchange_junction_transfer.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange junction transfer from E11.5	source_data/trajectory_exchange_junction_transfer_from_E11.5.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange matched timing	source_data/trajectory_exchange_matched_timing.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange partial timing	source_data/trajectory_exchange_partial_timing.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange rna dates	source_data/trajectory_exchange_rna_dates.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange summary	source_data/trajectory_exchange_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory exchange timing	source_data/trajectory_exchange_timing.py
+S27	Testing developmental amplitude and timing through birth	trajectory exchange tmem184b threshold specimens	source_data/trajectory_exchange_tmem184b_threshold_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory excursions	source_data/trajectory_excursions.py
+S27	Testing developmental amplitude and timing through birth	trajectory excursions profiles	source_data/trajectory_excursions_profiles.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory excursions summary	source_data/trajectory_excursions_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory excursions tcf12	source_data/trajectory_excursions_tcf12.py
+S27	Testing developmental amplitude and timing through birth	trajectory excursions tcf12 rna dna	source_data/trajectory_excursions_tcf12_rna_dna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory excursions tcf12 specimens	source_data/trajectory_excursions_tcf12_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory excursions tcf12 stability	source_data/trajectory_excursions_tcf12_stability.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 discovery	source_data/trajectory_fez2_discovery.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 hindbrain intervals	source_data/trajectory_fez2_hindbrain_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 sorted counts	source_data/trajectory_fez2_sorted_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 timing	source_data/trajectory_fez2_timing.py
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 timing comparisons	source_data/trajectory_fez2_timing_comparisons.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 timing errors	source_data/trajectory_fez2_timing_errors.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 timing shared	source_data/trajectory_fez2_timing_shared.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory fez2 timing specimens	source_data/trajectory_fez2_timing_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory gene transfer	source_data/trajectory_gene_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory gene transfer ranks	source_data/trajectory_gene_transfer_ranks.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory gene transfer summary	source_data/trajectory_gene_transfer_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory locus weight summary	source_data/trajectory_locus_weight_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory locus weight transfer	source_data/trajectory_locus_weight_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory locus weight transfer.tsv	source_data/trajectory_locus_weight_transfer.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory moving intervals	source_data/trajectory_moving_intervals.py
+S27	Testing developmental amplitude and timing through birth	trajectory moving intervals genes	source_data/trajectory_moving_intervals_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory moving intervals summary	source_data/trajectory_moving_intervals_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood cage peaks	source_data/trajectory_neighborhood_cage_peaks.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood contrasts	source_data/trajectory_neighborhood_contrasts.py
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood contrasts	source_data/trajectory_neighborhood_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood encode.tsv	source_data/trajectory_neighborhood_encode.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood external.tsv	source_data/trajectory_neighborhood_external.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood extract	source_data/trajectory_neighborhood_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood ncbiRefSeq.json	source_data/trajectory_neighborhood_ncbiRefSeq.json.gz
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood refseq starts	source_data/trajectory_neighborhood_refseq_starts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood robustPeaks.json	source_data/trajectory_neighborhood_robustPeaks.json.gz
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood specimens	source_data/trajectory_neighborhood_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory neighborhood start atlas	source_data/trajectory_neighborhood_start_atlas.py
+S27	Testing developmental amplitude and timing through birth	trajectory opposed figure	source_data/trajectory_opposed_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory opposed figure	source_data/trajectory_opposed_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory opposed figure	source_data/trajectory_opposed_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory opposed locus	source_data/trajectory_opposed_locus.py
+S27	Testing developmental amplitude and timing through birth	trajectory opposed locus counts.tsv	source_data/trajectory_opposed_locus_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory opposed locus specimens	source_data/trajectory_opposed_locus_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory opposed paths	source_data/trajectory_opposed_paths.py
+S27	Testing developmental amplitude and timing through birth	trajectory opposed paths	source_data/trajectory_opposed_paths.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory opposed summary	source_data/trajectory_opposed_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory opposed tissues	source_data/trajectory_opposed_tissues.py
+S27	Testing developmental amplitude and timing through birth	trajectory opposed tissues.tsv	source_data/trajectory_opposed_tissues.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory pair incremental error	source_data/trajectory_pair_incremental_error.py
+S27	Testing developmental amplitude and timing through birth	trajectory pair incremental error	source_data/trajectory_pair_incremental_error.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain	source_data/trajectory_paired_brain.py
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain contrasts	source_data/trajectory_paired_brain_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain figure	source_data/trajectory_paired_brain_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain figure	source_data/trajectory_paired_brain_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain figure	source_data/trajectory_paired_brain_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory paired brain peak intervals	source_data/trajectory_paired_brain_peak_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory panel cpg crossings	source_data/trajectory_panel_cpg_crossings.py
+S27	Testing developmental amplitude and timing through birth	trajectory panel cpg crossings	source_data/trajectory_panel_cpg_crossings.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory panel cpg curves	source_data/trajectory_panel_cpg_curves.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory panel cpg orders	source_data/trajectory_panel_cpg_orders.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing	source_data/trajectory_panel_crossing.py
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing figure	source_data/trajectory_panel_crossing_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing figure	source_data/trajectory_panel_crossing_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing figure	source_data/trajectory_panel_crossing_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing means	source_data/trajectory_panel_crossing_means.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory panel crossing pairs	source_data/trajectory_panel_crossing_pairs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory pattern comparison	source_data/trajectory_pattern_comparison.py
+S27	Testing developmental amplitude and timing through birth	trajectory pattern comparison figure	source_data/trajectory_pattern_comparison_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory pattern comparison figure	source_data/trajectory_pattern_comparison_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory pattern comparison genes	source_data/trajectory_pattern_comparison_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory pattern decomposition	source_data/trajectory_pattern_decomposition.py
+S27	Testing developmental amplitude and timing through birth	trajectory pattern decomposition	source_data/trajectory_pattern_decomposition.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory pattern decomposition genes	source_data/trajectory_pattern_decomposition_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory predictions.tsv	source_data/trajectory_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna benchmark	source_data/trajectory_prior_rna_benchmark.py
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna figure	source_data/trajectory_prior_rna_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna figure	source_data/trajectory_prior_rna_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna figure	source_data/trajectory_prior_rna_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna rows.tsv	source_data/trajectory_prior_rna_rows.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna summary	source_data/trajectory_prior_rna_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna tissue context	source_data/trajectory_prior_rna_tissue_context.py
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna tissue context	source_data/trajectory_prior_rna_tissue_context.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna weights	source_data/trajectory_prior_rna_weights.py
+S27	Testing developmental amplitude and timing through birth	trajectory prior rna weights	source_data/trajectory_prior_rna_weights.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b	source_data/trajectory_prrc2b.py
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b dyads	source_data/trajectory_prrc2b_dyads.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b junction audit	source_data/trajectory_prrc2b_junction_audit.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b junctions	source_data/trajectory_prrc2b_junctions.py
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b orientation	source_data/trajectory_prrc2b_orientation.py
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b orientation	source_data/trajectory_prrc2b_orientation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b predictions	source_data/trajectory_prrc2b_predictions.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b sorted dna	source_data/trajectory_prrc2b_sorted_dna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b sorted rna	source_data/trajectory_prrc2b_sorted_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory prrc2b summary	source_data/trajectory_prrc2b_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast	source_data/trajectory_replicated_contrast.py
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast events	source_data/trajectory_replicated_contrast_events.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast figure	source_data/trajectory_replicated_contrast_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast figure	source_data/trajectory_replicated_contrast_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast figure	source_data/trajectory_replicated_contrast_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast genes	source_data/trajectory_replicated_contrast_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast summary	source_data/trajectory_replicated_contrast_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory replicated contrast tissue components	source_data/trajectory_replicated_contrast_tissue_components.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return autosome	source_data/trajectory_return_autosome.py
+S27	Testing developmental amplitude and timing through birth	trajectory return autosome manifest	source_data/trajectory_return_autosome_manifest.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return autosome matches.tsv	source_data/trajectory_return_autosome_matches.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory return autosome summary	source_data/trajectory_return_autosome_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return eml4 replicates	source_data/trajectory_return_eml4_replicates.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return eml4 traces	source_data/trajectory_return_eml4_traces.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return episodes	source_data/trajectory_return_episodes.py
+S27	Testing developmental amplitude and timing through birth	trajectory return episodes	source_data/trajectory_return_episodes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return figure	source_data/trajectory_return_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory return preprofile	source_data/trajectory_return_preprofile.py
+S27	Testing developmental amplitude and timing through birth	trajectory return preprofile controls.tsv	source_data/trajectory_return_preprofile_controls.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory return preprofile summary	source_data/trajectory_return_preprofile_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return read depth	source_data/trajectory_return_read_depth.py
+S27	Testing developmental amplitude and timing through birth	trajectory return region	source_data/trajectory_return_region.py
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S3. Regional specificity of methylation recovery (PDF)	source_data/trajectory_return_region_figure.pdf
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S3. Regional specificity of methylation recovery (SVG)	source_data/trajectory_return_region_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory return region levels	source_data/trajectory_return_region_levels.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return region rank	source_data/trajectory_return_region_rank.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return rna specificity	source_data/trajectory_return_rna_specificity.py
+S27	Testing developmental amplitude and timing through birth	trajectory return rna specificity	source_data/trajectory_return_rna_specificity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return site depth	source_data/trajectory_return_site_depth.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return site uncertainty	source_data/trajectory_return_site_uncertainty.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return specimen choices	source_data/trajectory_return_specimen_choices.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return specimen series	source_data/trajectory_return_specimen_series.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory return specimens	source_data/trajectory_return_specimens.py
+S27	Testing developmental amplitude and timing through birth	trajectory return thresholds	source_data/trajectory_return_thresholds.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark	source_data/trajectory_rna_benchmark.py
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark canonical intervals.tsv	source_data/trajectory_rna_benchmark_canonical_intervals.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark canonical profiles.tsv	source_data/trajectory_rna_benchmark_canonical_profiles.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark canonical summary.tsv	source_data/trajectory_rna_benchmark_canonical_summary.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark common intervals.tsv	source_data/trajectory_rna_benchmark_common_intervals.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark common profiles.tsv	source_data/trajectory_rna_benchmark_common_profiles.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark common summary.tsv	source_data/trajectory_rna_benchmark_common_summary.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark intervals.tsv	source_data/trajectory_rna_benchmark_intervals.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark paired.tsv	source_data/trajectory_rna_benchmark_paired.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark paired summary	source_data/trajectory_rna_benchmark_paired_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark pairs	source_data/trajectory_rna_benchmark_pairs.py
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark profiles.tsv	source_data/trajectory_rna_benchmark_profiles.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark signed switches	source_data/trajectory_rna_benchmark_signed_switches.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark summary.tsv	source_data/trajectory_rna_benchmark_summary.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark switches	source_data/trajectory_rna_benchmark_switches.py
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark transfer	source_data/trajectory_rna_benchmark_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark transfer coefficients	source_data/trajectory_rna_benchmark_transfer_coefficients.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark transfer genes	source_data/trajectory_rna_benchmark_transfer_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory rna benchmark transfer summary	source_data/trajectory_rna_benchmark_transfer_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory shared gene context audit	source_data/trajectory_shared_gene_context_audit.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory shared gene uncertainty	source_data/trajectory_shared_gene_uncertainty.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory shared gene uncertainty figure	source_data/trajectory_shared_gene_uncertainty_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory shared gene uncertainty figure	source_data/trajectory_shared_gene_uncertainty_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory shared gene uncertainty figure	source_data/trajectory_shared_gene_uncertainty_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory single pair figure	source_data/trajectory_single_pair_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory single pair figure	source_data/trajectory_single_pair_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory single pair figure	source_data/trajectory_single_pair_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory single pair fit	source_data/trajectory_single_pair_fit.py
+S27	Testing developmental amplitude and timing through birth	trajectory single pair predictions.tsv	source_data/trajectory_single_pair_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory single pair scores	source_data/trajectory_single_pair_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory single pair tecr	source_data/trajectory_single_pair_tecr.py
+S27	Testing developmental amplitude and timing through birth	trajectory single pair tecr	source_data/trajectory_single_pair_tecr.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory single pair weights	source_data/trajectory_single_pair_weights.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory state interaction	source_data/trajectory_state_interaction.py
+S27	Testing developmental amplitude and timing through birth	trajectory state interaction fits	source_data/trajectory_state_interaction_fits.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory state interaction penalties	source_data/trajectory_state_interaction_penalties.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory state interaction predictions.tsv	source_data/trajectory_state_interaction_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory state interaction scores	source_data/trajectory_state_interaction_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain endpoints	source_data/trajectory_strain_endpoints.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain predictions	source_data/trajectory_strain_predictions.py
+S27	Testing developmental amplitude and timing through birth	trajectory strain predictions	source_data/trajectory_strain_predictions.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain tissue pair dates	source_data/trajectory_strain_tissue_pair_dates.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain tissue pair disjoint features	source_data/trajectory_strain_tissue_pair_disjoint_features.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain tissue pair large changes	source_data/trajectory_strain_tissue_pair_large_changes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain tissue pair scores	source_data/trajectory_strain_tissue_pair_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory strain tissue pairs	source_data/trajectory_strain_tissue_pairs.py
+S27	Testing developmental amplitude and timing through birth	trajectory summary	source_data/trajectory_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region	source_data/trajectory_tcf12_region.py
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region calls.tsv	source_data/trajectory_tcf12_region_calls.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region ccre	source_data/trajectory_tcf12_region_ccre.json
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region chromatin	source_data/trajectory_tcf12_region_chromatin.py
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region figure	source_data/trajectory_tcf12_region_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region h3k27ac.tsv	source_data/trajectory_tcf12_region_h3k27ac.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region ranks	source_data/trajectory_tcf12_region_ranks.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region scores	source_data/trajectory_tcf12_region_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region sorted	source_data/trajectory_tcf12_region_sorted.py
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region sorted dna	source_data/trajectory_tcf12_region_sorted_dna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region sorted rna	source_data/trajectory_tcf12_region_sorted_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tcf12 region specimen ranks	source_data/trajectory_tcf12_region_specimen_ranks.tsv
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S1. Regional specificity of the Tcf12 methylation excursion (PDF)	source_data/trajectory_tcf12_regional_figure.pdf
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S1. Regional specificity of the Tcf12 methylation excursion (SVG)	source_data/trajectory_tcf12_regional_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous	source_data/trajectory_tecr_continuous.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous figure	source_data/trajectory_tecr_continuous_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous figure	source_data/trajectory_tecr_continuous_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous figure	source_data/trajectory_tecr_continuous_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous intervals	source_data/trajectory_tecr_continuous_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr continuous scores.tsv	source_data/trajectory_tecr_continuous_scores.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tecr exchange background	source_data/trajectory_tecr_exchange_background.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr exchange methylation	source_data/trajectory_tecr_exchange_methylation.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr exchange methylation	source_data/trajectory_tecr_exchange_methylation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr external annotation	source_data/trajectory_tecr_external_annotation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr external extract	source_data/trajectory_tecr_external_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr external tpm	source_data/trajectory_tecr_external_tpm.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr fragment patterns	source_data/trajectory_tecr_fragment_patterns.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr fragment patterns	source_data/trajectory_tecr_fragment_patterns.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr histone profile	source_data/trajectory_tecr_histone_profile.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr histone profile.tsv	source_data/trajectory_tecr_histone_profile.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tecr histone timing	source_data/trajectory_tecr_histone_timing.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr histone timing	source_data/trajectory_tecr_histone_timing.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr junction date figure	source_data/trajectory_tecr_junction_date_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tecr junction date figure	source_data/trajectory_tecr_junction_date_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tecr junction dates	source_data/trajectory_tecr_junction_dates.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr junction dates	source_data/trajectory_tecr_junction_dates.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr junction thresholds	source_data/trajectory_tecr_junction_thresholds.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr leader figure	source_data/trajectory_tecr_leader_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tecr leader figure	source_data/trajectory_tecr_leader_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tecr leaders	source_data/trajectory_tecr_leaders.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr library leaders	source_data/trajectory_tecr_library_leaders.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr local pattern figure	source_data/trajectory_tecr_local_pattern_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tecr local pattern figure	source_data/trajectory_tecr_local_pattern_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr local pattern figure	source_data/trajectory_tecr_local_pattern_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tecr midbrain transcripts	source_data/trajectory_tecr_midbrain_transcripts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr model starts	source_data/trajectory_tecr_model_starts.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr model starts	source_data/trajectory_tecr_model_starts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr nearby genes	source_data/trajectory_tecr_nearby_genes.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr nearby genes	source_data/trajectory_tecr_nearby_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr neighborhood figure	source_data/trajectory_tecr_neighborhood_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr outer start tpm	source_data/trajectory_tecr_outer_start_tpm.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair changes	source_data/trajectory_tecr_pair_changes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair cooccurrence	source_data/trajectory_tecr_pair_cooccurrence.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair independence	source_data/trajectory_tecr_pair_independence.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair independence	source_data/trajectory_tecr_pair_independence.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair states	source_data/trajectory_tecr_pair_states.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr pair summary	source_data/trajectory_tecr_pair_summary.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr published proteins	source_data/trajectory_tecr_published_proteins.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr reference features	source_data/trajectory_tecr_reference_features.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr region calls.tsv	source_data/trajectory_tecr_region_calls.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tecr region extract	source_data/trajectory_tecr_region_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr region scores	source_data/trajectory_tecr_region_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr region timing	source_data/trajectory_tecr_region_timing.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr region windows	source_data/trajectory_tecr_region_windows.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr three tissue	source_data/trajectory_tecr_three_tissue.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr three tissue external leaders	source_data/trajectory_tecr_three_tissue_external_leaders.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr three tissue sites	source_data/trajectory_tecr_three_tissue_sites.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr transcript extract	source_data/trajectory_tecr_transcript_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory tecr transcripts	source_data/trajectory_tecr_transcripts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tecr translation check	source_data/trajectory_tecr_translation_check.py
+S27	Testing developmental amplitude and timing through birth	trajectory test	source_data/trajectory_test.py
+S27	Testing developmental amplitude and timing through birth	trajectory timing	source_data/trajectory_timing.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue identity	source_data/trajectory_tissue_identity.py
+S27	Testing developmental amplitude and timing through birth	trajectory tissue identity discovery	source_data/trajectory_tissue_identity_discovery.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue identity genes	source_data/trajectory_tissue_identity_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue identity pairs.tsv	source_data/trajectory_tissue_identity_pairs.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tissue identity summary	source_data/trajectory_tissue_identity_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering	source_data/trajectory_tissue_ordering.py
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering figure	source_data/trajectory_tissue_ordering_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering figure	source_data/trajectory_tissue_ordering_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering figure	source_data/trajectory_tissue_ordering_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering observations.tsv	source_data/trajectory_tissue_ordering_observations.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tissue ordering summary	source_data/trajectory_tissue_ordering_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer	source_data/trajectory_tissue_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer coefficients	source_data/trajectory_tissue_transfer_coefficients.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer errors	source_data/trajectory_tissue_transfer_errors.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer matched amplitude	source_data/trajectory_tissue_transfer_matched_amplitude.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer predictions.tsv	source_data/trajectory_tissue_transfer_predictions.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer specimens.tsv	source_data/trajectory_tissue_transfer_specimens.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer trio genes	source_data/trajectory_tissue_transfer_trio_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer trio intervals	source_data/trajectory_tissue_transfer_trio_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tissue transfer trios.tsv	source_data/trajectory_tissue_transfer_trios.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b bed manifest	source_data/trajectory_tmem184b_bed_manifest.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b bed strands	source_data/trajectory_tmem184b_bed_strands.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b bed summary	source_data/trajectory_tmem184b_bed_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b chromosome summary	source_data/trajectory_tmem184b_chromosome_summary.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b chromosome summary	source_data/trajectory_tmem184b_chromosome_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b chromosome windows	source_data/trajectory_tmem184b_chromosome_windows.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b chromosome windows.tsv	source_data/trajectory_tmem184b_chromosome_windows.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b coding models	source_data/trajectory_tmem184b_coding_models.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b coding models	source_data/trajectory_tmem184b_coding_models.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b coding segments	source_data/trajectory_tmem184b_coding_segments.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b composition	source_data/trajectory_tmem184b_composition.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b composition figure	source_data/trajectory_tmem184b_composition_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b composition figure	source_data/trajectory_tmem184b_composition_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b composition figure	source_data/trajectory_tmem184b_composition_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date background	source_data/trajectory_tmem184b_date_background.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision	source_data/trajectory_tmem184b_date_precision.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision	source_data/trajectory_tmem184b_date_precision.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision contrasts	source_data/trajectory_tmem184b_date_precision_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision counts	source_data/trajectory_tmem184b_date_precision_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision figure	source_data/trajectory_tmem184b_date_precision_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision figure	source_data/trajectory_tmem184b_date_precision_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision figure	source_data/trajectory_tmem184b_date_precision_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision means	source_data/trajectory_tmem184b_date_precision_means.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b date precision stages	source_data/trajectory_tmem184b_date_precision_stages.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical counts.tsv	source_data/trajectory_tmem184b_e145_cortical_counts.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical extract	source_data/trajectory_tmem184b_e145_cortical_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical figure	source_data/trajectory_tmem184b_e145_cortical_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical figure	source_data/trajectory_tmem184b_e145_cortical_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical figure	source_data/trajectory_tmem184b_e145_cortical_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical rna	source_data/trajectory_tmem184b_e145_cortical_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical rna summary	source_data/trajectory_tmem184b_e145_cortical_rna_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical scores	source_data/trajectory_tmem184b_e145_cortical_scores.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical scores	source_data/trajectory_tmem184b_e145_cortical_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 cortical two study gaps	source_data/trajectory_tmem184b_e145_cortical_two_study_gaps.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 metadata	source_data/trajectory_tmem184b_e145_metadata.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b e145 sources	source_data/trajectory_tmem184b_e145_sources.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b external annotation	source_data/trajectory_tmem184b_external_annotation.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b first crossings	source_data/trajectory_tmem184b_first_crossings.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b first crossings	source_data/trajectory_tmem184b_first_crossings.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gain figure	source_data/trajectory_tmem184b_gain_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gain figure	source_data/trajectory_tmem184b_gain_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gain figure	source_data/trajectory_tmem184b_gain_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gain sensitivity	source_data/trajectory_tmem184b_gain_sensitivity.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gain sensitivity	source_data/trajectory_tmem184b_gain_sensitivity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gene context	source_data/trajectory_tmem184b_gene_context.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b gene features	source_data/trajectory_tmem184b_gene_features.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b heart matched	source_data/trajectory_tmem184b_heart_matched.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b heart matched	source_data/trajectory_tmem184b_heart_matched.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b joint composition	source_data/trajectory_tmem184b_joint_composition.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b joint composition figure	source_data/trajectory_tmem184b_joint_composition_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b joint composition figure	source_data/trajectory_tmem184b_joint_composition_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b joint composition figure	source_data/trajectory_tmem184b_joint_composition_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b joint composition sensitivity	source_data/trajectory_tmem184b_joint_composition_sensitivity.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b loss site specimens	source_data/trajectory_tmem184b_loss_site_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched	source_data/trajectory_tmem184b_matched.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched coverage	source_data/trajectory_tmem184b_matched_coverage.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched figure	source_data/trajectory_tmem184b_matched_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched figure	source_data/trajectory_tmem184b_matched_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched pairs	source_data/trajectory_tmem184b_matched_pairs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b matched summary	source_data/trajectory_tmem184b_matched_summary.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neighbor expression.tsv	source_data/trajectory_tmem184b_neighbor_expression.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 gene counts	source_data/trajectory_tmem184b_neurog2_gene_counts.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 gene counts	source_data/trajectory_tmem184b_neurog2_gene_counts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 gene ids	source_data/trajectory_tmem184b_neurog2_gene_ids.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 junctions	source_data/trajectory_tmem184b_neurog2_junctions.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 library scores	source_data/trajectory_tmem184b_neurog2_library_scores.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 nome	source_data/trajectory_tmem184b_neurog2_nome.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 nome.tsv	source_data/trajectory_tmem184b_neurog2_nome.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 nome sites	source_data/trajectory_tmem184b_neurog2_nome_sites.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 nome sites	source_data/trajectory_tmem184b_neurog2_nome_sites.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 probe check	source_data/trajectory_tmem184b_neurog2_probe_check.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 probe matches	source_data/trajectory_tmem184b_neurog2_probe_matches.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 probes	source_data/trajectory_tmem184b_neurog2_probes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 rna	source_data/trajectory_tmem184b_neurog2_rna.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 runinfo	source_data/trajectory_tmem184b_neurog2_runinfo.csv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 runs	source_data/trajectory_tmem184b_neurog2_runs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b neurog2 summary	source_data/trajectory_tmem184b_neurog2_summary.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired cutoffs	source_data/trajectory_tmem184b_paired_cutoffs.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired cutoffs	source_data/trajectory_tmem184b_paired_cutoffs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired figure	source_data/trajectory_tmem184b_paired_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired figure	source_data/trajectory_tmem184b_paired_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired figure	source_data/trajectory_tmem184b_paired_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired tissue intervals	source_data/trajectory_tmem184b_paired_tissue_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired tissue stages	source_data/trajectory_tmem184b_paired_tissue_stages.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b paired tissue transfer	source_data/trajectory_tmem184b_paired_tissue_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b peak choices	source_data/trajectory_tmem184b_peak_choices.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b peak choices	source_data/trajectory_tmem184b_peak_choices.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b peak figure	source_data/trajectory_tmem184b_peak_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b peak figure	source_data/trajectory_tmem184b_peak_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b peak figure	source_data/trajectory_tmem184b_peak_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b published proteins	source_data/trajectory_tmem184b_published_proteins.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b region calls.tsv	source_data/trajectory_tmem184b_region_calls.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b region extract	source_data/trajectory_tmem184b_region_extract.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b region timing	source_data/trajectory_tmem184b_region_timing.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b region timing	source_data/trajectory_tmem184b_region_timing.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regional thresholds	source_data/trajectory_tmem184b_regional_thresholds.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regional thresholds	source_data/trajectory_tmem184b_regional_thresholds.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory cCREregistry	source_data/trajectory_tmem184b_regulatory_cCREregistry.json
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory cluster expression	source_data/trajectory_tmem184b_regulatory_cluster_expression.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory cpgIslandExt	source_data/trajectory_tmem184b_regulatory_cpgIslandExt.json
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory distances	source_data/trajectory_tmem184b_regulatory_distances.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory encodeCcreCombined	source_data/trajectory_tmem184b_regulatory_encodeCcreCombined.json
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory figure	source_data/trajectory_tmem184b_regulatory_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory figure	source_data/trajectory_tmem184b_regulatory_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory figure	source_data/trajectory_tmem184b_regulatory_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory GSM4710395	source_data/trajectory_tmem184b_regulatory_GSM4710395.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory GSM4710396	source_data/trajectory_tmem184b_regulatory_GSM4710396.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory M21 genes	source_data/trajectory_tmem184b_regulatory_M21_genes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory map	source_data/trajectory_tmem184b_regulatory_map.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory ncbiRefSeq	source_data/trajectory_tmem184b_regulatory_ncbiRefSeq.json
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory published	source_data/trajectory_tmem184b_regulatory_published.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory published region	source_data/trajectory_tmem184b_regulatory_published_region.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b regulatory published sources	source_data/trajectory_tmem184b_regulatory_published_sources.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route changes	source_data/trajectory_tmem184b_route_changes.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route changes	source_data/trajectory_tmem184b_route_changes.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route figure	source_data/trajectory_tmem184b_route_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route figure	source_data/trajectory_tmem184b_route_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route figure	source_data/trajectory_tmem184b_route_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route logratio	source_data/trajectory_tmem184b_route_logratio.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b route specimens	source_data/trajectory_tmem184b_route_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score matched	source_data/trajectory_tmem184b_score_matched.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score matched figure	source_data/trajectory_tmem184b_score_matched_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score matched figure	source_data/trajectory_tmem184b_score_matched_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score matched figure	source_data/trajectory_tmem184b_score_matched_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score matched specimens	source_data/trajectory_tmem184b_score_matched_specimens.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score tissue contrasts	source_data/trajectory_tmem184b_score_tissue_contrasts.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score weight ranges	source_data/trajectory_tmem184b_score_weight_ranges.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b score within pairs	source_data/trajectory_tmem184b_score_within_pairs.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted	source_data/trajectory_tmem184b_sorted.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted dna.tsv	source_data/trajectory_tmem184b_sorted_dna.tsv.gz
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted rna	source_data/trajectory_tmem184b_sorted_rna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted score	source_data/trajectory_tmem184b_sorted_score.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted score	source_data/trajectory_tmem184b_sorted_score.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b sorted score background	source_data/trajectory_tmem184b_sorted_score_background.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b strands	source_data/trajectory_tmem184b_strands.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b threshold date grid	source_data/trajectory_tmem184b_threshold_date_grid.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b threshold figure	source_data/trajectory_tmem184b_threshold_figure.pdf
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b threshold figure	source_data/trajectory_tmem184b_threshold_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b threshold figure	source_data/trajectory_tmem184b_threshold_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b tissue dna	source_data/trajectory_tmem184b_tissue_dna.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b tissue intervals	source_data/trajectory_tmem184b_tissue_intervals.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b tissue stages	source_data/trajectory_tmem184b_tissue_stages.tsv
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b tissue transfer	source_data/trajectory_tmem184b_tissue_transfer.py
+S27	Testing developmental amplitude and timing through birth	trajectory tmem184b translation check	source_data/trajectory_tmem184b_translation_check.py
+S27	Testing developmental amplitude and timing through birth	trajectory transfer figure	source_data/trajectory_transfer_figure.py
+S27	Testing developmental amplitude and timing through birth	trajectory two leg	source_data/trajectory_two_leg.py
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S2. Replication of consecutive developmental reversals (PDF)	source_data/trajectory_two_leg_figure.pdf
+S27	Testing developmental amplitude and timing through birth	Supplementary Figure S2. Replication of consecutive developmental reversals (SVG)	source_data/trajectory_two_leg_figure.svg
+S27	Testing developmental amplitude and timing through birth	trajectory two leg profiles	source_data/trajectory_two_leg_profiles.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh assay crosswalk	source_data/dhodh_assay_crosswalk.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh developmental junctions	source_data/dhodh_developmental_junctions.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh encode exonic cpgs	source_data/dhodh_encode_exonic_cpgs.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh encode heart runs	source_data/dhodh_encode_heart_runs.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh independent heart junctions	source_data/dhodh_independent_heart_junctions.tsv
+S27	Testing developmental amplitude and timing through birth	dhodh independent heart runs	source_data/dhodh_independent_heart_runs.tsv
+S27	Testing developmental amplitude and timing through birth	figure 7 source	figure_7_source.tsv
+S27	Testing developmental amplitude and timing through birth	lead clta stage means	source_data/lead_clta_stage_means.tsv
+S27	Testing developmental amplitude and timing through birth	lead elmo2 changes	source_data/lead_elmo2_changes.tsv
+S27	Testing developmental amplitude and timing through birth	lead external error by interval	source_data/lead_external_error_by_interval.tsv
+S27	Testing developmental amplitude and timing through birth	original figure 1	source_data/original_figure_1.pdf
+S27	Testing developmental amplitude and timing through birth	original figure 1	source_data/original_figure_1.svg
+S27	Testing developmental amplitude and timing through birth	original figure 1 caption	source_data/original_figure_1_caption.txt
+S27	Testing developmental amplitude and timing through birth	WGBS alignment range reader and fragment calling filters	source_data/wgbs_fragments.py
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF010FCI	source_data/tecr_alignment_slices/ENCFF010FCI.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF014XXW	source_data/tecr_alignment_slices/ENCFF014XXW.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF031WGG	source_data/tecr_alignment_slices/ENCFF031WGG.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF037KXM	source_data/tecr_alignment_slices/ENCFF037KXM.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF148MTU	source_data/tecr_alignment_slices/ENCFF148MTU.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF265KNL	source_data/tecr_alignment_slices/ENCFF265KNL.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF359BJN	source_data/tecr_alignment_slices/ENCFF359BJN.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF368YRE	source_data/tecr_alignment_slices/ENCFF368YRE.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF397JJI	source_data/tecr_alignment_slices/ENCFF397JJI.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF420MCM	source_data/tecr_alignment_slices/ENCFF420MCM.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF470WGC	source_data/tecr_alignment_slices/ENCFF470WGC.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF501OVK	source_data/tecr_alignment_slices/ENCFF501OVK.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF529DXT	source_data/tecr_alignment_slices/ENCFF529DXT.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF538ZGB	source_data/tecr_alignment_slices/ENCFF538ZGB.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF609PTJ	source_data/tecr_alignment_slices/ENCFF609PTJ.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF614EVC	source_data/tecr_alignment_slices/ENCFF614EVC.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF737SDZ	source_data/tecr_alignment_slices/ENCFF737SDZ.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF739HAX	source_data/tecr_alignment_slices/ENCFF739HAX.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF755SWV	source_data/tecr_alignment_slices/ENCFF755SWV.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF759HKR	source_data/tecr_alignment_slices/ENCFF759HKR.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF769ATP	source_data/tecr_alignment_slices/ENCFF769ATP.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF792RDC	source_data/tecr_alignment_slices/ENCFF792RDC.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF827LHD	source_data/tecr_alignment_slices/ENCFF827LHD.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF846KBA	source_data/tecr_alignment_slices/ENCFF846KBA.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF854ZCT	source_data/tecr_alignment_slices/ENCFF854ZCT.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF856DMR	source_data/tecr_alignment_slices/ENCFF856DMR.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF882MVC	source_data/tecr_alignment_slices/ENCFF882MVC.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF894SAL	source_data/tecr_alignment_slices/ENCFF894SAL.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF901RPS	source_data/tecr_alignment_slices/ENCFF901RPS.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF917XAN	source_data/tecr_alignment_slices/ENCFF917XAN.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF918CQU	source_data/tecr_alignment_slices/ENCFF918CQU.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF918QKY	source_data/tecr_alignment_slices/ENCFF918QKY.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF920PJO	source_data/tecr_alignment_slices/ENCFF920PJO.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF937VVP	source_data/tecr_alignment_slices/ENCFF937VVP.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF938WDU	source_data/tecr_alignment_slices/ENCFF938WDU.bam
+S27	Testing developmental amplitude and timing through birth	Tecr regional WGBS alignments, ENCFF988SOQ	source_data/tecr_alignment_slices/ENCFF988SOQ.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF014XXW	source_data/elmo2_alignment_slices/ENCFF014XXW.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF037KXM	source_data/elmo2_alignment_slices/ENCFF037KXM.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF148MTU	source_data/elmo2_alignment_slices/ENCFF148MTU.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF359BJN	source_data/elmo2_alignment_slices/ENCFF359BJN.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF397JJI	source_data/elmo2_alignment_slices/ENCFF397JJI.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF420MCM	source_data/elmo2_alignment_slices/ENCFF420MCM.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF470WGC	source_data/elmo2_alignment_slices/ENCFF470WGC.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF501OVK	source_data/elmo2_alignment_slices/ENCFF501OVK.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF538ZGB	source_data/elmo2_alignment_slices/ENCFF538ZGB.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF609PTJ	source_data/elmo2_alignment_slices/ENCFF609PTJ.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF759HKR	source_data/elmo2_alignment_slices/ENCFF759HKR.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF769ATP	source_data/elmo2_alignment_slices/ENCFF769ATP.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF792RDC	source_data/elmo2_alignment_slices/ENCFF792RDC.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF827LHD	source_data/elmo2_alignment_slices/ENCFF827LHD.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF846KBA	source_data/elmo2_alignment_slices/ENCFF846KBA.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF854ZCT	source_data/elmo2_alignment_slices/ENCFF854ZCT.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF882MVC	source_data/elmo2_alignment_slices/ENCFF882MVC.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF894SAL	source_data/elmo2_alignment_slices/ENCFF894SAL.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF901RPS	source_data/elmo2_alignment_slices/ENCFF901RPS.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF917XAN	source_data/elmo2_alignment_slices/ENCFF917XAN.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF918CQU	source_data/elmo2_alignment_slices/ENCFF918CQU.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF920PJO	source_data/elmo2_alignment_slices/ENCFF920PJO.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF938WDU	source_data/elmo2_alignment_slices/ENCFF938WDU.bam
+S27	Testing developmental amplitude and timing through birth	Elmo2 regional WGBS alignments, ENCFF988SOQ	source_data/elmo2_alignment_slices/ENCFF988SOQ.bam

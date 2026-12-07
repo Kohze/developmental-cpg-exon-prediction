@@ -1,0 +1,7 @@
+series	tissue	observed	admissible	may_never_cross
+ENCODE	forebrain	14.5	13.5,14.5,15.5,16.5	False
+ENCODE	hindbrain	13.5	12.5,13.5,14.5,15.5,16.5	True
+ENCODE	midbrain	13.5	13.5,14.5	False
+GSE100685	forebrain	14.5	13.5,14.5,15.5	False
+GSE100685	hindbrain	13.5	13.5,14.5,15.5	False
+GSE100685	midbrain	13.5	12.5,13.5,14.5,15.5	False

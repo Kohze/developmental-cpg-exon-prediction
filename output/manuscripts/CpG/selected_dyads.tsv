@@ -1,0 +1,13 @@
+gene	tissue	pos0	first	last	early	late	change	least_separated_drop	passes_drop	min_depth	any_flag
+Clta	forebrain	44053797	12.5	13.5	81.2028	71.7328	-9.47	-3.53846	False	19	False
+Clta	forebrain	44053856	12.5	13.5	50.6807	35.7289	-14.9518	6.57792	False	21	False
+Clta	forebrain	44053934	12.5	13.5	49.5504	22.1538	-27.3966	17.5225	True	26	False
+Clta	hindbrain	44053797	12.5	13.5	90.7569	75.3566	-15.4003	5.6553	True	18	False
+Clta	hindbrain	44053856	12.5	13.5	74.014	50.5741	-23.44	19.2712	True	23	False
+Clta	hindbrain	44053934	12.5	13.5	57.8368	35.1724	-22.6644	17.8552	True	25	False
+Elmo2	hindbrain	165327488	12.5	13.5	42.4941	22.183	-20.3111	11.9916	True	23	False
+Elmo2	hindbrain	165327674	12.5	13.5	66.053	46.115	-19.938	7.66129	True	23	False
+Elmo2	hindbrain	165327694	12.5	13.5	77.4345	52.6912	-24.7433	14.0345	True	23	False
+Elmo2	midbrain	165327488	12.5	13.5	35.5114	30.1852	-5.32617	-0.104421	False	32	False
+Elmo2	midbrain	165327674	12.5	13.5	63.9211	38.5143	-25.4068	14.5714	True	19	False
+Elmo2	midbrain	165327694	12.5	13.5	83.2289	64.7889	-18.44	11.0696	True	23	False

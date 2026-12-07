@@ -1,0 +1,5 @@
+gene	region	scope	other_callable	other_discovery	other_held	other_both	nominated_both
+Elmo2	upstream	entire_flank	759	21	10	0	2
+Elmo2	upstream	triplet_plus_1kb	49	2	0	0	2
+Clta	downstream	entire_flank	742	11	10	0	1
+Clta	downstream	triplet_plus_1kb	31	1	0	0	1

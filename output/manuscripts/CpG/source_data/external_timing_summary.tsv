@@ -1,0 +1,5 @@
+group	genes	pairs	local	control	effect	lo	hi	local_exact	control_exact
+all	86	361	10.35207	11.75388	-1.401809	-6.440568	3.637112	1.563307	1.408269
+consecutive	85	359	10.47386	11.89216	-1.418301	-6.261438	3.601797	1.581699	1.424837
+unflagged	3	3	0	0	0	0	0	0	0
+replicate_supported_same_direction	20	56	20.33333	16.16667	4.166667	-12.91667	20.58333	2.25	2

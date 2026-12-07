@@ -1,0 +1,17 @@
+cohort	length	depth_floor	omit_focal	sites	libraries	difference
+E14.5	24	5	False	9	6	2.2625547
+E14.5	27	5	False	9	6	3.3614408
+E15.5	24	5	False	9	4	2.05048
+E15.5	27	5	False	9	4	-11.43036
+E14.5	24	5	True	9	6	2.2625547
+E14.5	27	5	True	8	6	3.9859883
+E15.5	24	5	True	9	4	2.05048
+E15.5	27	5	True	8	4	-12.859155
+E14.5	24	10	False	2	6	2.103414
+E14.5	27	10	False	2	6	12.001798
+E15.5	24	10	False	2	4	-0.5799062
+E15.5	27	10	False	2	4	-13.061106
+E14.5	24	10	True	2	6	2.103414
+E14.5	27	10	True	2	6	12.001798
+E15.5	24	10	True	2	4	-0.5799062
+E15.5	27	10	True	2	4	-13.061106

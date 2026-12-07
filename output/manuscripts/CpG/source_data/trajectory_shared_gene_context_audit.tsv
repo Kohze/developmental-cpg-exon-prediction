@@ -1,0 +1,5 @@
+genes	context	model	external_mae
+46	brain-brain	prior only	6.516971621848228
+46	brain-liver	prior only	10.859223112346815
+46	brain-brain	prior + local	6.536170136430648
+46	brain-liver	prior + local	10.850994009244019

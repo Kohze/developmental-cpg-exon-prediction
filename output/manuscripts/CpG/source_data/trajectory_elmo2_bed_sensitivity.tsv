@@ -1,0 +1,257 @@
+site	mode	minimum_depth	tissue	window	counts	complete	mean_margin	choices_matching
+A	combined	1	forebrain	replicated	2,2,2,2,2,2	True	14.511717343211401	60.0
+A	combined	1	forebrain	embryonic	2,2,2,2,2,2,2	True	14.511717343211401	120.0
+A	combined	1	midbrain	replicated	2,2,2,2,2,2	True	-3.640199519207833	8.0
+A	combined	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-15.230151241854607	16.0
+B	combined	1	forebrain	replicated	2,2,2,2,2,2	True	2.1862658340568473	40.0
+B	combined	1	forebrain	embryonic	2,2,2,2,2,2,2	True	2.1862658340568473	56.0
+B	combined	1	midbrain	replicated	2,2,2,2,2,2	True	6.906747696134566	48.0
+B	combined	1	midbrain	embryonic	2,2,2,2,2,2,2	True	6.906747696134566	96.0
+C	combined	1	forebrain	replicated	2,2,2,2,2,2	True	9.571153846153848	28.0
+C	combined	1	forebrain	embryonic	2,2,2,2,2,2,2	True	9.571153846153848	56.0
+C	combined	1	midbrain	replicated	2,2,2,2,2,2	True	-1.8448371179829124	26.0
+C	combined	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.8448371179829124	52.0
+AB	combined	1	forebrain	replicated	2,2,2,2,2,2	True	15.232445641655243	64.0
+AB	combined	1	forebrain	embryonic	2,2,2,2,2,2,2	True	15.232445641655243	128.0
+AB	combined	1	midbrain	replicated	2,2,2,2,2,2	True	4.338508949810283	64.0
+AB	combined	1	midbrain	embryonic	2,2,2,2,2,2,2	True	0.4371086629083081	64.0
+A	combined	5	forebrain	replicated	2,2,2,2,2,2	True	14.511717343211401	60.0
+A	combined	5	forebrain	embryonic	2,2,2,2,2,2,2	True	14.511717343211401	120.0
+A	combined	5	midbrain	replicated	2,2,2,2,2,2	True	-3.640199519207833	8.0
+A	combined	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-15.230151241854607	16.0
+B	combined	5	forebrain	replicated	2,2,2,2,2,2	True	2.1862658340568473	40.0
+B	combined	5	forebrain	embryonic	2,2,2,2,2,2,2	True	2.1862658340568473	56.0
+B	combined	5	midbrain	replicated	2,2,2,2,2,2	True	6.906747696134566	48.0
+B	combined	5	midbrain	embryonic	2,2,2,2,2,2,2	True	6.906747696134566	96.0
+C	combined	5	forebrain	replicated	2,2,2,2,2,2	True	9.571153846153848	28.0
+C	combined	5	forebrain	embryonic	2,2,2,2,2,2,2	True	9.571153846153848	56.0
+C	combined	5	midbrain	replicated	2,2,2,2,2,2	True	-1.8448371179829124	26.0
+C	combined	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.8448371179829124	52.0
+AB	combined	5	forebrain	replicated	2,2,2,2,2,2	True	15.232445641655243	64.0
+AB	combined	5	forebrain	embryonic	2,2,2,2,2,2,2	True	15.232445641655243	128.0
+AB	combined	5	midbrain	replicated	2,2,2,2,2,2	True	4.338508949810283	64.0
+AB	combined	5	midbrain	embryonic	2,2,2,2,2,2,2	True	0.4371086629083081	64.0
+A	combined	10	forebrain	replicated	2,2,2,2,2,2	True	14.511717343211401	60.0
+A	combined	10	forebrain	embryonic	2,2,2,2,2,2,2	True	14.511717343211401	120.0
+A	combined	10	midbrain	replicated	2,2,2,2,2,2	True	-3.640199519207833	8.0
+A	combined	10	midbrain	embryonic	2,2,2,2,2,2,2	True	-15.230151241854607	16.0
+B	combined	10	forebrain	replicated	2,2,2,2,2,2	True	2.1862658340568473	40.0
+B	combined	10	forebrain	embryonic	2,2,2,2,2,2,2	True	2.1862658340568473	56.0
+B	combined	10	midbrain	replicated	2,2,2,2,2,2	True	6.906747696134566	48.0
+B	combined	10	midbrain	embryonic	2,2,2,2,2,2,2	True	6.906747696134566	96.0
+C	combined	10	forebrain	replicated	2,2,2,2,2,2	True	9.571153846153848	28.0
+C	combined	10	forebrain	embryonic	2,2,2,2,2,2,2	True	9.571153846153848	56.0
+C	combined	10	midbrain	replicated	2,2,2,2,2,2	True	-1.8448371179829124	26.0
+C	combined	10	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.8448371179829124	52.0
+AB	combined	10	forebrain	replicated	2,2,2,2,2,2	True	15.232445641655243	64.0
+AB	combined	10	forebrain	embryonic	2,2,2,2,2,2,2	True	15.232445641655243	128.0
+AB	combined	10	midbrain	replicated	2,2,2,2,2,2	True	4.338508949810283	64.0
+AB	combined	10	midbrain	embryonic	2,2,2,2,2,2,2	True	0.4371086629083081	64.0
+A	combined	20	forebrain	replicated	2,2,2,2,2,2	True	14.511717343211401	60.0
+A	combined	20	forebrain	embryonic	2,2,2,2,2,2,2	True	14.511717343211401	120.0
+A	combined	20	midbrain	replicated	2,2,2,2,2,2	True	-3.640199519207833	8.0
+A	combined	20	midbrain	embryonic	2,2,2,2,2,2,2	True	-15.230151241854607	16.0
+B	combined	20	forebrain	replicated	2,2,2,2,2,2	True	2.1862658340568473	40.0
+B	combined	20	forebrain	embryonic	2,2,2,2,2,2,2	True	2.1862658340568473	56.0
+B	combined	20	midbrain	replicated	2,1,2,2,2,2	False		
+B	combined	20	midbrain	embryonic	2,2,1,2,2,2,2	False		
+C	combined	20	forebrain	replicated	2,2,2,2,2,2	True	9.571153846153848	28.0
+C	combined	20	forebrain	embryonic	2,2,2,2,2,2,2	True	9.571153846153848	56.0
+C	combined	20	midbrain	replicated	2,2,2,2,2,2	True	-1.8448371179829124	26.0
+C	combined	20	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.8448371179829124	52.0
+AB	combined	20	forebrain	replicated	2,2,2,2,2,2	True	15.232445641655243	64.0
+AB	combined	20	forebrain	embryonic	2,2,2,2,2,2,2	True	15.232445641655243	128.0
+AB	combined	20	midbrain	replicated	2,1,2,2,2,2	False		
+AB	combined	20	midbrain	embryonic	2,2,1,2,2,2,2	False		
+A	equal_strands	1	forebrain	replicated	2,2,2,2,2,2	True	12.5	56.0
+A	equal_strands	1	forebrain	embryonic	2,2,2,2,2,2,2	True	12.5	112.0
+A	equal_strands	1	midbrain	replicated	2,2,2,2,2,2	True	-5.0	7.0
+A	equal_strands	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-14.5	13.0
+B	equal_strands	1	forebrain	replicated	2,2,2,2,2,2	True	3.5	32.0
+B	equal_strands	1	forebrain	embryonic	2,2,2,2,2,2,2	True	3.5	48.0
+B	equal_strands	1	midbrain	replicated	2,2,2,2,2,2	True	5.75	40.0
+B	equal_strands	1	midbrain	embryonic	2,2,2,2,2,2,2	True	5.75	80.0
+C	equal_strands	1	forebrain	replicated	2,2,2,2,2,2	True	13.5	52.0
+C	equal_strands	1	forebrain	embryonic	2,2,2,2,2,2,2	True	13.5	104.0
+C	equal_strands	1	midbrain	replicated	2,2,2,2,2,2	True	-1.5	24.0
+C	equal_strands	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.5	48.0
+AB	equal_strands	1	forebrain	replicated	2,2,2,2,2,2	True	16.5	64.0
+AB	equal_strands	1	forebrain	embryonic	2,2,2,2,2,2,2	True	16.5	128.0
+AB	equal_strands	1	midbrain	replicated	2,2,2,2,2,2	True	3.125	34.0
+AB	equal_strands	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.875	34.0
+A	equal_strands	5	forebrain	replicated	2,2,2,2,2,2	True	12.5	56.0
+A	equal_strands	5	forebrain	embryonic	2,2,2,2,2,2,2	True	12.5	112.0
+A	equal_strands	5	midbrain	replicated	2,2,2,2,2,2	True	-5.0	7.0
+A	equal_strands	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-14.5	13.0
+B	equal_strands	5	forebrain	replicated	2,2,2,2,2,2	True	3.5	32.0
+B	equal_strands	5	forebrain	embryonic	2,2,2,2,2,2,2	True	3.5	48.0
+B	equal_strands	5	midbrain	replicated	2,2,2,2,2,2	True	5.75	40.0
+B	equal_strands	5	midbrain	embryonic	2,2,2,2,2,2,2	True	5.75	80.0
+C	equal_strands	5	forebrain	replicated	2,2,2,2,2,2	True	13.5	52.0
+C	equal_strands	5	forebrain	embryonic	2,2,2,2,2,2,2	True	13.5	104.0
+C	equal_strands	5	midbrain	replicated	2,2,2,2,2,2	True	-1.5	24.0
+C	equal_strands	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.5	48.0
+AB	equal_strands	5	forebrain	replicated	2,2,2,2,2,2	True	16.5	64.0
+AB	equal_strands	5	forebrain	embryonic	2,2,2,2,2,2,2	True	16.5	128.0
+AB	equal_strands	5	midbrain	replicated	2,2,2,2,2,2	True	3.125	34.0
+AB	equal_strands	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-1.875	34.0
+A	equal_strands	10	forebrain	replicated	2,2,1,2,2,2	False		
+A	equal_strands	10	forebrain	embryonic	2,2,2,1,2,2,2	False		
+A	equal_strands	10	midbrain	replicated	2,2,2,2,2,2	True	-5.0	7.0
+A	equal_strands	10	midbrain	embryonic	2,2,2,2,2,2,2	True	-14.5	13.0
+B	equal_strands	10	forebrain	replicated	2,0,2,2,1,1	False		
+B	equal_strands	10	forebrain	embryonic	2,2,0,2,2,1,1	False		
+B	equal_strands	10	midbrain	replicated	1,1,2,1,2,2	False		
+B	equal_strands	10	midbrain	embryonic	2,1,1,2,1,2,2	False		
+C	equal_strands	10	forebrain	replicated	2,1,2,2,1,1	False		
+C	equal_strands	10	forebrain	embryonic	2,2,1,2,2,1,1	False		
+C	equal_strands	10	midbrain	replicated	2,1,2,1,2,2	False		
+C	equal_strands	10	midbrain	embryonic	2,2,1,2,1,2,2	False		
+AB	equal_strands	10	forebrain	replicated	2,0,1,2,1,1	False		
+AB	equal_strands	10	forebrain	embryonic	2,2,0,1,2,1,1	False		
+AB	equal_strands	10	midbrain	replicated	1,1,2,1,2,2	False		
+AB	equal_strands	10	midbrain	embryonic	2,1,1,2,1,2,2	False		
+A	equal_strands	20	forebrain	replicated	0,0,0,0,0,0	False		
+A	equal_strands	20	forebrain	embryonic	1,0,0,0,0,0,0	False		
+A	equal_strands	20	midbrain	replicated	0,0,0,0,1,0	False		
+A	equal_strands	20	midbrain	embryonic	1,0,0,0,0,1,0	False		
+B	equal_strands	20	forebrain	replicated	0,0,0,0,0,0	False		
+B	equal_strands	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+B	equal_strands	20	midbrain	replicated	0,0,0,0,0,0	False		
+B	equal_strands	20	midbrain	embryonic	0,0,0,0,0,0,0	False		
+C	equal_strands	20	forebrain	replicated	0,0,0,0,0,0	False		
+C	equal_strands	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+C	equal_strands	20	midbrain	replicated	0,0,0,0,0,0	False		
+C	equal_strands	20	midbrain	embryonic	0,0,0,0,0,0,0	False		
+AB	equal_strands	20	forebrain	replicated	0,0,0,0,0,0	False		
+AB	equal_strands	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+AB	equal_strands	20	midbrain	replicated	0,0,0,0,0,0	False		
+AB	equal_strands	20	midbrain	embryonic	0,0,0,0,0,0,0	False		
+A	+	1	forebrain	replicated	2,2,2,2,2,2	True	3.0	24.0
+A	+	1	forebrain	embryonic	2,2,2,2,2,2,2	True	3.0	48.0
+A	+	1	midbrain	replicated	2,2,2,2,2,2	True	-25.5	0.0
+A	+	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-25.5	0.0
+B	+	1	forebrain	replicated	2,2,2,2,2,2	True	9.5	32.0
+B	+	1	forebrain	embryonic	2,2,2,2,2,2,2	True	9.5	64.0
+B	+	1	midbrain	replicated	2,2,2,2,2,2	True	8.5	24.0
+B	+	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-7.0	48.0
+C	+	1	forebrain	replicated	2,2,2,2,2,2	True	26.5	56.0
+C	+	1	forebrain	embryonic	2,2,2,2,2,2,2	True	26.5	112.0
+C	+	1	midbrain	replicated	2,2,2,2,2,2	True	-12.5	2.0
+C	+	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-12.5	4.0
+AB	+	1	forebrain	replicated	2,2,2,2,2,2	True	11.25	54.0
+AB	+	1	forebrain	embryonic	2,2,2,2,2,2,2	True	11.25	108.0
+AB	+	1	midbrain	replicated	2,2,2,2,2,2	True	-8.5	32.0
+AB	+	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-8.5	40.0
+A	+	5	forebrain	replicated	2,2,2,2,2,2	True	3.0	24.0
+A	+	5	forebrain	embryonic	2,2,2,2,2,2,2	True	3.0	48.0
+A	+	5	midbrain	replicated	2,2,2,2,2,2	True	-25.5	0.0
+A	+	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-25.5	0.0
+B	+	5	forebrain	replicated	2,2,2,2,2,2	True	9.5	32.0
+B	+	5	forebrain	embryonic	2,2,2,2,2,2,2	True	9.5	64.0
+B	+	5	midbrain	replicated	2,2,2,2,2,2	True	8.5	24.0
+B	+	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-7.0	48.0
+C	+	5	forebrain	replicated	2,2,2,2,2,2	True	26.5	56.0
+C	+	5	forebrain	embryonic	2,2,2,2,2,2,2	True	26.5	112.0
+C	+	5	midbrain	replicated	2,2,2,2,2,2	True	-12.5	2.0
+C	+	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-12.5	4.0
+AB	+	5	forebrain	replicated	2,2,2,2,2,2	True	11.25	54.0
+AB	+	5	forebrain	embryonic	2,2,2,2,2,2,2	True	11.25	108.0
+AB	+	5	midbrain	replicated	2,2,2,2,2,2	True	-8.5	32.0
+AB	+	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-8.5	40.0
+A	+	10	forebrain	replicated	2,2,1,2,2,2	False		
+A	+	10	forebrain	embryonic	2,2,2,1,2,2,2	False		
+A	+	10	midbrain	replicated	2,2,2,2,2,2	True	-25.5	0.0
+A	+	10	midbrain	embryonic	2,2,2,2,2,2,2	True	-25.5	0.0
+B	+	10	forebrain	replicated	2,0,2,2,1,1	False		
+B	+	10	forebrain	embryonic	2,2,0,2,2,1,1	False		
+B	+	10	midbrain	replicated	1,1,2,1,2,2	False		
+B	+	10	midbrain	embryonic	2,1,1,2,1,2,2	False		
+C	+	10	forebrain	replicated	2,1,2,2,1,1	False		
+C	+	10	forebrain	embryonic	2,2,1,2,2,1,1	False		
+C	+	10	midbrain	replicated	2,1,2,1,2,2	False		
+C	+	10	midbrain	embryonic	2,2,1,2,1,2,2	False		
+AB	+	10	forebrain	replicated	2,0,1,2,1,1	False		
+AB	+	10	forebrain	embryonic	2,2,0,1,2,1,1	False		
+AB	+	10	midbrain	replicated	1,1,2,1,2,2	False		
+AB	+	10	midbrain	embryonic	2,1,1,2,1,2,2	False		
+A	+	20	forebrain	replicated	0,0,0,0,0,0	False		
+A	+	20	forebrain	embryonic	1,0,0,0,0,0,0	False		
+A	+	20	midbrain	replicated	0,0,0,0,1,0	False		
+A	+	20	midbrain	embryonic	1,0,0,0,0,1,0	False		
+B	+	20	forebrain	replicated	0,0,0,0,0,0	False		
+B	+	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+B	+	20	midbrain	replicated	1,0,0,0,0,0	False		
+B	+	20	midbrain	embryonic	0,1,0,0,0,0,0	False		
+C	+	20	forebrain	replicated	0,0,0,0,0,0	False		
+C	+	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+C	+	20	midbrain	replicated	0,0,0,0,0,0	False		
+C	+	20	midbrain	embryonic	0,0,0,0,0,0,0	False		
+AB	+	20	forebrain	replicated	0,0,0,0,0,0	False		
+AB	+	20	forebrain	embryonic	0,0,0,0,0,0,0	False		
+AB	+	20	midbrain	replicated	0,0,0,0,0,0	False		
+AB	+	20	midbrain	embryonic	0,0,0,0,0,0,0	False		
+A	-	1	forebrain	replicated	2,2,2,2,2,2	True	20.5	52.0
+A	-	1	forebrain	embryonic	2,2,2,2,2,2,2	True	16.5	104.0
+A	-	1	midbrain	replicated	2,2,2,2,2,2	True	0.5	10.0
+A	-	1	midbrain	embryonic	2,2,2,2,2,2,2	True	-19.5	16.0
+B	-	1	forebrain	replicated	2,2,2,2,2,2	True	-2.5	12.0
+B	-	1	forebrain	embryonic	2,2,2,2,2,2,2	True	-14.0	12.0
+B	-	1	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+B	-	1	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	1	forebrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+C	-	1	forebrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	1	midbrain	replicated	2,2,2,2,2,2	True	9.5	32.0
+C	-	1	midbrain	embryonic	2,2,2,2,2,2,2	True	9.5	62.0
+AB	-	1	forebrain	replicated	2,2,2,2,2,2	True	9.0	32.0
+AB	-	1	forebrain	embryonic	2,2,2,2,2,2,2	True	9.0	64.0
+AB	-	1	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+AB	-	1	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	56.0
+A	-	5	forebrain	replicated	2,2,2,2,2,2	True	20.5	52.0
+A	-	5	forebrain	embryonic	2,2,2,2,2,2,2	True	16.5	104.0
+A	-	5	midbrain	replicated	2,2,2,2,2,2	True	0.5	10.0
+A	-	5	midbrain	embryonic	2,2,2,2,2,2,2	True	-19.5	16.0
+B	-	5	forebrain	replicated	2,2,2,2,2,2	True	-2.5	12.0
+B	-	5	forebrain	embryonic	2,2,2,2,2,2,2	True	-14.0	12.0
+B	-	5	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+B	-	5	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	5	forebrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+C	-	5	forebrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	5	midbrain	replicated	2,2,2,2,2,2	True	9.5	32.0
+C	-	5	midbrain	embryonic	2,2,2,2,2,2,2	True	9.5	62.0
+AB	-	5	forebrain	replicated	2,2,2,2,2,2	True	9.0	32.0
+AB	-	5	forebrain	embryonic	2,2,2,2,2,2,2	True	9.0	64.0
+AB	-	5	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+AB	-	5	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	56.0
+A	-	10	forebrain	replicated	2,2,2,2,2,2	True	20.5	52.0
+A	-	10	forebrain	embryonic	2,2,2,2,2,2,2	True	16.5	104.0
+A	-	10	midbrain	replicated	2,2,2,2,2,2	True	0.5	10.0
+A	-	10	midbrain	embryonic	2,2,2,2,2,2,2	True	-19.5	16.0
+B	-	10	forebrain	replicated	2,2,2,2,2,2	True	-2.5	12.0
+B	-	10	forebrain	embryonic	2,2,2,2,2,2,2	True	-14.0	12.0
+B	-	10	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+B	-	10	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	10	forebrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+C	-	10	forebrain	embryonic	2,2,2,2,2,2,2	True	0.5	64.0
+C	-	10	midbrain	replicated	2,2,2,2,2,2	True	9.5	32.0
+C	-	10	midbrain	embryonic	2,2,2,2,2,2,2	True	9.5	62.0
+AB	-	10	forebrain	replicated	2,2,2,2,2,2	True	9.0	32.0
+AB	-	10	forebrain	embryonic	2,2,2,2,2,2,2	True	9.0	64.0
+AB	-	10	midbrain	replicated	2,2,2,2,2,2	True	0.5	32.0
+AB	-	10	midbrain	embryonic	2,2,2,2,2,2,2	True	0.5	56.0
+A	-	20	forebrain	replicated	1,2,2,1,2,0	False		
+A	-	20	forebrain	embryonic	2,1,2,2,1,2,0	False		
+A	-	20	midbrain	replicated	1,1,2,1,2,2	False		
+A	-	20	midbrain	embryonic	2,1,1,2,1,2,2	False		
+B	-	20	forebrain	replicated	0,0,1,1,1,0	False		
+B	-	20	forebrain	embryonic	0,0,0,1,1,1,0	False		
+B	-	20	midbrain	replicated	1,1,1,0,2,1	False		
+B	-	20	midbrain	embryonic	0,1,1,1,0,2,1	False		
+C	-	20	forebrain	replicated	0,0,1,0,2,0	False		
+C	-	20	forebrain	embryonic	0,0,0,1,0,2,0	False		
+C	-	20	midbrain	replicated	1,1,1,0,2,1	False		
+C	-	20	midbrain	embryonic	1,1,1,1,0,2,1	False		
+AB	-	20	forebrain	replicated	0,0,1,0,1,0	False		
+AB	-	20	forebrain	embryonic	0,0,0,1,0,1,0	False		
+AB	-	20	midbrain	replicated	1,1,1,0,2,1	False		
+AB	-	20	midbrain	embryonic	0,1,1,1,0,2,1	False		

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: Please cite the accompanying manuscript when using this research.
+title: Does local CpG methylation improve developmental exon-inclusion predictions
+  beyond earlier RNA? — data and code
+type: dataset
+authors: &id001
+- given-names: Robin
+  family-names: Gounder
+  affiliation: Vaionex Corporation
+  email: robin@vaionex.com
+- given-names: Samuel
+  family-names: Schmidt
+  affiliation: Vaionex Corporation and Cornell University
+keywords:
+- DNA methylation
+- CpG
+- alternative splicing
+- exon inclusion
+- mouse development
+- RNA sequencing
+- prediction error
+repository-code: https://github.com/Kohze/developmental-cpg-exon-prediction
+preferred-citation:
+  type: unpublished
+  title: Does local CpG methylation improve developmental exon-inclusion predictions
+    beyond earlier RNA?
+  authors: *id001
+  year: 2026
+  url: https://github.com/Kohze/developmental-cpg-exon-prediction

@@ -1,0 +1,13 @@
+tissue	mode	target	change	positive_pairs	pairs	rank	observed_intervals	specimens
+hindbrain	+	E13.5	10.5	3	4	3	6	14
+hindbrain	-	E13.5	33.5	4	4	1	6	14
+hindbrain	pooled	E13.5	27.739251665143016	4	4	1	6	14
+hindbrain	equal	E13.5	22.0	4	4	1	6	14
+midbrain	+	E13.5	6.5	2	4	2	6	14
+midbrain	-	E13.5	27.5	4	4	1	6	14
+midbrain	pooled	E13.5	22.5647619047619	4	4	1	6	14
+midbrain	equal	E13.5	17.0	3	4	1	6	14
+forebrain	+	E14.5	24.5	4	4	1	6	14
+forebrain	-	E14.5	22.5	4	4	1	6	14
+forebrain	pooled	E14.5	23.85777310924371	4	4	1	6	14
+forebrain	equal	E14.5	23.5	4	4	1	6	14

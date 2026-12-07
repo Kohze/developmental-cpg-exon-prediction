@@ -1,0 +1,99 @@
+stratum	tissue	assay	strain	first	last	n_first	n_last	first_flagged	last_flagged	tested	global_FDR_05	within_contrast_FDR_05
+2	adrenal gland	total RNA-seq	B6CASTF1/J	adult 2 months	adult 8-10 months	4	4	0	0	10147	1336	1537
+2	adrenal gland	total RNA-seq	B6CASTF1/J	adult 8-10 months	adult 18-20 months	4	3	0	0	10147	943	876
+2	adrenal gland	total RNA-seq	B6CASTF1/J	postnatal 10 days	postnatal 14 days	4	4	0	2	10147	699	553
+2	adrenal gland	total RNA-seq	B6CASTF1/J	postnatal 14 days	postnatal 25 days	4	4	2	2	10147	621	418
+2	adrenal gland	total RNA-seq	B6CASTF1/J	postnatal 25 days	postnatal 36 days	4	4	2	0	10147	247	2
+2	adrenal gland	total RNA-seq	B6CASTF1/J	postnatal 36 days	adult 2 months	4	4	0	0	10147	225	19
+2	adrenal gland	total RNA-seq	B6CASTF1/J	postnatal 4 days	postnatal 10 days	4	4	0	0	10147	644	467
+4	embryonic facial prominence	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	10500	2258	2924
+4	embryonic facial prominence	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	10500	2274	2987
+4	embryonic facial prominence	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	10500	581	411
+4	embryonic facial prominence	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	10500	2202	2864
+4	embryonic facial prominence	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10500	1737	2165
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	10622	1043	1034
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	10622	867	740
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	10622	850	732
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	10622	1939	2504
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10622	1819	2289
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	10622	214	34
+5	forebrain	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	10622	2619	3716
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	adult 2 months	adult 8-10 months	4	4	0	0	8501	1422	1825
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	adult 8-10 months	adult 18-20 months	4	4	0	0	8501	1276	1559
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	postnatal 10 days	postnatal 14 days	4	4	0	0	8501	310	108
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	postnatal 14 days	postnatal 25 days	4	3	0	0	8501	359	101
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	postnatal 25 days	postnatal 36 days	3	4	0	0	8501	196	18
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	postnatal 36 days	adult 2 months	4	4	0	0	8501	222	44
+7	gastrocnemius	total RNA-seq	B6CASTF1/J	postnatal 4 days	postnatal 10 days	4	4	0	0	8501	909	941
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	9704	722	598
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	9704	744	640
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	9704	543	387
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	9704	585	434
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	9704	585	423
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	9704	195	45
+9	heart	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	9704	1417	1657
+11	heart	total RNA-seq	B6CASTF1/J	adult 2 months	adult 8-10 months	4	4	0	0	8812	1003	1066
+11	heart	total RNA-seq	B6CASTF1/J	adult 8-10 months	adult 18-20 months	4	4	0	0	8812	876	866
+11	heart	total RNA-seq	B6CASTF1/J	postnatal 10 days	postnatal 14 days	4	4	0	0	8812	308	110
+11	heart	total RNA-seq	B6CASTF1/J	postnatal 14 days	postnatal 25 days	4	4	0	0	8812	455	239
+11	heart	total RNA-seq	B6CASTF1/J	postnatal 25 days	postnatal 36 days	4	4	0	0	8812	162	5
+11	heart	total RNA-seq	B6CASTF1/J	postnatal 36 days	adult 2 months	4	4	0	0	8812	218	39
+11	heart	total RNA-seq	B6CASTF1/J	postnatal 4 days	postnatal 10 days	4	4	0	0	8812	658	508
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	11032	1351	1480
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	11032	1435	1672
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	11032	1006	949
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	11032	1231	1303
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	11032	947	874
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	11032	270	81
+13	hindbrain	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	11032	1948	2556
+15	intestine	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	9704	1114	1190
+15	intestine	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	9704	438	221
+15	intestine	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	9704	2557	3426
+16	kidney	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	9899	615	396
+16	kidney	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	9899	302	87
+16	kidney	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	9899	1871	2564
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	adult 2 months	adult 8-10 months	4	4	0	0	10575	1206	1281
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	adult 8-10 months	adult 18-20 months	4	4	0	0	10575	1580	1913
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	postnatal 10 days	postnatal 14 days	4	4	0	0	10575	564	340
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	postnatal 14 days	postnatal 25 days	4	4	0	0	10575	516	280
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	postnatal 25 days	postnatal 36 days	4	4	0	0	10575	330	46
+17	layer of hippocampus	total RNA-seq	B6CASTF1/J	postnatal 36 days	adult 2 months	4	4	0	0	10575	210	17
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	adult 2 months	adult 8-10 months	4	4	0	0	10904	1379	1590
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	adult 8-10 months	adult 18-20 months	4	4	0	0	10904	1337	1479
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	postnatal 10 days	postnatal 14 days	4	4	0	0	10904	520	318
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	postnatal 14 days	postnatal 25 days	4	4	0	0	10904	502	241
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	postnatal 25 days	postnatal 36 days	4	4	0	0	10904	223	34
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	postnatal 36 days	adult 2 months	4	4	0	0	10904	215	21
+20	left cerebral cortex	total RNA-seq	B6CASTF1/J	postnatal 4 days	postnatal 10 days	4	4	0	0	10904	1058	1029
+23	limb	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	10173	1299	1504
+23	limb	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	10173	1326	1476
+23	limb	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	10173	648	461
+23	limb	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	10173	1522	1803
+23	limb	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10173	1151	1212
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	8677	1043	1171
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	8677	687	566
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	8677	930	954
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	8677	1090	1211
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	8677	220	59
+24	liver	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	8677	1694	2154
+25	liver	polyA plus RNA-seq	C57BL/6J	embryonic 14 days	embryonic 14.5 days	2	2	0	0	7653	183	20
+25	liver	polyA plus RNA-seq	C57BL/6J	embryonic 14.5 days	embryonic 18 days	2	2	0	0	7653	529	400
+25	liver	polyA plus RNA-seq	C57BL/6J	embryonic 18 days	adult 2 months	2	2	0	0	7653	3475	4576
+27	lung	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	9867	1052	1081
+27	lung	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	9867	408	194
+27	lung	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	9867	1915	2522
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 10.5 days	embryonic 11.5 days	2	2	0	0	10848	2191	2823
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	10848	2059	2659
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	10848	880	786
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	10848	1205	1248
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10848	1284	1379
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	10848	323	109
+28	midbrain	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	10848	1825	2303
+30	neural tube	polyA plus RNA-seq	B6NCrl	embryonic 11.5 days	embryonic 12.5 days	2	2	0	0	10796	1384	1589
+30	neural tube	polyA plus RNA-seq	B6NCrl	embryonic 12.5 days	embryonic 13.5 days	2	2	0	0	10796	689	505
+30	neural tube	polyA plus RNA-seq	B6NCrl	embryonic 13.5 days	embryonic 14.5 days	2	2	0	0	10796	912	815
+30	neural tube	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10796	884	762
+30	neural tube	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	postnatal 0 days	2	2	0	0	10796	1095	1099
+33	stomach	polyA plus RNA-seq	B6NCrl	embryonic 14.5 days	embryonic 15.5 days	2	2	0	0	10127	1262	1423
+33	stomach	polyA plus RNA-seq	B6NCrl	embryonic 15.5 days	embryonic 16.5 days	2	2	0	0	10127	591	413
+33	stomach	polyA plus RNA-seq	B6NCrl	embryonic 16.5 days	postnatal 0 days	2	2	0	0	10127	2260	3103

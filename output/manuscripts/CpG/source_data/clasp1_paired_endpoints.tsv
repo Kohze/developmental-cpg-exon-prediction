@@ -1,0 +1,13 @@
+tissue	measure	change_27	change_24	difference
+forebrain	pct_local	-19.255032	-0.886627	-18.368405
+forebrain	pct_control	2.581493	0.642765	1.938728
+forebrain	adjusted	-21.836524	-1.529392	-20.307133
+forebrain	psi	59.9115	50.245444	9.6660565
+hindbrain	pct_local	-10.153035	0.8032875	-10.956322
+hindbrain	pct_control	-0.544823	1.7019655	-2.2467885
+hindbrain	adjusted	-9.6082115	-0.898678	-8.7095335
+hindbrain	psi	37.796425	28.764368	9.0320575
+midbrain	pct_local	-13.478023	0.6797865	-14.15781
+midbrain	pct_control	4.795967	-2.004478	6.800445
+midbrain	adjusted	-18.273991	2.6842645	-20.958255
+midbrain	psi	41.681855	29.43435	12.247506

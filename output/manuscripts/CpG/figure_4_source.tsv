@@ -1,0 +1,11 @@
+endpoint	group	length	percentage_points
+Control-adjusted change (points)	forebrain	27	-21.836524
+Control-adjusted change (points)	hindbrain	27	-9.6082115
+Control-adjusted change (points)	midbrain	27	-18.273991
+Neuron minus progenitor (points)	E14.5	27	3.3614408
+Neuron minus progenitor (points)	E15.5	27	-11.43036
+Control-adjusted change (points)	forebrain	24	-1.529392
+Control-adjusted change (points)	hindbrain	24	-0.898678
+Control-adjusted change (points)	midbrain	24	2.6842645
+Neuron minus progenitor (points)	E14.5	24	2.2625547
+Neuron minus progenitor (points)	E15.5	24	2.05048
