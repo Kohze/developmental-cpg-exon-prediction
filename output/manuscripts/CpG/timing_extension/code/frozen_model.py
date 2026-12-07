@@ -35,13 +35,49 @@ for column in ('gene','step'):
         v=errors(rows.loc[rows[column]!=identifier]);omitted.append([column,identifier,(v.iloc[:,1]-v.iloc[:,0]).mean()])
 pd.DataFrame(omitted,columns=['omitted_type','omitted_id','difference']).to_csv(src/'omission_errors.tsv',sep='\t',index=False)
 assert np.allclose(results.loc[0,['RNA','RNA_plus_CpG']].astype(float),[7.26027688647,7.32228196340])
-fig,(a,b)=plt.subplots(1,2,figsize=(9,3.8),gridspec_kw={'width_ratios':[1.25,1]})
-rr=results.iloc[3:];a.barh(range(6),rr.RNA,color='#285870');a.set_yticks(range(6),rr.stratum.str.replace(' / ','–'));a.invert_yaxis();a.set_xlabel('RNA-only mean absolute error (pp)')
-for i,v in enumerate(rr.RNA):a.text(v+.08,i,f'{v:.2f}',va='center',fontsize=8)
-a.set_xlim(0,rr.RNA.max()*1.16)
-v=results.iloc[:3];b.axvline(0,color='.55',ls='--',lw=1)
-for i,r in enumerate(v.itertuples()):b.plot([r.lower,r.upper],[i,i],color='#285870',lw=2);b.scatter(r.difference,i,color='#ac5934',zorder=3)
-b.set_yticks(range(3),['All','Brain regions','Brain and liver']);b.invert_yaxis();b.set_xlabel('Change in external error (pp)')
-for ax in (a,b):ax.spines[['top','right']].set_visible(False)
-fig.tight_layout();fig.savefig(root/'frozen_errors.pdf');fig.savefig(root/'frozen_errors.svg')
-
+# Show estimates from the same population on each row.
+grid_summary=pd.read_table(src/'coefficient_grid_summary.tsv')
+stratum_order=['all','brain regions only','brain versus liver',
+      'forebrain / hindbrain','forebrain / midbrain','hindbrain / midbrain',
+      'forebrain / liver','hindbrain / liver','liver / midbrain']
+summaries=results.set_index('stratum').loc[stratum_order]
+ys=[0,1.3,2.3,4,5,6,7,8,9]
+with plt.style.context('default'), plt.rc_context({'font.family':'Arial','font.size':7,'axes.labelsize':7,
+                     'xtick.labelsize':6.5,'ytick.labelsize':6.5,'pdf.fonttype':42,
+                     'svg.fonttype':'none','axes.spines.top':False,'axes.spines.right':False}):
+    fig=plt.figure(figsize=(183/25.4,118/25.4),layout='constrained')
+    grid=fig.add_gridspec(2,2,width_ratios=[1.05,1],height_ratios=[2.5,1.15],hspace=.15)
+    table=fig.add_subplot(grid[0,0])
+    effects=fig.add_subplot(grid[0,1],sharey=table)
+    table.set_ylim(9.7,-1.25)
+    table.axis('off')
+    for x,label,alignment in [(0,'Comparison','left'),(.67,'Genes','center'),(.90,'RNA-only MAE','center')]:
+        table.text(x,-1,label,transform=table.get_yaxis_transform(),ha=alignment,va='center',weight='bold')
+    table.set_title('a   External RNA prediction by tissue',loc='left',size=7,weight='bold')
+    effects.set_title('Change after adding local CpG',loc='left',size=7,weight='bold')
+    effects.axvline(0,color='#899598',lw=.65,ls='--')
+    for y,(name,r) in zip(ys,summaries.iterrows()):
+        label={'all':'All comparisons','brain regions only':'Brain regions only','brain versus liver':'Brain versus liver'}.get(name,name.replace(' / ',' – ').capitalize())
+        weight='bold' if name=='all' else 'normal'
+        for x,value,alignment in [(0,label,'left'),(.67,str(int(r.genes)),'center'),(.90,f'{r.RNA:.2f}','center')]:
+            table.text(x,y,value,transform=table.get_yaxis_transform(),ha=alignment,va='center',weight=weight)
+        effects.plot([r.lower,r.upper],[y,y],color='#285871',lw=1)
+        effects.plot(r.difference,y,'D' if name=='all' else 'o',color='#285871',ms=3.5)
+    effects.set(yticks=[],xlabel='Change in mean absolute error (pp)',xlim=(-.25,.25))
+    effects.spines['left'].set_visible(False)
+    sensitivity=fig.add_subplot(grid[1,1])
+    row_labels=fig.add_subplot(grid[1,0],sharey=sensitivity)
+    row_labels.axis('off')
+    row_labels.set_title('b   Coefficient-grid sensitivity, 97 genes',loc='left',size=7,weight='bold')
+    sensitivity.axvline(0,color='#899598',lw=.65,ls='--')
+    for y,(group,step) in enumerate([('local',.05),('local',.01),('distant',.05),('distant',.01)]):
+        row=grid_summary.loc[(grid_summary.model=='prior + '+group)&(grid_summary.grid_step==step)].iloc[0]
+        color='#285871' if group=='local' else '#a45b23'
+        row_labels.text(0,y,f'{group.title()} CpG, grid {step:.2f}',transform=row_labels.get_yaxis_transform(),va='center')
+        sensitivity.plot([row.low_pp,row.high_pp],[y,y],color=color,lw=1)
+        sensitivity.plot(row.difference_pp,y,'o' if group=='local' else 's',color=color,ms=3.5)
+    sensitivity.set(ylim=(3.55,-.55),yticks=[],xlim=(-.025,.165),xticks=[0,.05,.10,.15],xlabel='Change in mean absolute error (pp)')
+    sensitivity.spines['left'].set_visible(False)
+    for ext in ['pdf','svg']:
+        fig.savefig(root/('frozen_errors.'+ext))
+    plt.close(fig)

@@ -74,11 +74,14 @@ def run(key):
             source=folder.parent/'source_data';sys.path.insert(0,str(source))
             import render_article_figure as legacy
             for i in range(1,7):legacy.render(i)
-            runpy.run_path(str(folder/'code/frozen_model.py'),run_name='__main__')
         else:
             import figures
             method={'heart':'cardiac','brain':'conserved'}.get(key,key)
             getattr(figures,method)()
+    if key=='timing':
+        # This figure defines its own 183-mm aligned table and interval layout.
+        runpy.run_path(str(folder/'code/frozen_model.py'),run_name='__main__')
+        done.add('frozen_errors')
     print(key,len(done),'original main figures rebuilt')
 if __name__=='__main__':
     for key in sys.argv[1:] or NAMES:run(key)

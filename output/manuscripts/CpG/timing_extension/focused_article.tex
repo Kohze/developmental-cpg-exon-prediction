@@ -40,7 +40,7 @@ For each cassette and pair of tissues, the target was the difference between the
 \Needspace{7\baselineskip}
 \pdfbookmark[1]{Error relative to a preceding RNA measurement}{section3}
 \Needspace{4\baselineskip}\section*{Error relative to a preceding RNA measurement}
-The same frozen, leave-gene-out coefficients were scored against the independent RNA outcome for each comparison. Lower error indicates a closer prediction (\hyperref[fig:frozen_errors]{Figure 1}). Adding the CpG term improved mean error for 43 of 97 genes, left two unchanged and increased error for 52. The median gene-level difference was +0.014 percentage points. At a descriptive half-point threshold, four genes improved and four worsened. At one percentage point, none improved and one worsened. Removing any one gene retained the sign of the aggregate change. Removing any one of the six evaluable forecast intervals from scoring gave differences of +0.052 to +0.070 points. Both omission analyses keep the learned coefficients fixed. Their ranges describe influence on the reported mean.
+The same frozen, leave-gene-out coefficients were scored against the independent RNA outcome for each comparison. Figure 1a aligns the RNA-only baseline and the paired effect of adding CpG for each comparison. Lower error indicates a closer prediction (\hyperref[fig:frozen_errors]{Figure 1}). Adding the CpG term improved mean error for 43 of 97 genes, left two unchanged and increased error for 52. The median gene-level difference was +0.014 percentage points. At a descriptive half-point threshold, four genes improved and four worsened. At one percentage point, none improved and one worsened. Removing any one gene retained the sign of the aggregate change. Removing any one of the six evaluable forecast intervals from scoring gave differences of +0.052 to +0.070 points. Both omission analyses keep the learned coefficients fixed. Their ranges describe influence on the reported mean.
 
 \begingroup\footnotesize\setlength{\tabcolsep}{2pt}
 \begin{longtable}{>{\RaggedRight\arraybackslash}p{\dimexpr 0.23436\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.08959\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.19169\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.20898\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.27538\linewidth-4pt\relax}}
@@ -63,7 +63,7 @@ Baseline error varied twofold across individual tissue comparisons. Scoring all 
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{frozen_errors.pdf}
-\caption{External prediction error. Left, RNA-only mean absolute error for each tissue pair. Right, changes after adding the local CpG term, with 95\% paired gene-bootstrap intervals. Positive values indicate higher error. Tissue-specific strata can share genes.}\label{fig:frozen_errors}
+\caption{External RNA prediction error. a, each row shows the number of genes, RNA-only mean absolute error (MAE, percentage points) and the paired change after adding local CpG on the primary 0.05 coefficient grid. Groups overlap. b, local and distant CpG effects across the same 97 genes at two grid increments, relative to each grid’s RNA-only baseline. Lines show pointwise 95\% paired gene-bootstrap intervals. Positive values indicate higher error.}\label{fig:frozen_errors}
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
