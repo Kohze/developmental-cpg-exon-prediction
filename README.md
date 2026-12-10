@@ -6,7 +6,7 @@ Robin Gounder¹, Samuel Schmidt¹˒²
 Correspondence: [robin@vaionex.com](mailto:robin@vaionex.com)  
 10 December 2026
 
-[Read the paper](output/manuscripts/CpG/timing_extension/focused_article.pdf) · [Editable manuscript](output/manuscripts/CpG/timing_extension/manuscript.md) · [LaTeX source](output/manuscripts/CpG/timing_extension/focused_article.tex)
+[Read the paper](output/manuscripts/CpG_exon_prediction.pdf) · [Editable manuscript](output/manuscripts/CpG/timing_extension/manuscript.md) · [LaTeX source](output/manuscripts/CpG_exon_prediction.tex)
 
 The test covers 654 developmental tissue contrasts in 97 genes. Reusing the middle specimen in adjacent training changes gave a negative median RNA weight. Using the other specimen gave a positive weight and reduced error in the opposite RNA series by 0.875 points with ENCODE training and 0.741 points in reverse. Adding local CpG to the separate-specimen predictor changed error by +0.054 and 0.000 points. Across disjoint training and scoring ages, the specimen-assignment effect persisted and equal tissue changes gave lower observed error than the separate-specimen RNA predictor.
 
@@ -20,7 +20,7 @@ In the independent lens study, frozen local-CpG predictions gave 10.859 percenta
 
 ## Figures and data
 
-[Expanded research edition](output/manuscripts/CpG/timing_extension/article.pdf) · [Supplementary figures](output/manuscripts/CpG/supplementary_figures.pdf) · [Supplementary data index](output/manuscripts/CpG/supplementary_data.html) · [Source tables](output/manuscripts/CpG/timing_extension/source_data/) · [Methods and reproduction guide](output/manuscripts/CpG/timing_extension/README.md)
+[Expanded research edition](output/manuscripts/CpG_exon_prediction_full.pdf) · [Supplementary figures](output/manuscripts/CpG/supplementary_figures.pdf) · [Supplementary data index](output/manuscripts/CpG/supplementary_data.html) · [Source tables](output/manuscripts/CpG/timing_extension/source_data/) · [Methods and reproduction guide](output/manuscripts/CpG/timing_extension/README.md)
 
 The calendar-locked panel of 105 genes and the independent lens analysis can be checked with the [33-table offline reproduction](output/manuscripts/CpG/timing_extension/source_data/calendar_locked/README.md). The [exon crosswalk and liver protocol](output/manuscripts/CpG/timing_extension/README.md#exon-sequence-context-and-a-matched-age-liver-comparison) includes the scored and unmatched events.
 
