@@ -126,7 +126,8 @@ def cases():
     rr=read('external_all_stage_counts.tsv.gz')
     rr['value']=50*(rr.left_inc/rr.left_total+rr.right_inc/rr.right_total)
     rr=rr[(rr.left_total>=20)&(rr.right_total>=20)]
-    early=pd.read_table(R.parent/'all_switches_dec01/daily_frozen_cpg_specimens.tsv.gz')
+    early_dir = R if R.name == 'source_data' else R.parent/'all_switches_dec01'
+    early=pd.read_table(early_dir/'daily_frozen_cpg_specimens.tsv.gz')
     early['stage']='E'+early.age.astype(str)
     later=read('later_methylation.tsv.gz')
     later['stage']=later.stage.replace({'postnatal 0 days':'P0'})
@@ -144,11 +145,20 @@ def cases():
                 event=sub.event.dropna().iloc[0]
                 points=rr[(rr.event==event)&(rr.tissue==tissue)] if i==0 else dna[(dna.fid==fid)&(dna.tissue==tissue)]
                 for n,stage in enumerate(ST):
-                    if pd.isna(y.iloc[n]):continue
-                    pair=points[points.stage==stage].sort_values('sample_acc' if i==0 else 'biosample')
-                    assert len(pair)==2 and np.isclose(pair.value.mean(),y.iloc[n],atol=.001)
-                    ax.scatter([n-.07,n+.07],pair.value,facecolors='none',edgecolors=cl,s=10,linewidths=.5,alpha=.72)
-                    for z in pair.itertuples():source.append(dict(fid=fid,gene=sub.gene.dropna().iloc[0],assay='RNA' if i==0 else 'WGBS',tissue=tissue,stage=stage,specimen=z.sample_acc if i==0 else z.biosample,value=z.value))
+                    id_col = 'sample_acc' if i == 0 else 'biosample'
+                    specimens = points.loc[points.stage.eq(stage) & points.value.notna()].sort_values(id_col)
+                    assert specimens[id_col].is_unique
+                    paired_stage = pd.notna(y.iloc[n])
+                    if paired_stage:
+                        assert len(specimens)==2 and np.isclose(specimens.value.mean(),y.iloc[n],atol=.001)
+                    if specimens.empty:
+                        continue
+                    offsets = np.linspace(-.07,.07,len(specimens)) if len(specimens)>1 else np.array([0.])
+                    ax.scatter(n+offsets,specimens.value,facecolors='none',edgecolors=cl,s=10,linewidths=.5,alpha=.72)
+                    for specimen, value in specimens[[id_col,'value']].itertuples(index=False,name=None):
+                        source.append(dict(fid=fid,gene=sub.gene.dropna().iloc[0],assay='RNA' if i==0 else 'WGBS',
+                                           tissue=tissue,stage=stage,specimen=specimen,value=value,
+                                           included_in_paired_stage_mean=paired_stage))
             ax.axvspan(2,3,color='#e8e8e8',zorder=-1)
             ax.axvline(6.5,color='.5',lw=.8,ls=':')
             ax.set(ylim=(-2,102),xticks=range(8),xticklabels=ST,ylabel=label)
