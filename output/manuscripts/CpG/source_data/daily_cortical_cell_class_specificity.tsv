@@ -1,0 +1,3 @@
+group	features	genes	local	distant	difference	lower	upper
+all	55	38	0.0723684	0.0723684	0	-0.0986842	0.0986842
+neural_discovery	52	36	0.0763889	0.0763889	0	-0.104167	0.111111

@@ -65,7 +65,7 @@ ref268d8831557d	An RNA-Sequencing Transcriptome and Splicing Database of Glia, N
 refb423ed8222fe	Spliceosomal component PRP-40 is a central regulator of microexon splicing	https://doi.org/10.1016/j.celrep.2021.109464	2021.0	Cell Reports
 refe115ff856525	Conserved role for spliceosomal component PRPF40A in microexon splicing	https://doi.org/10.1261/rna.080142.124	2024.0	RNA
 refd0277d51c1f3	Temporal regulation of axonal repulsion by alternative splicing of a conserved microexon in mammalian Robo1 and Robo2	https://doi.org/10.7554/elife.46042	2019.0	eLife
-refe29ce814e3db	Fast and accurate differential transcript usage by testing equivalence class counts	https://doi.org/10.12688/f1000research.18276.2	2019.0	F1000Research
+refe29ce814e3db	Using equivalence class counts for fast and accurate testing of differential transcript usage	https://doi.org/10.12688/f1000research.18276.2	2019.0	F1000Research
 refb94f6624ed51	satuRn: Scalable analysis of differential transcript usage for bulk and single-cell RNA-sequencing applications	https://doi.org/10.12688/f1000research.51749.2	2021.0	F1000Research
 refac58b68b4fee	Detecting differential transcript usage across multiple conditions for RNA-seq data based on the smoothed LDA model	https://doi.org/10.1007/s11704-020-9348-x	2020.0	Frontiers of Computer Science
 refcb02550c76dd	Differential analysis of RNA-seq incorporating quantification uncertainty	https://doi.org/10.1038/nmeth.4324	2017.0	Nature Methods

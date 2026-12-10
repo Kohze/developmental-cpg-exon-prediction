@@ -1,0 +1,17 @@
+study	experiment	edge	controls	knockouts	min_depth	delta	gap
+GSE65818	Srrm4 cortex	left	2	2	517	-3.30336	2.5409
+GSE65818	Srrm4 cortex	right	2	2	326	-5.21106	2.88173
+GSE65818	Srrm4 hippocampus	left	2	2	419	-3.39604	1.39519
+GSE65818	Srrm4 hippocampus	right	2	2	269	-5.34173	1.10947
+SRP032163	Emx Ptbp2	left	1	1	1423	1.60322	1.60322
+SRP032163	Emx Ptbp2	right	1	1	602	4.76564	4.76564
+SRP032163	Nes Ptbp2	left	1	1	484	4.08779	4.08779
+SRP032163	Nes Ptbp2	right	1	1	305	6.30226	6.30226
+SRP059295	Nova1 cortex	left	3	3	33	4.30131	2.01958
+SRP059295	Nova1 cortex	right	3	3	22	5.36049	-0.701754
+SRP059295	Nova1 mid-hindbrain	left	3	3	14	1.34609	-5.88235
+SRP059295	Nova1 mid-hindbrain	right	3	3	6	3.2567	-6.89655
+SRP059295	Nova2 cortex	left	3	3	32	-8.46493	1.43495
+SRP059295	Nova2 cortex	right	3	3	23	-9.17637	5.37694
+SRP142522	Mbnl1/2 cortex	left	3	3	23	-6.97087	-10.7843
+SRP142522	Mbnl1/2 cortex	right	3	3	25	5.44704	-16.0526

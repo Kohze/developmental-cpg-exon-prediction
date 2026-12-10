@@ -1,0 +1,91 @@
+timing	training	panel	contrasts	genes	clusters	rule	mae
+current	disjoint	stable	9	9	9	equal	6.586725226136064
+current	disjoint	stable	9	9	9	unscaled	6.516096129949227
+current	disjoint	stable	9	9	9	rna	6.757204903730863
+current	disjoint	stable	9	9	9	local	5.514285456379792
+current	disjoint	stable	9	9	9	distant	7.966246797410382
+current	disjoint	stable, discovery tissue excluded	4	4	4	equal	5.635641280527856
+current	disjoint	stable, discovery tissue excluded	4	4	4	unscaled	6.598794410583839
+current	disjoint	stable, discovery tissue excluded	4	4	4	rna	5.98854499525237
+current	disjoint	stable, discovery tissue excluded	4	4	4	local	4.580715329017222
+current	disjoint	stable, discovery tissue excluded	4	4	4	distant	7.3440870855735145
+current	disjoint	dissection changed	28	19	15	equal	5.060078361044294
+current	disjoint	dissection changed	28	19	15	unscaled	8.704596900381368
+current	disjoint	dissection changed	28	19	15	rna	5.144713132614362
+current	disjoint	dissection changed	28	19	15	local	4.923217394379918
+current	disjoint	dissection changed	28	19	15	distant	5.811208820130609
+current	disjoint	stable at 15.5	9	9	9	equal	6.586725226136064
+current	disjoint	stable at 15.5	9	9	9	unscaled	6.516096129949227
+current	disjoint	stable at 15.5	9	9	9	rna	6.757204903730863
+current	disjoint	stable at 15.5	9	9	9	local	5.514285456379792
+current	disjoint	stable at 15.5	9	9	9	distant	7.966246797410382
+current	past	stable	48	19	15	equal	6.495062965915113
+current	past	stable	48	19	15	unscaled	4.608761298362592
+current	past	stable	48	19	15	rna	6.36334477018164
+current	past	stable	48	19	15	local	6.214394659360139
+current	past	stable	48	19	15	distant	6.755132217328736
+current	past	stable, discovery tissue excluded	25	15	13	equal	6.110458025335546
+current	past	stable, discovery tissue excluded	25	15	13	unscaled	4.2777720964634405
+current	past	stable, discovery tissue excluded	25	15	13	rna	6.055523543714357
+current	past	stable, discovery tissue excluded	25	15	13	local	5.9528666476756165
+current	past	stable, discovery tissue excluded	25	15	13	distant	6.166366984103913
+current	past	dissection changed	28	19	15	equal	5.060078361044294
+current	past	dissection changed	28	19	15	unscaled	8.704596900381368
+current	past	dissection changed	28	19	15	rna	5.058851022466855
+current	past	dissection changed	28	19	15	local	5.0430006291014005
+current	past	dissection changed	28	19	15	distant	5.159987372967059
+current	past	stable at 14.5	39	19	15	equal	6.712669275390916
+current	past	stable at 14.5	39	19	15	unscaled	4.523201279777007
+current	past	stable at 14.5	39	19	15	rna	6.54449221026145
+current	past	stable at 14.5	39	19	15	local	6.420385312028021
+current	past	stable at 14.5	39	19	15	distant	6.9108010878249475
+current	past	stable at 15.5	9	9	9	equal	6.586725226136064
+current	past	stable at 15.5	9	9	9	unscaled	6.516096129949227
+current	past	stable at 15.5	9	9	9	rna	6.896254378310336
+current	past	stable at 15.5	9	9	9	local	6.647920588712804
+current	past	stable at 15.5	9	9	9	distant	7.189848275980479
+lag	disjoint	stable	9	9	9	equal	6.586725226136064
+lag	disjoint	stable	9	9	9	unscaled	6.516096129949227
+lag	disjoint	stable	9	9	9	rna	6.757204903730863
+lag	disjoint	stable	9	9	9	local	6.21536589674235
+lag	disjoint	stable	9	9	9	distant	6.734956766936952
+lag	disjoint	stable, discovery tissue excluded	4	4	4	equal	5.635641280527856
+lag	disjoint	stable, discovery tissue excluded	4	4	4	unscaled	6.598794410583839
+lag	disjoint	stable, discovery tissue excluded	4	4	4	rna	5.98854499525237
+lag	disjoint	stable, discovery tissue excluded	4	4	4	local	5.090632171857743
+lag	disjoint	stable, discovery tissue excluded	4	4	4	distant	6.4841414654150284
+lag	disjoint	dissection changed	28	19	15	equal	5.060078361044294
+lag	disjoint	dissection changed	28	19	15	unscaled	8.704596900381368
+lag	disjoint	dissection changed	28	19	15	rna	5.144713132614362
+lag	disjoint	dissection changed	28	19	15	local	6.471006173677011
+lag	disjoint	dissection changed	28	19	15	distant	6.7237837259352595
+lag	disjoint	stable at 15.5	9	9	9	equal	6.586725226136064
+lag	disjoint	stable at 15.5	9	9	9	unscaled	6.516096129949227
+lag	disjoint	stable at 15.5	9	9	9	rna	6.757204903730863
+lag	disjoint	stable at 15.5	9	9	9	local	6.21536589674235
+lag	disjoint	stable at 15.5	9	9	9	distant	6.734956766936952
+lag	past	stable	48	19	15	equal	6.495062965915113
+lag	past	stable	48	19	15	unscaled	4.608761298362592
+lag	past	stable	48	19	15	rna	6.36334477018164
+lag	past	stable	48	19	15	local	5.786850297813727
+lag	past	stable	48	19	15	distant	7.731388676768576
+lag	past	stable, discovery tissue excluded	25	15	13	equal	6.110458025335546
+lag	past	stable, discovery tissue excluded	25	15	13	unscaled	4.2777720964634405
+lag	past	stable, discovery tissue excluded	25	15	13	rna	6.055523543714357
+lag	past	stable, discovery tissue excluded	25	15	13	local	5.49614954004615
+lag	past	stable, discovery tissue excluded	25	15	13	distant	6.67080914148416
+lag	past	dissection changed	28	19	15	equal	5.060078361044294
+lag	past	dissection changed	28	19	15	unscaled	8.704596900381368
+lag	past	dissection changed	28	19	15	rna	5.058851022466855
+lag	past	dissection changed	28	19	15	local	5.2914618556099295
+lag	past	dissection changed	28	19	15	distant	5.217795053295468
+lag	past	stable at 14.5	39	19	15	equal	6.712669275390916
+lag	past	stable at 14.5	39	19	15	unscaled	4.523201279777007
+lag	past	stable at 14.5	39	19	15	rna	6.54449221026145
+lag	past	stable at 14.5	39	19	15	local	5.957488885210961
+lag	past	stable at 14.5	39	19	15	distant	7.869086837004932
+lag	past	stable at 15.5	9	9	9	equal	6.586725226136064
+lag	past	stable at 15.5	9	9	9	unscaled	6.516096129949227
+lag	past	stable at 15.5	9	9	9	rna	6.896254378310336
+lag	past	stable at 15.5	9	9	9	local	6.671853899126997
+lag	past	stable at 15.5	9	9	9	distant	7.157208667517902

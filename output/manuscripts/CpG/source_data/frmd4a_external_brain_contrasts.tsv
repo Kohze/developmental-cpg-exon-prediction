@@ -1,0 +1,7 @@
+cohort	tissue	edge	n_a	n_b	delta	gap	min_depth
+SRP110806	forebrain	left	2	2	10.065	5.58409	57
+SRP110806	forebrain	right	2	2	31.7961	24.2009	25
+SRP110806	hindbrain	left	2	2	10.5232	8.80879	125
+SRP110806	hindbrain	right	2	2	25.0953	20.8333	54
+SRP110806	midbrain	left	2	2	4.7037	0.895302	159
+SRP110806	midbrain	right	2	2	19.6696	13.2955	61

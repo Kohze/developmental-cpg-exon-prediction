@@ -1,0 +1,37 @@
+region	tissue	mark	change	gap	min_coverage	noncompliant
+exon	forebrain	H3K27ac	0.0777919	-0.486618	1	
+exon	forebrain	H3K27me3	-0.0604901	-0.23339	1	
+exon	forebrain	H3K36me3	-0.507606	0.162951	1	poor library complexity|severe bottlenecking
+exon	forebrain	H3K4me1	0.722538	-0.00684771	1	
+exon	forebrain	H3K4me3	0.804741	-0.0561245	1	
+exon	forebrain	H3K9me3	-0.103955	-0.1509	1	
+exon	hindbrain	H3K27ac	0.194787	-0.767248	1	
+exon	hindbrain	H3K27me3	0.611276	0.339071	1	
+exon	hindbrain	H3K36me3	0.531678	-0.0946702	1	
+exon	hindbrain	H3K4me1	0.626555	0.232968	1	
+exon	hindbrain	H3K4me3	-0.453817	0.396417	1	
+exon	hindbrain	H3K9me3	0.819728	0.283007	1	
+exon	midbrain	H3K27ac	-0.446779	-0.0756101	1	
+exon	midbrain	H3K27me3	0.417339	0.193146	1	
+exon	midbrain	H3K36me3	0.364266	0.22881	1	
+exon	midbrain	H3K4me1	-0.572327	-0.238105	1	
+exon	midbrain	H3K4me3	0.371621	-0.399423	1	
+exon	midbrain	H3K9me3	0.625056	0.0450108	1	
+intragenic_CpG	forebrain	H3K27ac	0.464442	-0.0768417	1	
+intragenic_CpG	forebrain	H3K27me3	0.589045	-0.376493	1	
+intragenic_CpG	forebrain	H3K36me3	-0.0296702	-0.0996234	1	poor library complexity|severe bottlenecking
+intragenic_CpG	forebrain	H3K4me1	0.0611779	-0.536764	1	
+intragenic_CpG	forebrain	H3K4me3	0.833592	0.5388	1	
+intragenic_CpG	forebrain	H3K9me3	0.301026	-0.236163	1	
+intragenic_CpG	hindbrain	H3K27ac	0.211895	-0.884891	1	
+intragenic_CpG	hindbrain	H3K27me3	-0.0747225	-0.584755	1	
+intragenic_CpG	hindbrain	H3K36me3	-0.477376	0.0681022	1	
+intragenic_CpG	hindbrain	H3K4me1	0.436453	0.100442	1	
+intragenic_CpG	hindbrain	H3K4me3	1.25227	0.960606	1	
+intragenic_CpG	hindbrain	H3K9me3	1.5645	0.919492	1	
+intragenic_CpG	midbrain	H3K27ac	0.130443	-0.995407	1	
+intragenic_CpG	midbrain	H3K27me3	-0.181728	-0.183853	1	
+intragenic_CpG	midbrain	H3K36me3	0.281745	-0.118096	1	
+intragenic_CpG	midbrain	H3K4me1	0.837305	0.571101	1	
+intragenic_CpG	midbrain	H3K4me3	0.338908	-0.617353	1	
+intragenic_CpG	midbrain	H3K9me3	0.68528	-0.363495	1	

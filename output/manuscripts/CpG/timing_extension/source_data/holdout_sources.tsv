@@ -1,0 +1,9 @@
+study	file	url	bytes	sha256
+SRP200024	ID	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/24/SRP200024/sra.junctions.SRP200024.ALL.ID.gz	86	33a476eb3ff8372e164f29c26ec20870fc554560e974919dbee643e49547171a
+SRP200024	RR	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/24/SRP200024/sra.junctions.SRP200024.ALL.RR.gz	7651361	ca916e24bf1b1febc8368fa05431e80e07f62534c3a04180c167ef7175a42a59
+SRP200024	MM	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/24/SRP200024/sra.junctions.SRP200024.ALL.MM.gz	10476734	65640227b361af56de4621148d9dd29e83dcece2044e8ad38945fbef92fc236c
+SRP200024	MD	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/metadata/24/SRP200024/sra.sra.SRP200024.MD.gz	2975	46b4d019f3181938117243f83f7a55995c122d77b8dddcbc13b95c15496f5777
+SRP043589	ID	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/89/SRP043589/sra.junctions.SRP043589.ALL.ID.gz	133	46a2d15e07b12d2330dfc6d23cc81f49817412ab73442ed908183228fd8b39c4
+SRP043589	RR	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/89/SRP043589/sra.junctions.SRP043589.ALL.RR.gz	10550487	e3ae4a10e6d7abe0018e453b49013532d670a3981df319fc08fafed5e4e76151
+SRP043589	MM	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/89/SRP043589/sra.junctions.SRP043589.ALL.MM.gz	27045684	4308245ae3b6fd2589ebd2b36a408bf21e6205b2debbaded85d3ab35bf81b226
+SRP043589	MD	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/metadata/89/SRP043589/sra.sra.SRP043589.MD.gz	4504	9c19ee50cac59da74ccb6d41ba7eccbaab9ec94c1c66876df6719ec1febc93cd

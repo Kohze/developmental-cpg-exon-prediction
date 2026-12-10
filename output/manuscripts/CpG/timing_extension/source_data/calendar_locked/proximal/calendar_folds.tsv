@@ -1,0 +1,9 @@
+timing	score_age	training	training_rows	training_genes	scored_rows	training_target_starts
+lag	14.5	past	232	27	39	12.5,13.5
+lag	14.5	disjoint	0	0	0	
+lag	15.5	past	354	28	37	12.5,13.5,14.5
+lag	15.5	disjoint	116	27	37	12.5
+current	14.5	past	232	27	39	12.5,13.5
+current	14.5	disjoint	0	0	0	
+current	15.5	past	354	28	37	12.5,13.5,14.5
+current	15.5	disjoint	116	27	37	12.5

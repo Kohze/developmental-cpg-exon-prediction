@@ -1,0 +1,5 @@
+kind	url	bytes	sha256
+ID	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/06/SRP110806/sra.junctions.SRP110806.ALL.ID.gz	195	caa0f93d8f8e06c9423ec2975f6b0a772e0b809d30fd41b55bf7ef25378d6606
+MD	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/metadata/06/SRP110806/sra.sra.SRP110806.MD.gz	6529	1fd4a7419be697cc13cc71034394ef5b5f37d5cc56b6be668d3f2838173aaf75
+RR	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/06/SRP110806/sra.junctions.SRP110806.ALL.RR.gz	19466304	50c1472a40bc734c7776031f7f8255b31411c5ea7aed0247ce0ce10913dedb2a
+MM	https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/06/SRP110806/sra.junctions.SRP110806.ALL.MM.gz	59472153	6f2e60000279474330400e6b9d51d6866d77439b5467a177a9281886c0045bde

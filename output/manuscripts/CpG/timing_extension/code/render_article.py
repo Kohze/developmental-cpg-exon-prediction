@@ -37,8 +37,12 @@ def escape(s):
 def inline(node):
     if isinstance(node,NavigableString):return escape(str(node))
     t=''.join(inline(v) for v in node.children)
+    if node.name=='span' and re.fullmatch(r'ref-\d+',node.get('id','')):
+        return r'\hypertarget{'+node['id']+'}{}'+t
     if node.name=='a':
         target=node.get('href','')
+        if re.fullmatch(r'#ref-\d+',target):
+            return r'\hyperlink{'+target[1:]+'}{'+t+'}'
         if re.fullmatch(r'[a-z0-9_]+\.pdf',target) and re.fullmatch(r'Figure \d+',t):
             return r'\hyperref[fig:'+target[:-4]+']{'+t+'}'
         url=node.get('href','').replace('%',r'\%').replace('#',r'\#')
@@ -111,7 +115,10 @@ def render(folder,source,stem,figures,header=HEADER):
         elif el.name=='table':out.append(table(el))
         elif el.name in ('ul','ol'):
             env='itemize' if el.name=='ul' else 'enumerate'
+            bibliography=section=='References' and el.name=='ol'
+            if bibliography:out.append(r'\begingroup\small\interlinepenalty=10000')
             out.extend([r'\begin{'+env+'}',*['\\item '+inline(li) for li in el.find_all('li',recursive=False)],r'\end{'+env+'}'])
+            if bibliography:out.append(r'\endgroup')
         else:out.append(inline(el)+'\n')
     emit();assert consumed=={r.file for r in figures},consumed
     out.append(r'\end{document}')

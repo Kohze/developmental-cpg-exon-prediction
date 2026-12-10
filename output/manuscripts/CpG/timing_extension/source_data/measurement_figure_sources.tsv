@@ -3,3 +3,22 @@ measurement_figure	a	One fit per held-out gene and model	trajectory_prior_rna_we
 measurement_figure	b	One point per held-out gene	timing_attribution_by_gene.tsv	183 mm	PDF and SVG
 measurement_figure	c	Ranked errors across 97 genes	timing_attribution_by_gene.tsv;gene_errors.tsv	183 mm	PDF and SVG
 measurement_figure	d	10,000 paired gene resamples	timing_attribution.tsv;trajectory_prior_rna_rows.tsv.gz	183 mm	PDF and SVG
+prediction_design	a	Conceptual assay timeline	frozen_model_errors.tsv	180.8 mm	PDF and SVG
+prediction_design	b	One point per held-out gene	gene_errors.tsv	180.8 mm	PDF and SVG
+prediction_design	c	Gene-balanced paired mean and bootstrap interval	frozen_model_errors.tsv	180.8 mm	PDF and SVG
+rna_benchmark	a	Schematic intervals	trajectory_prior_rna_rows.tsv.gz	181.8 mm	PDF and SVG
+rna_benchmark	b	Gene-balanced absolute error	benchmark_rules.tsv	181.8 mm	PDF and SVG
+rna_benchmark	c	One paired error per gene	benchmark_genes.tsv	181.8 mm	PDF and SVG
+shared_age_training	a	Middle-age specimen allocation	shared_age_contrasts.tsv	180.8 mm	PDF and SVG
+shared_age_training	b	RNA-only weights for held genes	shared_age_weights.tsv	180.8 mm	PDF and SVG
+shared_age_training	c	Gene-balanced error in opposite RNA series	shared_age_scores.tsv	180.8 mm	PDF and SVG
+calendar_transfer	a	Paired gene bootstrap with coefficient refitting	benchmark_refit_intervals.tsv	180.8 mm	PDF and SVG
+calendar_transfer	b	Paired gene bootstrap with coefficient refitting	benchmark_refit_intervals.tsv	180.8 mm	PDF and SVG
+calendar_transfer	c	Paired gene bootstrap with coefficient refitting	benchmark_refit_intervals.tsv	180.8 mm	PDF and SVG
+organ_atlas_transfer	a	Distinct exon contrasts by tissue pair and age	organ_atlas_contrasts.tsv	185.6 mm	PDF and SVG
+organ_atlas_transfer	b	Held-gene differences with frozen weights	organ_atlas_transfer.tsv;organ_atlas_gene_errors.tsv	185.6 mm	PDF and SVG
+organ_atlas_transfer	c	Held-gene differences by tissue pair or stable dissection	organ_atlas_transfer.tsv;organ_atlas_contrasts.tsv	185.6 mm	PDF and SVG
+calendar_locked_transfer	a	Four-specimen atlas training, subsequent fetal RNA	calendar_locked/atlas_tissue_overlap_audit.tsv	180.3 mm	PDF and SVG
+calendar_locked_transfer	b	Age-locked RNA and DNA scoring with stable dissections	calendar_locked/calendar_scores.tsv	180.3 mm	PDF and SVG
+lens_transfer	a	38 matched eligible lens genes	calendar_locked/lens_gene_predictions.tsv	180.3 mm	PDF and SVG
+lens_transfer	b	Paired errors using reference C or dyad DNA	calendar_locked/lens_comparisons.tsv	180.3 mm	PDF and SVG

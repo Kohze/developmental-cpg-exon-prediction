@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: Please cite the accompanying manuscript when using this research.
-title: Does local CpG methylation improve developmental exon-inclusion predictions
+title: Do CpG measurements improve developmental exon-inclusion predictions
   beyond earlier RNA? — data and code
 type: dataset
 authors: &id001
@@ -22,7 +22,7 @@ keywords:
 repository-code: https://github.com/Kohze/developmental-cpg-exon-prediction
 preferred-citation:
   type: unpublished
-  title: Does local CpG methylation improve developmental exon-inclusion predictions
+  title: Do CpG measurements improve developmental exon-inclusion predictions
     beyond earlier RNA?
   authors: *id001
   year: 2026

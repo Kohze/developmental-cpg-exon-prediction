@@ -1,0 +1,9 @@
+grid	step	train_rows	train_genes_before_exclusion	test_rows	scored_genes
+0.01	3	0	0	9	0
+0.01	4	9	6	40	13
+0.01	5	49	13	173	65
+0.01	6	222	65	103	48
+0.05	3	0	0	9	0
+0.05	4	9	6	40	13
+0.05	5	49	13	173	65
+0.05	6	222	65	103	48
