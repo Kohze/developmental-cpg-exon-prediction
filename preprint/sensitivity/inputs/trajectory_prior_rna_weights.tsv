@@ -1,0 +1,583 @@
+gene	model	training	rna_weight	cpg_weight	heldout_mae
+Abi1	prior only	observed_enc	0.15	0.0	0.6268695841132765
+Abi2	prior only	observed_enc	0.15	0.0	9.764910622271477
+Ablim1	prior only	observed_enc	0.15	0.0	3.413847047356525
+Acer3	prior only	observed_enc	0.15	0.0	5.702699062404681
+Adal	prior only	observed_enc	0.15	0.0	5.215700402281504
+Add1	prior only	observed_enc	0.15	0.0	13.185695053142464
+Adgrl2	prior only	observed_enc	0.15	0.0	4.144376055858726
+Agfg1	prior only	observed_enc	0.15	0.0	3.9841609794351966
+Ank2	prior only	observed_enc	0.15	0.0	4.53983479537934
+Ankrd12	prior only	observed_enc	0.15	0.0	4.133342788771481
+Ap1ar	prior only	observed_enc	0.15	0.0	10.662963608548178
+Ap2a1	prior only	observed_enc	0.1	0.0	17.941643946071434
+Aplp2	prior only	observed_enc	0.15	0.0	7.677175469996726
+App	prior only	observed_enc	0.15	0.0	0.948736655801187
+Arvcf	prior only	observed_enc	0.15	0.0	7.1583329344478575
+Asph	prior only	observed_enc	0.15	0.0	15.20179242814151
+Atg13	prior only	observed_enc	0.15	0.0	2.9402327430909967
+Atg16l1	prior only	observed_enc	0.1	0.0	4.901218637751521
+Baz2b	prior only	observed_enc	0.15	0.0	7.525729485355419
+Bin1	prior only	observed_enc	0.05	0.0	14.614217428996234
+Camk2d	prior only	observed_enc	0.15	0.0	7.4517225346993605
+Camk2g	prior only	observed_enc	0.15	0.0	4.944371624546429
+Chd2	prior only	observed_enc	0.15	0.0	4.724130386303771
+Clasp1	prior only	observed_enc	0.15	0.0	2.3024159483226425
+Clta	prior only	observed_enc	0.1	0.0	9.91003428594074
+Col2a1	prior only	observed_enc	0.15	0.0	4.376130979092085
+Csnk1d	prior only	observed_enc	0.15	0.0	4.469683198181229
+Ctnna2	prior only	observed_enc	0.15	0.0	3.9525680404701937
+Dctn1	prior only	observed_enc	0.15	0.0	6.884871916567074
+Dlgap4	prior only	observed_enc	0.15	0.0	1.367839659420319
+Dpf2	prior only	observed_enc	0.15	0.0	8.577047494731758
+Dync1i2	prior only	observed_enc	0.15	0.0	9.001534191499232
+Elmo2	prior only	observed_enc	0.1	0.0	10.326242051115244
+Eml4	prior only	observed_enc	0.15	0.0	12.458957896841063
+Epb41l3	prior only	observed_enc	0.15	0.0	9.071038537021385
+Erc2	prior only	observed_enc	0.15	0.0	9.91054038652294
+Evi5l	prior only	observed_enc	0.15	0.0	3.5672232331399094
+Exoc7	prior only	observed_enc	0.1	0.0	10.129584064927927
+Fchsd2	prior only	observed_enc	0.15	0.0	3.861175815130255
+Fez2	prior only	observed_enc	0.15	0.0	9.323016587256667
+Fn1	prior only	observed_enc	0.15	0.0	1.8303674747095084
+G3bp2	prior only	observed_enc	0.15	0.0	6.175980378623873
+Gnas	prior only	observed_enc	0.1	0.0	13.20996027908112
+Gnb1	prior only	observed_enc	0.15	0.0	5.028093814116794
+Gphn	prior only	observed_enc	0.15	0.0	5.154005343240506
+Gpsm1	prior only	observed_enc	0.15	0.0	2.647068761107892
+Gripap1	prior only	observed_enc	0.05	0.0	11.959899236702087
+Herc4	prior only	observed_enc	0.15	0.0	10.692791060325082
+Hp1bp3	prior only	observed_enc	0.15	0.0	3.889694518567075
+Ints10	prior only	observed_enc	0.15	0.0	13.630162196960784
+Kif1b	prior only	observed_enc	0.15	0.0	5.835672792420806
+Ktn1	prior only	observed_enc	0.15	0.0	4.999685997178827
+Lef1	prior only	observed_enc	0.15	0.0	2.4957690861281865
+Lman2l	prior only	observed_enc	0.1	0.0	19.275838760894974
+Lysmd4	prior only	observed_enc	0.15	0.0	4.236582020733035
+Map3k7	prior only	observed_enc	0.15	0.0	5.1256871662127566
+Map7d1	prior only	observed_enc	0.15	0.0	4.366654608026314
+Mast2	prior only	observed_enc	0.15	0.0	3.831200729417317
+Mcf2l	prior only	observed_enc	0.1	0.0	4.646208693617156
+Meis2	prior only	observed_enc	0.15	0.0	3.700418392698014
+Mff	prior only	observed_enc	0.15	0.0	6.11765179515634
+Mms19	prior only	observed_enc	0.15	0.0	2.2747741979031053
+Mrpl30	prior only	observed_enc	0.15	0.0	4.629554410074373
+Ndrg4	prior only	observed_enc	0.15	0.0	3.5251554642846417
+Neo1	prior only	observed_enc	0.15	0.0	5.511601816909224
+Nuak2	prior only	observed_enc	0.15	0.0	27.103309885349407
+Pbrm1	prior only	observed_enc	0.15	0.0	12.779405096944558
+Phactr1	prior only	observed_enc	0.15	0.0	5.785220336846935
+Pitpnb	prior only	observed_enc	0.15	0.0	11.122068164361234
+Pja2	prior only	observed_enc	0.15	0.0	6.426915578730853
+Ppip5k2	prior only	observed_enc	0.15	0.0	14.586804751812883
+Prrc2b	prior only	observed_enc	0.15	0.0	3.904954024022497
+Psmg4	prior only	observed_enc	0.15	0.0	4.820389452827334
+Pstk	prior only	observed_enc	0.15	0.0	6.670257138758401
+Rai14	prior only	observed_enc	0.15	0.0	3.650379699004547
+Rbm4	prior only	observed_enc	0.15	0.0	6.05359417093913
+Rbms1	prior only	observed_enc	0.15	0.0	6.6111570819228165
+Rnf14	prior only	observed_enc	0.15	0.0	6.671882581506307
+Rpn2	prior only	observed_enc	0.15	0.0	11.75662797906037
+Scarb1	prior only	observed_enc	0.15	0.0	4.502353358541187
+Sec22a	prior only	observed_enc	0.15	0.0	4.019981089127406
+Sipa1l2	prior only	observed_enc	0.15	0.0	7.2857326860861376
+Slc38a10	prior only	observed_enc	0.1	0.0	9.493313415901314
+Smarce1	prior only	observed_enc	0.15	0.0	7.006454209030515
+Smc5	prior only	observed_enc	0.15	0.0	7.761766755425818
+Sorbs1	prior only	observed_enc	0.15	0.0	5.630396771800939
+Sorbs2	prior only	observed_enc	0.15	0.0	10.517514621816508
+Src	prior only	observed_enc	0.2	0.0	1.5214000290580758
+Srcap	prior only	observed_enc	0.15	0.0	8.496856771414786
+St7	prior only	observed_enc	0.1	0.0	13.451494709090163
+Tcf12	prior only	observed_enc	0.15	0.0	8.947040949344812
+Tecr	prior only	observed_enc	0.15	0.0	12.747274742742224
+Tmem184b	prior only	observed_enc	0.1	0.0	17.093123774834634
+Tpd52l2	prior only	observed_enc	0.1	0.0	8.333976435027392
+Trim46	prior only	observed_enc	0.15	0.0	5.310129485338393
+Vps39	prior only	observed_enc	0.15	0.0	1.5202426968019407
+Wdr35	prior only	observed_enc	0.15	0.0	6.980751988242885
+Abi1	prior only	observed_ext	0.35	0.0	0.5857005902328514
+Abi2	prior only	observed_ext	0.35	0.0	10.514461311632596
+Ablim1	prior only	observed_ext	0.35	0.0	4.521134325974876
+Acer3	prior only	observed_ext	0.35	0.0	5.3229224681761185
+Adal	prior only	observed_ext	0.35	0.0	5.743867969584985
+Add1	prior only	observed_ext	0.35	0.0	13.288438530414739
+Adgrl2	prior only	observed_ext	0.35	0.0	4.033734954204882
+Agfg1	prior only	observed_ext	0.35	0.0	3.821987255375812
+Ank2	prior only	observed_ext	0.35	0.0	5.338288148695954
+Ankrd12	prior only	observed_ext	0.35	0.0	4.953510719979127
+Ap1ar	prior only	observed_ext	0.35	0.0	9.84307971244316
+Ap2a1	prior only	observed_ext	0.35	0.0	14.995495450222496
+Aplp2	prior only	observed_ext	0.35	0.0	7.326974679000207
+App	prior only	observed_ext	0.35	0.0	1.1998922745781524
+Arvcf	prior only	observed_ext	0.35	0.0	7.672285748924392
+Asph	prior only	observed_ext	0.35	0.0	13.899757159773825
+Atg13	prior only	observed_ext	0.35	0.0	2.501273261078444
+Atg16l1	prior only	observed_ext	0.35	0.0	4.616894174049556
+Baz2b	prior only	observed_ext	0.35	0.0	8.196930516233046
+Bin1	prior only	observed_ext	0.35	0.0	10.726197082914053
+Camk2d	prior only	observed_ext	0.35	0.0	7.479076807661114
+Camk2g	prior only	observed_ext	0.35	0.0	4.2001129704438185
+Chd2	prior only	observed_ext	0.35	0.0	3.0570686316488103
+Clasp1	prior only	observed_ext	0.35	0.0	2.8599625479156674
+Clta	prior only	observed_ext	0.35	0.0	8.11577157026419
+Col2a1	prior only	observed_ext	0.35	0.0	4.471364276144169
+Csnk1d	prior only	observed_ext	0.35	0.0	4.3363943250591355
+Ctnna2	prior only	observed_ext	0.35	0.0	3.8521713587063107
+Dctn1	prior only	observed_ext	0.35	0.0	6.30951715701744
+Dlgap4	prior only	observed_ext	0.35	0.0	2.05016546032535
+Dpf2	prior only	observed_ext	0.35	0.0	8.41203204606843
+Dync1i2	prior only	observed_ext	0.35	0.0	8.053574252969245
+Elmo2	prior only	observed_ext	0.35	0.0	8.08154735967204
+Eml4	prior only	observed_ext	0.35	0.0	12.86998242557159
+Epb41l3	prior only	observed_ext	0.35	0.0	9.219401251729867
+Erc2	prior only	observed_ext	0.35	0.0	8.590230423473535
+Evi5l	prior only	observed_ext	0.35	0.0	3.439762905138649
+Exoc7	prior only	observed_ext	0.35	0.0	7.961052271979994
+Fchsd2	prior only	observed_ext	0.35	0.0	3.8837460554213963
+Fez2	prior only	observed_ext	0.35	0.0	9.725194365483198
+Fn1	prior only	observed_ext	0.35	0.0	2.2744184554475795
+G3bp2	prior only	observed_ext	0.35	0.0	6.451322869634761
+Gnas	prior only	observed_ext	0.35	0.0	15.345660668693395
+Gnb1	prior only	observed_ext	0.35	0.0	5.353148346400448
+Gphn	prior only	observed_ext	0.35	0.0	4.449955370192674
+Gpsm1	prior only	observed_ext	0.35	0.0	3.380100243543175
+Gripap1	prior only	observed_ext	0.35	0.0	9.722622353589474
+Herc4	prior only	observed_ext	0.35	0.0	11.392417473954062
+Hp1bp3	prior only	observed_ext	0.35	0.0	5.084347308316514
+Ints10	prior only	observed_ext	0.35	0.0	12.280775491743736
+Kif1b	prior only	observed_ext	0.35	0.0	6.358300524960118
+Ktn1	prior only	observed_ext	0.35	0.0	4.624698350310777
+Lef1	prior only	observed_ext	0.35	0.0	1.7695043489297362
+Lman2l	prior only	observed_ext	0.35	0.0	17.902504633528938
+Lysmd4	prior only	observed_ext	0.35	0.0	5.7166251830760855
+Map3k7	prior only	observed_ext	0.35	0.0	4.6468034321399685
+Map7d1	prior only	observed_ext	0.35	0.0	4.65094358788015
+Mast2	prior only	observed_ext	0.35	0.0	3.654441813019106
+Mcf2l	prior only	observed_ext	0.35	0.0	3.902091432397661
+Meis2	prior only	observed_ext	0.35	0.0	3.9831788457874273
+Mff	prior only	observed_ext	0.35	0.0	6.916314340179017
+Mms19	prior only	observed_ext	0.35	0.0	2.137947333450062
+Mrpl30	prior only	observed_ext	0.35	0.0	4.450381224549345
+Ndrg4	prior only	observed_ext	0.35	0.0	3.4891895149457426
+Neo1	prior only	observed_ext	0.35	0.0	6.56243579793653
+Nuak2	prior only	observed_ext	0.35	0.0	26.89856265448489
+Pbrm1	prior only	observed_ext	0.35	0.0	12.42990003280591
+Phactr1	prior only	observed_ext	0.35	0.0	5.49619630013866
+Pitpnb	prior only	observed_ext	0.35	0.0	9.953988107801209
+Pja2	prior only	observed_ext	0.35	0.0	6.406552633068982
+Ppip5k2	prior only	observed_ext	0.35	0.0	13.724519828685468
+Prrc2b	prior only	observed_ext	0.35	0.0	3.8959774746794418
+Psmg4	prior only	observed_ext	0.35	0.0	4.37299735333862
+Pstk	prior only	observed_ext	0.35	0.0	6.024109845014211
+Rai14	prior only	observed_ext	0.35	0.0	3.5477606019282244
+Rbm4	prior only	observed_ext	0.35	0.0	5.700248527348339
+Rbms1	prior only	observed_ext	0.35	0.0	7.047213413880528
+Rnf14	prior only	observed_ext	0.35	0.0	6.7253744769864765
+Rpn2	prior only	observed_ext	0.35	0.0	11.132176048122872
+Scarb1	prior only	observed_ext	0.35	0.0	4.941674879800588
+Sec22a	prior only	observed_ext	0.35	0.0	4.322681795934049
+Sipa1l2	prior only	observed_ext	0.35	0.0	6.131935202905851
+Slc38a10	prior only	observed_ext	0.35	0.0	9.675449243413379
+Smarce1	prior only	observed_ext	0.35	0.0	8.391908806380147
+Smc5	prior only	observed_ext	0.35	0.0	7.112242672186646
+Sorbs1	prior only	observed_ext	0.35	0.0	6.165262930918319
+Sorbs2	prior only	observed_ext	0.35	0.0	11.330957488126618
+Src	prior only	observed_ext	0.4	0.0	4.7857115255020455
+Srcap	prior only	observed_ext	0.35	0.0	8.887050671278697
+St7	prior only	observed_ext	0.35	0.0	10.811171467198768
+Tcf12	prior only	observed_ext	0.35	0.0	8.21553160450829
+Tecr	prior only	observed_ext	0.35	0.0	11.515391891488743
+Tmem184b	prior only	observed_ext	0.35	0.0	16.314445933474875
+Tpd52l2	prior only	observed_ext	0.35	0.0	6.861895611730521
+Trim46	prior only	observed_ext	0.35	0.0	5.151279459445461
+Vps39	prior only	observed_ext	0.35	0.0	1.5855190720585361
+Wdr35	prior only	observed_ext	0.35	0.0	9.599372087069838
+Abi1	prior + local	observed_enc	0.1	0.05	0.6225529730235728
+Abi2	prior + local	observed_enc	0.1	0.05	9.539579052595492
+Ablim1	prior + local	observed_enc	0.15	0.05	3.647998153556186
+Acer3	prior + local	observed_enc	0.1	0.05	5.471691971806342
+Adal	prior + local	observed_enc	0.1	0.05	5.025216130936864
+Add1	prior + local	observed_enc	0.1	0.05	13.327557643988687
+Adgrl2	prior + local	observed_enc	0.1	0.05	4.332286267266414
+Agfg1	prior + local	observed_enc	0.1	0.05	4.038694226233863
+Ank2	prior + local	observed_enc	0.1	0.05	4.5580042148175135
+Ankrd12	prior + local	observed_enc	0.1	0.05	3.6764532557885437
+Ap1ar	prior + local	observed_enc	0.1	0.05	10.670447505657215
+Ap2a1	prior + local	observed_enc	0.1	0.05	17.87334598278986
+Aplp2	prior + local	observed_enc	0.1	0.05	7.325235085822118
+App	prior + local	observed_enc	0.1	0.05	0.8979146505091253
+Arvcf	prior + local	observed_enc	0.1	0.05	7.1187586770685085
+Asph	prior + local	observed_enc	0.1	0.05	15.268934351194186
+Atg13	prior + local	observed_enc	0.1	0.05	3.13095552167076
+Atg16l1	prior + local	observed_enc	0.1	0.05	5.111809451010426
+Baz2b	prior + local	observed_enc	0.1	0.05	7.134838062167359
+Bin1	prior + local	observed_enc	0.05	0.05	14.534895843961198
+Camk2d	prior + local	observed_enc	0.1	0.05	7.710349104858047
+Camk2g	prior + local	observed_enc	0.1	0.05	5.2932236787243285
+Chd2	prior + local	observed_enc	0.15	0.05	5.173557808102387
+Clasp1	prior + local	observed_enc	0.1	0.05	2.2306323175943414
+Clta	prior + local	observed_enc	0.1	0.05	10.187715452844488
+Col2a1	prior + local	observed_enc	0.1	0.05	4.286627973236554
+Csnk1d	prior + local	observed_enc	0.1	0.05	4.6702633999856715
+Ctnna2	prior + local	observed_enc	0.1	0.05	3.7596738180447185
+Dctn1	prior + local	observed_enc	0.15	0.0	6.884871916567074
+Dlgap4	prior + local	observed_enc	0.1	0.05	1.300979337485456
+Dpf2	prior + local	observed_enc	0.1	0.05	8.802137949522542
+Dync1i2	prior + local	observed_enc	0.1	0.05	8.87196310541516
+Elmo2	prior + local	observed_enc	0.1	0.05	10.328179449277213
+Eml4	prior + local	observed_enc	0.1	0.05	12.376875774566082
+Epb41l3	prior + local	observed_enc	0.1	0.05	9.117204997248756
+Erc2	prior + local	observed_enc	0.15	0.05	9.99148879625867
+Evi5l	prior + local	observed_enc	0.1	0.05	3.7902652754673873
+Exoc7	prior + local	observed_enc	0.1	0.05	10.035453802161035
+Fchsd2	prior + local	observed_enc	0.1	0.05	4.238856959644897
+Fez2	prior + local	observed_enc	0.15	0.05	9.284752544836234
+Fn1	prior + local	observed_enc	0.1	0.05	1.6871591114627
+G3bp2	prior + local	observed_enc	0.1	0.05	6.236706740800276
+Gnas	prior + local	observed_enc	0.1	0.05	12.705163973166798
+Gnb1	prior + local	observed_enc	0.1	0.05	4.982245650765254
+Gphn	prior + local	observed_enc	0.15	0.05	5.164307054084088
+Gpsm1	prior + local	observed_enc	0.1	0.05	2.829022633353777
+Gripap1	prior + local	observed_enc	0.05	0.05	11.849571659037977
+Herc4	prior + local	observed_enc	0.15	0.0	10.692791060325082
+Hp1bp3	prior + local	observed_enc	0.1	0.05	4.038981219373154
+Ints10	prior + local	observed_enc	0.1	0.05	13.764242830522125
+Kif1b	prior + local	observed_enc	0.1	0.05	5.849339461292244
+Ktn1	prior + local	observed_enc	0.1	0.05	5.58935883347077
+Lef1	prior + local	observed_enc	0.1	0.05	2.8244824211308086
+Lman2l	prior + local	observed_enc	0.1	0.05	19.578014239987876
+Lysmd4	prior + local	observed_enc	0.15	0.05	4.696094259878014
+Map3k7	prior + local	observed_enc	0.1	0.05	5.282525441099885
+Map7d1	prior + local	observed_enc	0.15	0.05	4.324263382866085
+Mast2	prior + local	observed_enc	0.1	0.05	4.5688930142104995
+Mcf2l	prior + local	observed_enc	0.1	0.05	4.867091469531672
+Meis2	prior + local	observed_enc	0.1	0.05	3.541024428848392
+Mff	prior + local	observed_enc	0.1	0.05	5.873776992131809
+Mms19	prior + local	observed_enc	0.1	0.05	2.370624693554173
+Mrpl30	prior + local	observed_enc	0.1	0.05	4.7293798836317205
+Ndrg4	prior + local	observed_enc	0.1	0.05	3.308159278399043
+Neo1	prior + local	observed_enc	0.15	0.05	5.460185131834513
+Nuak2	prior + local	observed_enc	0.1	0.1	29.369206318688345
+Pbrm1	prior + local	observed_enc	0.1	0.05	12.676848672990172
+Phactr1	prior + local	observed_enc	0.15	0.05	5.880774553549632
+Pitpnb	prior + local	observed_enc	0.1	0.05	11.117675427667253
+Pja2	prior + local	observed_enc	0.1	0.05	6.511422340155923
+Ppip5k2	prior + local	observed_enc	0.1	0.05	15.03648843494978
+Prrc2b	prior + local	observed_enc	0.1	0.05	3.877464761467275
+Psmg4	prior + local	observed_enc	0.1	0.05	4.969928042598852
+Pstk	prior + local	observed_enc	0.15	0.05	6.423224487958096
+Rai14	prior + local	observed_enc	0.1	0.05	3.6272280449954004
+Rbm4	prior + local	observed_enc	0.1	0.05	6.134693914459827
+Rbms1	prior + local	observed_enc	0.1	0.05	6.455636560686326
+Rnf14	prior + local	observed_enc	0.1	0.05	6.740269253378005
+Rpn2	prior + local	observed_enc	0.1	0.05	11.885775389656926
+Scarb1	prior + local	observed_enc	0.1	0.05	4.402879114406618
+Sec22a	prior + local	observed_enc	0.1	0.05	3.947970551814312
+Sipa1l2	prior + local	observed_enc	0.1	0.05	7.698189995753278
+Slc38a10	prior + local	observed_enc	0.1	0.05	8.755028146381605
+Smarce1	prior + local	observed_enc	0.15	0.05	7.4795234267657875
+Smc5	prior + local	observed_enc	0.1	0.05	7.83630337153231
+Sorbs1	prior + local	observed_enc	0.1	0.05	6.272080329402529
+Sorbs2	prior + local	observed_enc	0.1	0.05	10.360933648341017
+Src	prior + local	observed_enc	0.15	0.05	0.8893987707955228
+Srcap	prior + local	observed_enc	0.1	0.05	8.784756083178289
+St7	prior + local	observed_enc	0.1	0.05	13.445587880624874
+Tcf12	prior + local	observed_enc	0.1	0.05	8.919084152744041
+Tecr	prior + local	observed_enc	0.1	0.05	13.232595845994998
+Tmem184b	prior + local	observed_enc	0.1	0.05	16.350744377471486
+Tpd52l2	prior + local	observed_enc	0.1	0.05	8.071680348267309
+Trim46	prior + local	observed_enc	0.1	0.05	5.671014776622517
+Vps39	prior + local	observed_enc	0.1	0.05	1.5995933392364974
+Wdr35	prior + local	observed_enc	0.15	0.05	7.381702738951219
+Abi1	prior + local	observed_ext	0.35	0.0	0.5857005902328514
+Abi2	prior + local	observed_ext	0.35	0.0	10.514461311632596
+Ablim1	prior + local	observed_ext	0.35	0.0	4.521134325974876
+Acer3	prior + local	observed_ext	0.35	0.0	5.3229224681761185
+Adal	prior + local	observed_ext	0.35	0.0	5.743867969584985
+Add1	prior + local	observed_ext	0.35	0.0	13.288438530414739
+Adgrl2	prior + local	observed_ext	0.35	0.0	4.033734954204882
+Agfg1	prior + local	observed_ext	0.35	0.0	3.821987255375812
+Ank2	prior + local	observed_ext	0.35	0.0	5.338288148695954
+Ankrd12	prior + local	observed_ext	0.35	0.0	4.953510719979127
+Ap1ar	prior + local	observed_ext	0.35	0.0	9.84307971244316
+Ap2a1	prior + local	observed_ext	0.35	0.0	14.995495450222496
+Aplp2	prior + local	observed_ext	0.35	0.0	7.326974679000207
+App	prior + local	observed_ext	0.35	0.0	1.1998922745781524
+Arvcf	prior + local	observed_ext	0.35	0.0	7.672285748924392
+Asph	prior + local	observed_ext	0.35	0.0	13.899757159773825
+Atg13	prior + local	observed_ext	0.35	0.0	2.501273261078444
+Atg16l1	prior + local	observed_ext	0.35	0.0	4.616894174049556
+Baz2b	prior + local	observed_ext	0.35	0.0	8.196930516233046
+Bin1	prior + local	observed_ext	0.35	0.0	10.726197082914053
+Camk2d	prior + local	observed_ext	0.35	0.0	7.479076807661114
+Camk2g	prior + local	observed_ext	0.35	0.0	4.2001129704438185
+Chd2	prior + local	observed_ext	0.35	0.0	3.0570686316488103
+Clasp1	prior + local	observed_ext	0.35	0.0	2.8599625479156674
+Clta	prior + local	observed_ext	0.35	0.0	8.11577157026419
+Col2a1	prior + local	observed_ext	0.35	0.0	4.471364276144169
+Csnk1d	prior + local	observed_ext	0.35	0.0	4.3363943250591355
+Ctnna2	prior + local	observed_ext	0.35	0.0	3.8521713587063107
+Dctn1	prior + local	observed_ext	0.35	-0.05	7.322104663906369
+Dlgap4	prior + local	observed_ext	0.35	0.0	2.05016546032535
+Dpf2	prior + local	observed_ext	0.35	0.0	8.41203204606843
+Dync1i2	prior + local	observed_ext	0.35	0.0	8.053574252969245
+Elmo2	prior + local	observed_ext	0.35	0.0	8.08154735967204
+Eml4	prior + local	observed_ext	0.35	0.0	12.86998242557159
+Epb41l3	prior + local	observed_ext	0.35	0.0	9.219401251729867
+Erc2	prior + local	observed_ext	0.35	0.0	8.590230423473535
+Evi5l	prior + local	observed_ext	0.35	0.0	3.439762905138649
+Exoc7	prior + local	observed_ext	0.35	0.0	7.961052271979994
+Fchsd2	prior + local	observed_ext	0.35	0.0	3.8837460554213963
+Fez2	prior + local	observed_ext	0.35	0.0	9.725194365483198
+Fn1	prior + local	observed_ext	0.35	0.0	2.2744184554475795
+G3bp2	prior + local	observed_ext	0.35	0.0	6.451322869634761
+Gnas	prior + local	observed_ext	0.35	0.0	15.345660668693395
+Gnb1	prior + local	observed_ext	0.35	0.0	5.353148346400448
+Gphn	prior + local	observed_ext	0.35	0.0	4.449955370192674
+Gpsm1	prior + local	observed_ext	0.35	0.0	3.380100243543175
+Gripap1	prior + local	observed_ext	0.35	0.0	9.722622353589474
+Herc4	prior + local	observed_ext	0.35	-0.05	12.804980519034018
+Hp1bp3	prior + local	observed_ext	0.35	0.0	5.084347308316514
+Ints10	prior + local	observed_ext	0.35	0.0	12.280775491743736
+Kif1b	prior + local	observed_ext	0.35	0.0	6.358300524960118
+Ktn1	prior + local	observed_ext	0.35	0.0	4.624698350310777
+Lef1	prior + local	observed_ext	0.35	0.0	1.7695043489297362
+Lman2l	prior + local	observed_ext	0.35	0.0	17.902504633528938
+Lysmd4	prior + local	observed_ext	0.35	0.0	5.7166251830760855
+Map3k7	prior + local	observed_ext	0.35	0.0	4.6468034321399685
+Map7d1	prior + local	observed_ext	0.35	0.0	4.65094358788015
+Mast2	prior + local	observed_ext	0.35	0.0	3.654441813019106
+Mcf2l	prior + local	observed_ext	0.35	0.0	3.902091432397661
+Meis2	prior + local	observed_ext	0.35	0.0	3.9831788457874273
+Mff	prior + local	observed_ext	0.35	0.0	6.916314340179017
+Mms19	prior + local	observed_ext	0.35	0.0	2.137947333450062
+Mrpl30	prior + local	observed_ext	0.35	0.0	4.450381224549345
+Ndrg4	prior + local	observed_ext	0.35	0.0	3.4891895149457426
+Neo1	prior + local	observed_ext	0.35	0.0	6.56243579793653
+Nuak2	prior + local	observed_ext	0.35	0.0	26.89856265448489
+Pbrm1	prior + local	observed_ext	0.35	0.0	12.42990003280591
+Phactr1	prior + local	observed_ext	0.35	0.0	5.49619630013866
+Pitpnb	prior + local	observed_ext	0.35	0.0	9.953988107801209
+Pja2	prior + local	observed_ext	0.35	0.0	6.406552633068982
+Ppip5k2	prior + local	observed_ext	0.35	0.0	13.724519828685468
+Prrc2b	prior + local	observed_ext	0.35	0.0	3.8959774746794418
+Psmg4	prior + local	observed_ext	0.35	0.0	4.37299735333862
+Pstk	prior + local	observed_ext	0.35	0.0	6.024109845014211
+Rai14	prior + local	observed_ext	0.35	0.0	3.5477606019282244
+Rbm4	prior + local	observed_ext	0.35	0.0	5.700248527348339
+Rbms1	prior + local	observed_ext	0.35	0.0	7.047213413880528
+Rnf14	prior + local	observed_ext	0.35	0.0	6.7253744769864765
+Rpn2	prior + local	observed_ext	0.35	0.0	11.132176048122872
+Scarb1	prior + local	observed_ext	0.35	0.0	4.941674879800588
+Sec22a	prior + local	observed_ext	0.35	0.0	4.322681795934049
+Sipa1l2	prior + local	observed_ext	0.35	0.0	6.131935202905851
+Slc38a10	prior + local	observed_ext	0.35	0.0	9.675449243413379
+Smarce1	prior + local	observed_ext	0.35	0.0	8.391908806380147
+Smc5	prior + local	observed_ext	0.35	0.0	7.112242672186646
+Sorbs1	prior + local	observed_ext	0.35	0.0	6.165262930918319
+Sorbs2	prior + local	observed_ext	0.35	0.0	11.330957488126618
+Src	prior + local	observed_ext	0.4	0.0	4.7857115255020455
+Srcap	prior + local	observed_ext	0.35	0.0	8.887050671278697
+St7	prior + local	observed_ext	0.35	0.0	10.811171467198768
+Tcf12	prior + local	observed_ext	0.35	0.0	8.21553160450829
+Tecr	prior + local	observed_ext	0.35	0.0	11.515391891488743
+Tmem184b	prior + local	observed_ext	0.35	0.0	16.314445933474875
+Tpd52l2	prior + local	observed_ext	0.35	0.0	6.861895611730521
+Trim46	prior + local	observed_ext	0.35	0.0	5.151279459445461
+Vps39	prior + local	observed_ext	0.35	0.0	1.5855190720585361
+Wdr35	prior + local	observed_ext	0.35	0.0	9.599372087069838
+Abi1	prior + distant	observed_enc	0.15	0.0	0.6268695841132765
+Abi2	prior + distant	observed_enc	0.15	0.0	9.764910622271477
+Ablim1	prior + distant	observed_enc	0.15	0.0	3.413847047356525
+Acer3	prior + distant	observed_enc	0.15	0.0	5.702699062404681
+Adal	prior + distant	observed_enc	0.15	0.0	5.215700402281504
+Add1	prior + distant	observed_enc	0.15	0.0	13.185695053142464
+Adgrl2	prior + distant	observed_enc	0.15	0.0	4.144376055858726
+Agfg1	prior + distant	observed_enc	0.15	0.0	3.9841609794351966
+Ank2	prior + distant	observed_enc	0.15	0.0	4.53983479537934
+Ankrd12	prior + distant	observed_enc	0.15	0.0	4.133342788771481
+Ap1ar	prior + distant	observed_enc	0.15	0.0	10.662963608548178
+Ap2a1	prior + distant	observed_enc	0.1	0.0	17.941643946071434
+Aplp2	prior + distant	observed_enc	0.15	0.0	7.677175469996726
+App	prior + distant	observed_enc	0.15	0.0	0.948736655801187
+Arvcf	prior + distant	observed_enc	0.15	0.0	7.1583329344478575
+Asph	prior + distant	observed_enc	0.15	0.0	15.20179242814151
+Atg13	prior + distant	observed_enc	0.15	0.0	2.9402327430909967
+Atg16l1	prior + distant	observed_enc	0.1	0.0	4.901218637751521
+Baz2b	prior + distant	observed_enc	0.15	0.0	7.525729485355419
+Bin1	prior + distant	observed_enc	0.05	0.0	14.614217428996234
+Camk2d	prior + distant	observed_enc	0.15	0.0	7.4517225346993605
+Camk2g	prior + distant	observed_enc	0.15	0.0	4.944371624546429
+Chd2	prior + distant	observed_enc	0.15	0.0	4.724130386303771
+Clasp1	prior + distant	observed_enc	0.15	0.0	2.3024159483226425
+Clta	prior + distant	observed_enc	0.1	0.0	9.91003428594074
+Col2a1	prior + distant	observed_enc	0.15	0.0	4.376130979092085
+Csnk1d	prior + distant	observed_enc	0.15	0.0	4.469683198181229
+Ctnna2	prior + distant	observed_enc	0.15	0.0	3.9525680404701937
+Dctn1	prior + distant	observed_enc	0.15	0.0	6.884871916567074
+Dlgap4	prior + distant	observed_enc	0.15	0.0	1.367839659420319
+Dpf2	prior + distant	observed_enc	0.15	0.0	8.577047494731758
+Dync1i2	prior + distant	observed_enc	0.15	0.0	9.001534191499232
+Elmo2	prior + distant	observed_enc	0.1	0.0	10.326242051115244
+Eml4	prior + distant	observed_enc	0.15	0.0	12.458957896841063
+Epb41l3	prior + distant	observed_enc	0.15	0.0	9.071038537021385
+Erc2	prior + distant	observed_enc	0.15	0.0	9.91054038652294
+Evi5l	prior + distant	observed_enc	0.15	0.0	3.5672232331399094
+Exoc7	prior + distant	observed_enc	0.1	0.0	10.129584064927927
+Fchsd2	prior + distant	observed_enc	0.15	0.0	3.861175815130255
+Fez2	prior + distant	observed_enc	0.15	0.0	9.323016587256667
+Fn1	prior + distant	observed_enc	0.15	0.0	1.8303674747095084
+G3bp2	prior + distant	observed_enc	0.15	0.0	6.175980378623873
+Gnas	prior + distant	observed_enc	0.1	0.0	13.20996027908112
+Gnb1	prior + distant	observed_enc	0.15	0.0	5.028093814116794
+Gphn	prior + distant	observed_enc	0.15	0.0	5.154005343240506
+Gpsm1	prior + distant	observed_enc	0.15	0.0	2.647068761107892
+Gripap1	prior + distant	observed_enc	0.05	0.0	11.959899236702087
+Herc4	prior + distant	observed_enc	0.15	0.0	10.692791060325082
+Hp1bp3	prior + distant	observed_enc	0.15	0.0	3.889694518567075
+Ints10	prior + distant	observed_enc	0.15	0.0	13.630162196960784
+Kif1b	prior + distant	observed_enc	0.15	0.0	5.835672792420806
+Ktn1	prior + distant	observed_enc	0.15	0.0	4.999685997178827
+Lef1	prior + distant	observed_enc	0.15	0.0	2.4957690861281865
+Lman2l	prior + distant	observed_enc	0.1	0.0	19.275838760894974
+Lysmd4	prior + distant	observed_enc	0.15	0.0	4.236582020733035
+Map3k7	prior + distant	observed_enc	0.15	0.0	5.1256871662127566
+Map7d1	prior + distant	observed_enc	0.15	0.0	4.366654608026314
+Mast2	prior + distant	observed_enc	0.15	0.0	3.831200729417317
+Mcf2l	prior + distant	observed_enc	0.1	0.0	4.646208693617156
+Meis2	prior + distant	observed_enc	0.15	0.0	3.700418392698014
+Mff	prior + distant	observed_enc	0.15	0.0	6.11765179515634
+Mms19	prior + distant	observed_enc	0.15	0.0	2.2747741979031053
+Mrpl30	prior + distant	observed_enc	0.15	0.0	4.629554410074373
+Ndrg4	prior + distant	observed_enc	0.15	0.0	3.5251554642846417
+Neo1	prior + distant	observed_enc	0.15	0.0	5.511601816909224
+Nuak2	prior + distant	observed_enc	0.15	0.0	27.103309885349407
+Pbrm1	prior + distant	observed_enc	0.15	0.0	12.779405096944558
+Phactr1	prior + distant	observed_enc	0.15	0.0	5.785220336846935
+Pitpnb	prior + distant	observed_enc	0.15	0.0	11.122068164361234
+Pja2	prior + distant	observed_enc	0.15	0.0	6.426915578730853
+Ppip5k2	prior + distant	observed_enc	0.15	0.0	14.586804751812883
+Prrc2b	prior + distant	observed_enc	0.15	0.0	3.904954024022497
+Psmg4	prior + distant	observed_enc	0.15	0.0	4.820389452827334
+Pstk	prior + distant	observed_enc	0.15	0.0	6.670257138758401
+Rai14	prior + distant	observed_enc	0.15	0.0	3.650379699004547
+Rbm4	prior + distant	observed_enc	0.15	0.0	6.05359417093913
+Rbms1	prior + distant	observed_enc	0.15	0.0	6.6111570819228165
+Rnf14	prior + distant	observed_enc	0.15	0.0	6.671882581506307
+Rpn2	prior + distant	observed_enc	0.15	0.0	11.75662797906037
+Scarb1	prior + distant	observed_enc	0.15	0.0	4.502353358541187
+Sec22a	prior + distant	observed_enc	0.15	0.0	4.019981089127406
+Sipa1l2	prior + distant	observed_enc	0.15	0.0	7.2857326860861376
+Slc38a10	prior + distant	observed_enc	0.1	0.0	9.493313415901314
+Smarce1	prior + distant	observed_enc	0.15	0.0	7.006454209030515
+Smc5	prior + distant	observed_enc	0.15	0.0	7.761766755425818
+Sorbs1	prior + distant	observed_enc	0.15	0.0	5.630396771800939
+Sorbs2	prior + distant	observed_enc	0.15	0.0	10.517514621816508
+Src	prior + distant	observed_enc	0.2	0.0	1.5214000290580758
+Srcap	prior + distant	observed_enc	0.15	0.0	8.496856771414786
+St7	prior + distant	observed_enc	0.1	0.0	13.451494709090163
+Tcf12	prior + distant	observed_enc	0.15	0.0	8.947040949344812
+Tecr	prior + distant	observed_enc	0.15	0.0	12.747274742742224
+Tmem184b	prior + distant	observed_enc	0.1	0.0	17.093123774834634
+Tpd52l2	prior + distant	observed_enc	0.1	0.0	8.333976435027392
+Trim46	prior + distant	observed_enc	0.15	0.0	5.310129485338393
+Vps39	prior + distant	observed_enc	0.15	0.0	1.5202426968019407
+Wdr35	prior + distant	observed_enc	0.15	0.0	6.980751988242885
+Abi1	prior + distant	observed_ext	0.35	0.05	1.4165264443658836
+Abi2	prior + distant	observed_ext	0.35	0.0	10.514461311632596
+Ablim1	prior + distant	observed_ext	0.35	0.0	4.521134325974876
+Acer3	prior + distant	observed_ext	0.35	0.0	5.3229224681761185
+Adal	prior + distant	observed_ext	0.35	0.0	5.743867969584985
+Add1	prior + distant	observed_ext	0.35	0.0	13.288438530414739
+Adgrl2	prior + distant	observed_ext	0.35	0.0	4.033734954204882
+Agfg1	prior + distant	observed_ext	0.35	0.0	3.821987255375812
+Ank2	prior + distant	observed_ext	0.35	0.05	5.855143868117957
+Ankrd12	prior + distant	observed_ext	0.35	0.0	4.953510719979127
+Ap1ar	prior + distant	observed_ext	0.35	0.0	9.84307971244316
+Ap2a1	prior + distant	observed_ext	0.35	0.0	14.995495450222496
+Aplp2	prior + distant	observed_ext	0.35	0.0	7.326974679000207
+App	prior + distant	observed_ext	0.35	0.0	1.1998922745781524
+Arvcf	prior + distant	observed_ext	0.35	0.0	7.672285748924392
+Asph	prior + distant	observed_ext	0.35	0.0	13.899757159773825
+Atg13	prior + distant	observed_ext	0.35	0.05	3.5156238236303894
+Atg16l1	prior + distant	observed_ext	0.35	0.0	4.616894174049556
+Baz2b	prior + distant	observed_ext	0.35	0.0	8.196930516233046
+Bin1	prior + distant	observed_ext	0.35	0.0	10.726197082914053
+Camk2d	prior + distant	observed_ext	0.35	0.05	8.13481094904488
+Camk2g	prior + distant	observed_ext	0.35	0.0	4.2001129704438185
+Chd2	prior + distant	observed_ext	0.35	0.0	3.0570686316488103
+Clasp1	prior + distant	observed_ext	0.35	0.0	2.8599625479156674
+Clta	prior + distant	observed_ext	0.35	0.0	8.11577157026419
+Col2a1	prior + distant	observed_ext	0.35	0.0	4.471364276144169
+Csnk1d	prior + distant	observed_ext	0.35	0.0	4.3363943250591355
+Ctnna2	prior + distant	observed_ext	0.35	0.0	3.8521713587063107
+Dctn1	prior + distant	observed_ext	0.35	0.0	6.30951715701744
+Dlgap4	prior + distant	observed_ext	0.35	0.0	2.05016546032535
+Dpf2	prior + distant	observed_ext	0.35	0.0	8.41203204606843
+Dync1i2	prior + distant	observed_ext	0.35	0.0	8.053574252969245
+Elmo2	prior + distant	observed_ext	0.35	0.0	8.08154735967204
+Eml4	prior + distant	observed_ext	0.35	0.0	12.86998242557159
+Epb41l3	prior + distant	observed_ext	0.35	0.0	9.219401251729867
+Erc2	prior + distant	observed_ext	0.35	0.0	8.590230423473535
+Evi5l	prior + distant	observed_ext	0.35	0.0	3.439762905138649
+Exoc7	prior + distant	observed_ext	0.35	0.0	7.961052271979994
+Fchsd2	prior + distant	observed_ext	0.35	0.0	3.8837460554213963
+Fez2	prior + distant	observed_ext	0.35	0.0	9.725194365483198
+Fn1	prior + distant	observed_ext	0.35	0.0	2.2744184554475795
+G3bp2	prior + distant	observed_ext	0.35	0.0	6.451322869634761
+Gnas	prior + distant	observed_ext	0.35	0.0	15.345660668693395
+Gnb1	prior + distant	observed_ext	0.35	0.0	5.353148346400448
+Gphn	prior + distant	observed_ext	0.35	0.0	4.449955370192674
+Gpsm1	prior + distant	observed_ext	0.35	0.0	3.380100243543175
+Gripap1	prior + distant	observed_ext	0.35	0.0	9.722622353589474
+Herc4	prior + distant	observed_ext	0.35	0.0	11.392417473954062
+Hp1bp3	prior + distant	observed_ext	0.35	0.0	5.084347308316514
+Ints10	prior + distant	observed_ext	0.35	0.0	12.280775491743736
+Kif1b	prior + distant	observed_ext	0.35	0.0	6.358300524960118
+Ktn1	prior + distant	observed_ext	0.35	0.0	4.624698350310777
+Lef1	prior + distant	observed_ext	0.35	0.0	1.7695043489297362
+Lman2l	prior + distant	observed_ext	0.35	0.05	18.327974637932797
+Lysmd4	prior + distant	observed_ext	0.35	0.0	5.7166251830760855
+Map3k7	prior + distant	observed_ext	0.35	0.0	4.6468034321399685
+Map7d1	prior + distant	observed_ext	0.35	0.0	4.65094358788015
+Mast2	prior + distant	observed_ext	0.35	0.0	3.654441813019106
+Mcf2l	prior + distant	observed_ext	0.35	0.0	3.902091432397661
+Meis2	prior + distant	observed_ext	0.35	0.0	3.9831788457874273
+Mff	prior + distant	observed_ext	0.35	0.0	6.916314340179017
+Mms19	prior + distant	observed_ext	0.35	0.0	2.137947333450062
+Mrpl30	prior + distant	observed_ext	0.35	0.0	4.450381224549345
+Ndrg4	prior + distant	observed_ext	0.35	0.0	3.4891895149457426
+Neo1	prior + distant	observed_ext	0.35	0.0	6.56243579793653
+Nuak2	prior + distant	observed_ext	0.35	0.0	26.89856265448489
+Pbrm1	prior + distant	observed_ext	0.35	0.0	12.42990003280591
+Phactr1	prior + distant	observed_ext	0.35	0.05	6.18104531432463
+Pitpnb	prior + distant	observed_ext	0.35	0.0	9.953988107801209
+Pja2	prior + distant	observed_ext	0.35	0.0	6.406552633068982
+Ppip5k2	prior + distant	observed_ext	0.35	0.0	13.724519828685468
+Prrc2b	prior + distant	observed_ext	0.35	0.0	3.8959774746794418
+Psmg4	prior + distant	observed_ext	0.35	0.0	4.37299735333862
+Pstk	prior + distant	observed_ext	0.35	0.0	6.024109845014211
+Rai14	prior + distant	observed_ext	0.35	0.0	3.5477606019282244
+Rbm4	prior + distant	observed_ext	0.35	0.0	5.700248527348339
+Rbms1	prior + distant	observed_ext	0.35	0.0	7.047213413880528
+Rnf14	prior + distant	observed_ext	0.35	0.0	6.7253744769864765
+Rpn2	prior + distant	observed_ext	0.35	0.0	11.132176048122872
+Scarb1	prior + distant	observed_ext	0.35	0.0	4.941674879800588
+Sec22a	prior + distant	observed_ext	0.35	0.0	4.322681795934049
+Sipa1l2	prior + distant	observed_ext	0.35	0.0	6.131935202905851
+Slc38a10	prior + distant	observed_ext	0.35	0.0	9.675449243413379
+Smarce1	prior + distant	observed_ext	0.35	0.0	8.391908806380147
+Smc5	prior + distant	observed_ext	0.35	0.0	7.112242672186646
+Sorbs1	prior + distant	observed_ext	0.35	0.0	6.165262930918319
+Sorbs2	prior + distant	observed_ext	0.35	0.0	11.330957488126618
+Src	prior + distant	observed_ext	0.4	0.0	4.7857115255020455
+Srcap	prior + distant	observed_ext	0.35	0.05	9.343053493107814
+St7	prior + distant	observed_ext	0.35	0.0	10.811171467198768
+Tcf12	prior + distant	observed_ext	0.35	0.0	8.21553160450829
+Tecr	prior + distant	observed_ext	0.35	0.0	11.515391891488743
+Tmem184b	prior + distant	observed_ext	0.35	0.05	17.02530342154089
+Tpd52l2	prior + distant	observed_ext	0.35	0.0	6.861895611730521
+Trim46	prior + distant	observed_ext	0.35	0.05	6.034318345467609
+Vps39	prior + distant	observed_ext	0.35	0.0	1.5855190720585361
+Wdr35	prior + distant	observed_ext	0.35	0.0	9.599372087069838
